@@ -1,0 +1,26 @@
+.annoucement-bar {
+    background-color: #ffd700;
+}
+
+.annoucement-bar-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.register-click {
+    width: 100px;
+    text-align: center;
+    background: #234bbb;
+    padding: 8px;
+    border-radius: 16px;
+}
+
+.register-click a {
+    color: #fff;
+    text-decoration: none;
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
+}
