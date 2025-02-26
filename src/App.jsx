@@ -11,8 +11,10 @@ const App = () => {
 
   return (
     <>
-      <Header />
-      <Footer />
+      <div id="wrapper">
+        <Header />
+        <Footer />
+      </div>
     </>
   )
 }
