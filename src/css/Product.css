@@ -1,0 +1,78 @@
+.card {
+    width: 25%;
+    border: none !important;
+}
+
+.addCart-box {
+    display: none;
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.addCart-box a {
+    font-weight: 700;
+    font-size: 16px;
+    padding: 13px 52px;
+    border-radius: 30px;
+    border: 1px solid #000;
+}
+
+.addCart-box a:hover {
+    background: rgb(240, 132, 65);
+    color: #fff;
+    border: none;
+}
+
+.image {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.image img:hover {
+    width: 100%;
+    transform: scale(1.1, 1.1);
+}
+
+.image img {
+    transition: all 0.5s ease-in-out;
+}
+
+.image:hover .addCart-box {
+    display: block;
+}
+
+.price {
+    display: flex;
+}
+
+.price-compare {
+    padding: 6px;
+}
+
+.price-compare::before {
+    content: "";
+    display: block;
+    width: 1px;
+    background-color: #515253;
+    height: 12px;
+}
+
+.card-body a {
+    color: #051c42;
+}
+
+.card-body h5 {
+    color: #234bbb;
+}
+
+.price-regular-item {
+    font-weight: 600;
+}
+
+.price-sale-item {
+    color: #e10600;
+    font-weight: 600;
+}

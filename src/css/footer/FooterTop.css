@@ -1,19 +1,14 @@
-.container {
-    max-width: 1432px !important;
-    margin: 0 auto;
-    padding-left: 15px;
-    padding: 15px;
-}
-
 .footer-top-content {
     background: #f5f5f5;
-    padding-bottom: 19px;
+    ;
+    padding-bottom: 25px;
 }
 
 .footer-top-content-dangkyTV {
     text-align: center;
-    padding: 20px;
+    padding-top: 20px;
     margin-bottom: 45px;
+    padding-bottom: 0px;
 }
 
 .footer-top-content-dangkyTV .footer-block-heading {
@@ -35,7 +30,6 @@
     justify-content: center;
     flex-wrap: nowrap;
     align-items: center;
-    margin-top: 40px;
 }
 
 .footer-top-content-dangkyTV .form-dangkyEmail input {
@@ -79,10 +73,6 @@
     text-align: left;
 }
 
-.footer-block-mobile p {
-    margin: 18px 0;
-}
-
 .footer-block-mobile h2 {
     font-size: 19px;
     font-weight: 700;
@@ -90,6 +80,7 @@
 }
 
 .footer-block-list ul {
+    padding: 0;
     list-style: none;
 }
 
@@ -113,20 +104,4 @@
 
 .social-item ul li {
     margin-right: 20px;
-}
-
-.footer-block-bottom {
-    padding-top: 25px;
-    display: flex;
-    flex-wrap: nowrap;
-    justify-content: space-between;
-}
-
-.footer-block-bottom .footer-copyright {
-    flex-basis: 40%;
-}
-
-.footer-block-bottom .logochungnhan img {
-    width: 183px;
-    margin-right: 56px;
 }
