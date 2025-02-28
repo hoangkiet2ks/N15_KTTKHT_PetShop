@@ -8,7 +8,7 @@ const FooterTop = () => {
                 <div className="footer-top-content-dangkyTV">
                     <h2 className="footer-block-heading">Thành viên Nhóm 13</h2>
                     <div className="footer-block-subheading">
-                        <p>Đăng ký thành viên ngay hôm nay để nhận email về sản phẩm mới và chương trình khuyến mãi của Phong Đại</p>
+                        <p>Đăng ký thành viên ngay hôm nay để nhận email về sản phẩm mới và chương trình khuyến mãi của Nhóm 13</p>
                     </div>
                     <div className="form-dangkyEmail">
                         <input type="text" placeholder="Email của bạn..." />

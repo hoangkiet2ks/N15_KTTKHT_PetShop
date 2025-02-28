@@ -1,7 +1,6 @@
 # React + Vite
 
 BÀI TẬP LỚN MÔN PHÁT TRIỂN GIAO DIỆN ỨNG DỤNG SỬ DỤNG CÔNG NGHỆ REACT 
----------- NHÓM 13 ----------
 
 *LƯU Ý: 
 - Clone code về nhớ npm install 
