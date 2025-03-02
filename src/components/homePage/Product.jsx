@@ -1,5 +1,5 @@
-import "../css/Product.css";
-import product1 from "../assets/img/products/product1.webp";
+import "../../css/homePage/Product.css"
+import product1 from "../../assets/img/products/product1.webp";
 
 const Product = () => {
     return (

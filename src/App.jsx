@@ -4,8 +4,8 @@ import viteLogo from '/vite.svg'
 import './App.css'
 import Header from './layout/Header';
 import Footer from './layout/Footer';
-import Product from './components/Product';
 import "bootstrap/dist/css/bootstrap.min.css";
+import HomePage from './pages/HomePage';
 
 const App = () => {
 
@@ -13,7 +13,7 @@ const App = () => {
     <>
       <div id="wrapper">
         <Header />
-        <Product />
+        <HomePage />
         <Footer />
       </div>
     </>
