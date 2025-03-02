@@ -12,7 +12,7 @@ const HeaderTop = () => {
 
 
                         <div className="search-box">
-                            <input className="input-header-top" type="text" placeholder="Nhập sản phẩm cần tìm..."/>
+                            <input className="input-header-top" type="text" placeholder="Nhập sản phẩm cần tìm..." />
                             <button className="button-search"><i class="fa-solid fa-magnifying-glass"></i></button>
                         </div>
 
