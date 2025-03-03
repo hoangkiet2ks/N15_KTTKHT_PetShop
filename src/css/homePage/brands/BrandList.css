@@ -1,0 +1,24 @@
+.block-header-content {
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.title .text {
+    color: #3c3c3c;
+    font-weight: 700;
+    margin-bottom: 30px !important;
+    font-size: 20px;
+}
+
+.view_all {
+    color: #3c3c3c;
+    font-weight: 400;
+    margin-bottom: 30px !important;
+}
+
+.block-brand {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 20px;
+}

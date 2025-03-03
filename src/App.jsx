@@ -6,8 +6,6 @@ import Footer from "./layout/Footer";
 import HomePage from './pages/HomePage';
 import EventList from "./components/news/EventList";
 
-
-
 const App = () => {
   console.log("App loaded")
   return (

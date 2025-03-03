@@ -1,0 +1,33 @@
+.brand-item {
+    width: 100%;
+    /* hoặc điều chỉnh theo ý bạn */
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    background-color: #fff;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.brand-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.brand-image {
+    padding: 10px;
+}
+
+.brand-image img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.brand-name {
+    white-space: nowrap;
+    margin-top: 30px;
+    font-size: 1rem;
+    color: #234bbb;
+    font-weight: 500;
+}
