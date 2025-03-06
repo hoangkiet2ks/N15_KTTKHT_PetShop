@@ -56,10 +56,31 @@
 
 
 .icon-header-top-item {
+    position: relative;
     text-align: center;
     margin-left: 30px;
     text-decoration: none;
     color: #fff;
     font-weight: lighter;
     font-size: 19px;
+}
+
+.cart-count-bubble {
+    display: flex;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #f7c947;
+    position: absolute;
+    text-align: center;
+    right: -4px;
+    top: -7px;
+}
+
+.cart-count-bubble .quantity {
+    color: #234bbb;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 400;
 }

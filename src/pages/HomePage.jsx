@@ -5,6 +5,7 @@ import "../css/homePage/HomePage.css";
 import PromotionCarousel from "../components/homePage/carousel/PromotionCarousel";
 import Collection from "../components/homePage/collection/Collection";
 import BrandList from "../components/homePage/brands/BrandList";
+import Cart from "../components/cart/Cart";
 
 const HomePage = () => {
     return (
@@ -25,6 +26,8 @@ const HomePage = () => {
                 </div>
 
                 <LocationList />
+
+                <Cart />
             </div>
         </>
     );

@@ -22,3 +22,24 @@
     grid-template-columns: repeat(8, 1fr);
     gap: 20px;
 }
+
+/* Tablet lớn và nhỏ */
+@media (max-width: 1024px) {
+    .block-brand {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* Mobile lớn */
+@media (max-width: 768px) {
+    .block-brand {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile nhỏ */
+@media (max-width: 480px) {
+    .block-brand {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
