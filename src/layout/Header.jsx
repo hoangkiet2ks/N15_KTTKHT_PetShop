@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import HeaderTop from "../components/header/HeaderTop";
 import Cart from "../components/cart/Cart";
 import HeaderBottom from "../components/header/HeaderBottom";
