@@ -1,38 +1,38 @@
 .brand-item {
     width: 100%;
     aspect-ratio: 1 / 1;
-    /* Giữ ô vuông đồng đều */
     padding: 20px;
     border-radius: 12px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
     text-align: center;
     background-color: #fff;
-    transition: transform 0.3s, box-shadow 0.3s;
+    transition: box-shadow 0.3s;
 
     display: flex;
     flex-direction: column;
     justify-content: center;
+    /* Canh giữa theo chiều dọc */
     align-items: center;
+    /* Canh giữa theo chiều ngang */
     box-sizing: border-box;
+    text-align: center;
 }
 
 .brand-item:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
 }
 
+.brand-item:hover .brand-name-text {
+    color: #006d5a;
+    font-weight: 400;
+    text-decoration: underline;
+}
+
+
 .brand-image {
-    width: 100%;
-    max-width: 160px;
-    /* Logo không vượt quá size này */
-    height: 64px;
-    /* Chiều cao đồng nhất cho tất cả logo */
+    max-width: 558px;
     margin: 0 auto;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 5px;
-    overflow: hidden;
+    margin-bottom: 40px;
 }
 
 .brand-image img {
@@ -41,15 +41,17 @@
     object-fit: contain;
 }
 
-.brand-name {
-    margin-top: 20px;
-    font-size: 1rem;
-    color: #234bbb;
-    font-weight: 500;
-    padding: 0 5px;
+.brand-name-text {
+    display: block;
     text-align: center;
+    margin-top: -5px;
+    color: #051c42;
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 0px;
+    visibility: visible !important;
+    text-decoration: none;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
-    max-width: 100%;
 }

@@ -6,9 +6,7 @@ const BrandItem = ({ image, name }) => {
             <div className="brand-image">
                 <img src={image} alt={name} />
             </div>
-            <div className="brand-name">
-                <span>{name}</span>
-            </div>
+            <a href="" className="brand-name-text">{name}</a>
         </div>
     );
 };
