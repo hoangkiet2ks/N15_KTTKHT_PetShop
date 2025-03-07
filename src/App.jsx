@@ -6,6 +6,7 @@ import Footer from "./layout/Footer";
 import HomePage from "./pages/HomePage";
 import EventList from "./components/news/EventList";
 import ProductDetail from "./pages/ProductDetail";
+import Checkout from "./pages/Checkout";
 
 const App = () => {
   console.log("App loaded");
@@ -17,6 +18,7 @@ const App = () => {
           <Route path="/" element={<HomePage />} />
           <Route path="/news" element={<EventList />} />
           <Route path="/product_detail" element={<ProductDetail />} />
+          <Route path="/checkout" element={<Checkout />} />
         </Routes>
         <Footer />
       </div>
