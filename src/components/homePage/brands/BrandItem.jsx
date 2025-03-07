@@ -7,7 +7,7 @@ const BrandItem = ({ image, name }) => {
                 <img src={image} alt={name} />
             </div>
             <div className="brand-name">
-                {name}
+                <span>{name}</span>
             </div>
         </div>
     );

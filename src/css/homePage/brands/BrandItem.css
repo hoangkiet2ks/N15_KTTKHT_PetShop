@@ -1,33 +1,55 @@
 .brand-item {
     width: 100%;
-    /* hoặc điều chỉnh theo ý bạn */
+    aspect-ratio: 1 / 1;
+    /* Giữ ô vuông đồng đều */
     padding: 20px;
     border-radius: 12px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
     text-align: center;
     background-color: #fff;
     transition: transform 0.3s, box-shadow 0.3s;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
 }
 
 .brand-item:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+    transform: translateY(-4px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
 }
 
 .brand-image {
-    padding: 10px;
+    width: 100%;
+    max-width: 160px;
+    /* Logo không vượt quá size này */
+    height: 64px;
+    /* Chiều cao đồng nhất cho tất cả logo */
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    overflow: hidden;
 }
 
 .brand-image img {
     max-width: 100%;
-    height: auto;
+    max-height: 100%;
     object-fit: contain;
 }
 
 .brand-name {
-    white-space: nowrap;
-    margin-top: 30px;
+    margin-top: 20px;
     font-size: 1rem;
     color: #234bbb;
     font-weight: 500;
+    padding: 0 5px;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
 }
