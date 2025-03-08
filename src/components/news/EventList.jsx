@@ -1,4 +1,6 @@
 import React, { useState } from "react";
+import { BrowserRouter as Router, Route, Routes, Link } from "react-router-dom";
+import NewsEvent1 from "./NewsEvent1";
 import "../../css/news/EventList.css";
 import n1 from "../../assets/img/news/n1.png";
 import n2 from "../../assets/img/news/n2.png";
@@ -14,7 +16,8 @@ const events = [
         title: "PADDY LÊN 4 - RỘN RÀNG QUÀ TẶNG",
         date: "Jan 07, 2025", category: "Marketing Paddy",
         description: "Sự kiện được các Sen mong chờ nhất năm chính thức khởi động rồi đây!...",
-        image: n1, link: "#"
+        image: n1, 
+        link: "/news-event-1"
     },
     {
         title: "Sự Kiện 'Paddy Xmas Pawty 21/12'",
@@ -84,7 +87,7 @@ export default function EventList() {
                                 <p className="event-meta">{event.date} • {event.category}</p>
                                 <p className="event-description">{event.description}</p>
                             </div>
-                            <a href={event.link} className="event-button">Đọc Thêm</a>
+                            <Link to={event.link} className="event-button">Đọc Thêm</Link>
                         </div>
                     </div>
                 ))}

@@ -7,22 +7,24 @@ import HomePage from "./pages/HomePage";
 import EventList from "./components/news/EventList";
 import ProductDetail from "./pages/ProductDetail";
 import Checkout from "./pages/Checkout";
+import NewsEvent1 from "./components/news/NewsEvent1";
 
 const App = () => {
   console.log("App loaded");
   return (
     <Router>
-      <div id="wrapper">
-        <Header />
-        <Routes>
-          <Route path="/" element={<HomePage />} />
-          <Route path="/news" element={<EventList />} />
-          <Route path="/product_detail" element={<ProductDetail />} />
-          <Route path="/checkout" element={<Checkout />} />
-        </Routes>
-        <Footer />
-      </div>
-    </Router>
+    <div id="wrapper">
+      <Header />
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/news" element={<EventList />} />
+        <Route path="/news-event-1" element={<NewsEvent1 />} />
+        <Route path="/product_detail" element={<ProductDetail />} />
+        <Route path="/checkout" element={<Checkout />} />
+      </Routes>
+      <Footer />
+    </div>
+  </Router>
   );
 };
 
