@@ -86,3 +86,9 @@
     color: #e10600;
     font-weight: 600;
 }
+.product_description{
+    text-decoration: none;
+}
+.product_description:hover{ 
+    color: #b6babd;
+}

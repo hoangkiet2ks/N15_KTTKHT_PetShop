@@ -16,8 +16,7 @@ const Product = ({ image, title, description, originalPrice, salePrice }) => {
 
       <div className="card-body">
         <h5 className="card-title">{title}</h5>
-        <a href="#">{description}</a>
-
+        <a href={`/product_detail`} className="product_description">{description}</a> 
         <div className="price">
           <div className="price-regular">
             <s className="price-regular-item">{originalPrice}</s>
