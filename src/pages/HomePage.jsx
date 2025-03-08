@@ -5,7 +5,7 @@ import "../css/homePage/HomePage.css";
 import PromotionCarousel from "../components/homePage/carousel/PromotionCarousel";
 import Collection from "../components/homePage/collection/Collection";
 import BrandList from "../components/homePage/brands/BrandList";
-import Cart from "../components/cart/Cart";
+import Cart from "../components/previewCart/PreviewCart";
 
 const HomePage = () => {
     return (

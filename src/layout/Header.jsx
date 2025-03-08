@@ -1,6 +1,6 @@
 import { useState } from "react";
 import HeaderTop from "../components/header/HeaderTop";
-import Cart from "../components/cart/Cart";
+import Cart from "../components/previewCart/PreviewCart";
 import HeaderBottom from "../components/header/HeaderBottom";
 import AnnoucementBar from "../components/header/AnnoucementBar";
 import "../css/header/Header.css"
