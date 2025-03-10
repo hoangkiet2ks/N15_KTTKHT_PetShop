@@ -42,6 +42,7 @@ export default function ImageCarousel() {
               }`}
               onClick={() => setCurrentIndex(index)}
               thumbnail
+              style={{ border: "none" }}
             />
           ))}
         </div>
@@ -52,7 +53,7 @@ export default function ImageCarousel() {
       {/* Hình ảnh lớn */}
       <Col
         xs={10}
-        className="d-flex justify-content-center align-items-center img-container"
+        className="d-flex justify-content-center align-items-center img-container "
       >
         <Image
           src={images[currentIndex]}
