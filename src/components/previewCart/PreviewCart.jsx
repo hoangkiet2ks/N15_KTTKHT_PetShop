@@ -3,29 +3,33 @@ import "../../css/previewCart/PreviewCart.css";
 import PreviewCartItem from "./PreviewCartItem";
 import product1 from "../../assets/img/products/product1.webp";
 import product2 from "../../assets/img/products/product2.webp";
+import { useCart } from "../../store/hooks";
 
 const PreviewCart = ({ isOpen, onClose }) => {
-  // Dữ liệu fake
-  const items = [
-    {
-      id: 1,
-      name: "Thức ăn cho Mèo Con Royal Canin Kitten 36",
-      image: product1,
-      variant: "400g",
-      price: 120000,
-      quantity: 1,
-    },
-    {
-      id: 2,
-      name: "Thức ăn cho Chó Con Pedigree",
-      image: product2,
-      variant: "1kg",
-      price: 180000,
-      quantity: 2,
-    },
-  ];
+  // // Dữ liệu fake
+  // const items = [
+  //   {
+  //     id: 1,
+  //     name: "Thức ăn cho Mèo Con Royal Canin Kitten 36",
+  //     image: product1,
+  //     variant: "400g",
+  //     price: 120000,
+  //     quantity: 1,
+  //   },
+  //   {
+  //     id: 2,
+  //     name: "Thức ăn cho Chó Con Pedigree",
+  //     image: product2,
+  //     variant: "1kg",
+  //     price: 180000,
+  //     quantity: 2,
+  //   },
+  // ];
 
-  const totalPrice = items.reduce((total, item) => total + item.price * item.quantity, 0);
+  const [cart] = useCart(); // Lấy danh sách sản phẩm từ giỏ hàng
+  console.log("Cart", cart); // Kiểm tra giá trị của cart
+
+  const totalPrice = cart.reduce((total, item) => total + item.price * item.quantity, 0);
 
   return (
     <>
@@ -40,11 +44,11 @@ const PreviewCart = ({ isOpen, onClose }) => {
         </div>
 
         <div className="preview-cart-body">
-          {items.length === 0 ? (
+          {cart.length === 0 ? (
             <p className="empty-cart-text">Chưa có sản phẩm nào...</p>
           ) : (
             <ul className="preview-cart-list">
-              {items.map((item) => (
+              {cart.map((item) => (
                 <PreviewCartItem key={item.id} item={item} />
               ))}
             </ul>
@@ -54,7 +58,7 @@ const PreviewCart = ({ isOpen, onClose }) => {
         <div className="preview-cart-footer">
           <div className="total-price">
             <p>Tổng số tiền:</p>
-            <p className="price-text">{totalPrice.toLocaleString()}đ</p>
+            {/* <p className="price-text">{totalPrice.toLocaleString()}đ</p> */}
           </div>
 
           <div className="preview-cart-button-box">
