@@ -9,11 +9,13 @@ import ProductDetail from "./pages/ProductDetail";
 import Checkout from "./pages/Checkout";
 import NewsEvent1 from "./components/news/NewsEvent1";
 import NotFound from "./pages/NotFound";
+import ScrollToTop from "./utils/ScrollToTop";
 
 const App = () => {
   console.log("App loaded");
   return (
     <Router>
+      <ScrollToTop />
       <div id="wrapper">
         <Header />
         <Routes>
