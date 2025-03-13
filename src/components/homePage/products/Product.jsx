@@ -1,6 +1,18 @@
 import "../../../css/homePage/products/Product.css";
 import { Link } from "react-router-dom";
-const Product = ({ image, title, description, originalPrice, salePrice }) => {
+import { useCart } from "../../../store/hooks";
+import * as actions from "../../../store/actions";
+
+const Product = ({ id, image, title, description, originalPrice, salePrice }) => {
+
+  const [, dispatch] = useCart();
+
+  const handleAddToCart = () => {
+    const product = { id, image, title, description, originalPrice, salePrice };
+    console.log("Adding product to cart:", product);
+    dispatch(actions.addToCart(product));
+  }
+
   return (
     <div className="card">
       <div className="image">
@@ -8,7 +20,7 @@ const Product = ({ image, title, description, originalPrice, salePrice }) => {
           <img src={image} className="card-img-top" alt={title} />
         </Link>
         <div className="addCart-box">
-          <a href="#" className="btn btn-light">
+          <a href="#" className="btn btn-light" onClick={handleAddToCart}>
             Thêm vào giỏ hàng
           </a>
         </div>
@@ -16,7 +28,7 @@ const Product = ({ image, title, description, originalPrice, salePrice }) => {
 
       <div className="card-body">
         <h5 className="card-title">{title}</h5>
-        <a href={`/product_detail`} className="product_description">{description}</a> 
+        <a href={`/product_detail`} className="product_description">{description}</a>
         <div className="price">
           <div className="price-regular">
             <s className="price-regular-item">{originalPrice}</s>

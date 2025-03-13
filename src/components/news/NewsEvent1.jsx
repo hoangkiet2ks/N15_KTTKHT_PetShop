@@ -8,7 +8,7 @@ function NewsEvent1() {
       </h1>
 
       <p className="text-gray-700 text-center">
-        Sự kiện được các Sen mong chờ nhất năm chính thức khởi động rồi đây! Để tri ân những khách hàng đã và đang ủng hộ Paddy, 
+        Sự kiện được các Sen mong chờ nhất năm chính thức khởi động rồi đây! Để tri ân những khách hàng đã và đang ủng hộ Paddy,
         <strong> "Paddy Lên 4 - Rộn Ràng Quà Tặng" </strong> hứa hẹn sẽ mang đến hàng loạt phần quà hấp dẫn.
       </p>
 

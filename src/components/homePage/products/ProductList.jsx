@@ -12,6 +12,7 @@ import product9 from "../../../assets/img/products/product9.webp";
 import product10 from "../../../assets/img/products/product10.webp";
 import product11 from "../../../assets/img/products/product11.webp";
 import product12 from "../../../assets/img/products/product12.webp";
+import { useCart } from '../../../store/hooks.jsx';
 
 const products = [
     {
@@ -113,6 +114,7 @@ const products = [
 ];
 
 const ProductList = () => {
+
     return (
         <div className="product-list">
             <div className="container">
@@ -127,6 +129,7 @@ const ProductList = () => {
                     {products.map((product) => (
                         <Product
                             key={product.id}
+                            id={product.id}
                             image={product.image}
                             title={product.title}
                             description={product.description}
