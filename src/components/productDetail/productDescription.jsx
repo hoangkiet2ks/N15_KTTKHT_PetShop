@@ -4,52 +4,46 @@ import "../../css/productDetail/productDescription.css";
 
 const products = [
   {
+    id: "3",
     product_name:
-      "Thức Ăn Hạt Cho Mèo Trưởng Thành Nuôi Trong Nhà Royal Canin Indoor 27",
-    brand_name: "Royal Canin",
-    rating: 4,
-    old_price: [124000, 499000, 920000, 2129000, 229000],
-    new_price: [115000, 495000, 899000, 2129000, 215000],
-    size: [
-      { label: "400g", available: true },
-      { label: "2kg", available: true },
-      { label: "4kg", available: false },
-      { label: "10kg", available: true },
-      { label: "Túi Chia 1kg", available: false },
+      "Thức Ăn Hạt Chay Cho Chó Hữu Cơ Natural Core - Gạo Lứt, Khoai Lang & Nhân Sâm",
+    brand_name: "Natural Core",
+    rating: 4.8,
+    price: [88000, 270000, 1250000],
+    discountPercentage: 10,
+    images: [
+      "https://paddy.vn/cdn/shop/files/thuc-an-cho-cho-con-huu-co-natural-core-puppy.png",
+      "https://paddy.vn/cdn/shop/products/hat-huu-co-natural-core-puppy-vi-cuu-cho-cho-con-paddy-2.jpg",
+      "https://paddy.vn/cdn/shop/products/hat-huu-co-natural-core-puppy-vi-cuu-cho-cho-con-paddy-3.jpg",
     ],
+    size: [
+      { label: "Túi Lẻ 400g", available: true },
+      { label: "1kg", available: true },
+      { label: "6kg", available: true },
+    ],
+    category: "Thức ăn hữu cơ",
+
     descriptions: [
       {
         title: "Mô tả",
         content:
-          "Thức ăn Royal Canin Indoor sẽ là sự lựa chọn phù hợp với bé cưng của bạn. Được thiết kế với mức độ calo vừa phải, hạt Royal Canin giúp mèo hạn chế tăng trọng lượng. Các sợi psyllium và các chất đạm dễ tiêu hóa có trong thức ăn cũng giúp loại bỏ búi lông trong bụng và giảm thiểu mùi hôi khó chịu trong hộp cát. Dạng hạt khô độc đáo còn giúp mèo giảm sự tích tụ của cao răng và mảng bám.",
+          "Thức Ăn Hạt Chay Cho Chó Hữu Cơ Natural Core được chế biến từ các nguyên liệu hữu cơ ECOCERT: gạo lứt, khoai lang, nhân sâm đỏ, yến mạch, rau bina hữu cơ… Với nhiều chất dinh dưỡng tốt cho sức khỏe, ECO10 giúp đào thải độc tố, duy trì vóc dáng và bổ sung chất xơ, đạm thực vật chất lượng cao.",
       },
       {
         title: "Lợi ích",
         content: [
-          "Giảm mùi hôi chất thải",
-          "Quản lý cân nặng",
-          "Điều chỉnh búi lông",
+          "Đào thải chất bẩn và độc tố tích tụ trong cơ thể",
+          "Giảm stress, tăng cường sức đề kháng",
+          "Hỗ trợ tiêu hóa, tối đa khả năng hấp thu dinh dưỡng",
+          "Giúp duy trì vóc dáng, đẹp da, đẹp lông",
         ],
       },
       {
         title: "Thành phần",
         content:
-          "Bột gà, ngô, gạo nấu bia, gluten ngô, lúa mì, mỡ gà, gluten lúa mì, hương vị tự nhiên, gạo lứt, chất xơ đậu, trấu, bột củ cải khô, dầu thực vật, canxi sulfat, men khô chưng cất ngũ cốc, dầu cá, chiết xuất hương thảo...",
-      },
-      {
-        title: "Hướng dẫn sử dụng",
-        content: [
-          { weight: "3 kg", low: "36 g", medium: "45 g", high: "54 g" },
-          { weight: "4 kg", low: "45 g", medium: "56 g", high: "67 g" },
-          { weight: "5 kg", low: "52 g", medium: "65 g", high: "78 g" },
-          { weight: "6 kg", low: "59 g", medium: "74 g", high: "89 g" },
-          { weight: "7 kg", low: "66 g", medium: "83 g", high: "100 g" },
-          { weight: "8 kg", low: "73 g", medium: "91 g", high: "109 g" },
-          { weight: "9 kg", low: "79 g", medium: "99 g", high: "119 g" },
-        ],
+          "Gạo lứt hữu cơ, khoai lang hữu cơ, nhân sâm đỏ, yến mạch, cà rốt, rau bina hữu cơ, các loại ngũ cốc hữu cơ, dầu thực vật, vitamin và khoáng chất tổng hợp...",
       },
     ],
-    id: "1",
   },
 ];
 

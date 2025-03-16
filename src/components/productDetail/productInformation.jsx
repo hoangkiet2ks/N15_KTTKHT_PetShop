@@ -4,20 +4,24 @@ import "../../css/productDetail/productInformation.css";
 
 const products = [
   {
-    product_name:
-      "Thức Ăn Hạt Cho Mèo Trưởng Thành Nuôi Trong Nhà Royal Canin Indoor 27",
-    brand_name: "Royal Canin",
-    rating: 4,
-    old_price: [124000, 499000, 920000, 2129000, 229000],
-    new_price: [115000, 495000, 899000, 2129000, 215000],
-    size: [
-      { label: "400g", available: true },
-      { label: "2kg", available: true },
-      { label: "4kg", available: false },
-      { label: "10kg", available: true },
-      { label: "Túi Chia 1kg", available: false },
-    ],
     id: "1",
+    product_name:
+      "Thức Ăn Hạt Chay Cho Chó Hữu Cơ Natural Core - Gạo Lứt, Khoai Lang & Nhân Sâm",
+    brand_name: "Natural Core",
+    rating: 4.8,
+    price: [88000, 270000, 1250000], // Giá gốc
+    discountPercentage: 10, // Giảm giá 10%
+    images: [
+      "https://paddy.vn/cdn/shop/files/thuc-an-cho-cho-con-huu-co-natural-core-puppy.png",
+      "https://paddy.vn/cdn/shop/products/hat-huu-co-natural-core-puppy-vi-cuu-cho-cho-con-paddy-2.jpg",
+      "https://paddy.vn/cdn/shop/products/hat-huu-co-natural-core-puppy-vi-cuu-cho-cho-con-paddy-3.jpg",
+    ],
+    size: [
+      { label: "Túi Lẻ 400g", available: true },
+      { label: "1kg", available: true },
+      { label: "6kg", available: true },
+    ],
+    category: "Thức ăn hữu cơ",
   },
 ];
 
@@ -29,7 +33,10 @@ const ProductInformation = () => {
   const selectedIndex = product.size.findIndex(
     (size) => size.label === selectedSize
   );
-  const pricePerUnit = product.new_price[selectedIndex] || product.new_price[0];
+
+  // Tính toán giá giảm
+  const pricePerUnit =
+    product.price[selectedIndex] * (1 - product.discountPercentage / 100);
   const totalPrice = quantity * pricePerUnit;
 
   return (
@@ -53,7 +60,7 @@ const ProductInformation = () => {
       <div className="price">
         <ul>
           <li className="old-price">
-            {product.old_price[selectedIndex]?.toLocaleString()}đ
+            {product.price[selectedIndex].toLocaleString()}đ
           </li>
           <li>|</li>
           <li className="new-price">{pricePerUnit.toLocaleString()}đ</li>
@@ -87,6 +94,7 @@ const ProductInformation = () => {
         <button
           className="quantity-btn"
           onClick={() => setQuantity(Math.max(1, quantity - 1))}
+          disabled={quantity === 1}
         >
           -
         </button>
