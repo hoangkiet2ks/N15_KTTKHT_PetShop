@@ -1,9 +1,13 @@
 import "../../../css/homePage/products/Product.css";
 import { Link } from "react-router-dom";
-import { useCart } from "../../../store/hooks";
-import * as actions from "../../../store/actions";
+import { useCart } from "../../../Context/PreviewCartContext/hooks";
+import * as actions from "../../../Context/PreviewCartContext/actions";
+import { useContext } from "react";
+import AppContext from "../../../Context/AppContext/AppContext";
 
 const Product = ({ id, image, title, description, originalPrice, salePrice }) => {
+
+  const { formatCurrency } = useContext(AppContext);
 
   const [, dispatch] = useCart();
 
@@ -31,13 +35,13 @@ const Product = ({ id, image, title, description, originalPrice, salePrice }) =>
         <a href={`/product_detail`} className="product_description">{description}</a>
         <div className="price">
           <div className="price-regular">
-            <s className="price-regular-item">{originalPrice}</s>
+            <s className="price-regular-item">{formatCurrency(originalPrice)}</s>
           </div>
           <div className="price-compare">
             {/* Có thể thêm giá so sánh nếu cần */}
           </div>
           <div className="price-sale">
-            <p className="price-sale-item">{salePrice}</p>
+            <p className="price-sale-item">{formatCurrency(salePrice)}</p>
           </div>
         </div>
       </div>

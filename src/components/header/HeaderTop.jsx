@@ -1,6 +1,18 @@
+import { useContext } from "react";
 import "../../css/header/HeaderTop.css";
+import AppContext from "../../Context/AppContext/AppContext";
+import { useCart } from "../../Context/PreviewCartContext/hooks";
 
-const HeaderTop = ({ onCartClick }) => {
+const HeaderTop = () => {
+
+    const { setIsCartOpen } = useContext(AppContext);
+
+    const [cart] = useCart();
+
+    const onCartClick = () => {
+        setIsCartOpen(true);
+    }
+
     return (
         <div className="header-top">
             <div className="header-top-container">
@@ -34,7 +46,7 @@ const HeaderTop = ({ onCartClick }) => {
                         <div className="icon-header-top-item" onClick={onCartClick} style={{ cursor: "pointer" }}>
                             <i className="fa-solid fa-cart-shopping"></i>
                             <div className="cart-count-bubble">
-                                <span className="quantity">0</span>
+                                <span className="quantity">{cart.length}</span>
                             </div>
                             <br />
                             Giỏ hàng

@@ -3,39 +3,28 @@ import "../../css/previewCart/PreviewCart.css";
 import PreviewCartItem from "./PreviewCartItem";
 import product1 from "../../assets/img/products/product1.webp";
 import product2 from "../../assets/img/products/product2.webp";
-import { useCart } from "../../store/hooks";
+import { useCart } from "../../Context/PreviewCartContext/hooks";
+import { useContext } from "react";
+import AppContext from "../../Context/AppContext/AppContext";
 
-const PreviewCart = ({ isOpen, onClose }) => {
-  // // Dữ liệu fake
-  // const items = [
-  //   {
-  //     id: 1,
-  //     name: "Thức ăn cho Mèo Con Royal Canin Kitten 36",
-  //     image: product1,
-  //     variant: "400g",
-  //     price: 120000,
-  //     quantity: 1,
-  //   },
-  //   {
-  //     id: 2,
-  //     name: "Thức ăn cho Chó Con Pedigree",
-  //     image: product2,
-  //     variant: "1kg",
-  //     price: 180000,
-  //     quantity: 2,
-  //   },
-  // ];
+const PreviewCart = () => {
+
+  const { isCartOpen, setIsCartOpen, formatCurrency } = useContext(AppContext);
+
+  const onClose = () => {
+    setIsCartOpen(false);
+  }
 
   const [cart] = useCart(); // Lấy danh sách sản phẩm từ giỏ hàng
   console.log("Cart", cart); // Kiểm tra giá trị của cart
 
-  const totalPrice = cart.reduce((total, item) => total + item.price * item.quantity, 0);
+  const totalPrice = cart.reduce((total, item) => total + item.totalPrice, 0);
 
   return (
     <>
-      {isOpen && <div className="overlay" onClick={onClose}></div>}
+      {isCartOpen && <div className="overlay" onClick={onClose}></div>}
 
-      <div className={`preview-cart ${isOpen ? "active" : ""}`}>
+      <div className={`preview-cart ${isCartOpen ? "active" : ""}`}>
         <div className="preview-cart-header">
           <h2>Giỏ hàng</h2>
           <div className="close_btn" onClick={onClose}>
@@ -58,7 +47,7 @@ const PreviewCart = ({ isOpen, onClose }) => {
         <div className="preview-cart-footer">
           <div className="total-price">
             <p>Tổng số tiền:</p>
-            {/* <p className="price-text">{totalPrice.toLocaleString()}đ</p> */}
+            <p className="price-text">{formatCurrency(totalPrice)}</p>
           </div>
 
           <div className="preview-cart-button-box">

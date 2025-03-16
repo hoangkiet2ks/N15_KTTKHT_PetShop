@@ -127,7 +127,7 @@
 .preview-cart-item-remove {
     position: absolute;
     right: 10px;
-    top: 50%;
+    top: 85%;
     transform: translateY(-50%);
     color: #000;
     font-size: 21px;

@@ -1,13 +1,25 @@
 import "../../css/previewCart/PreviewCartItem.css";
-import { useCart } from "../../store/hooks";
-import * as actions from "../../store/actions";
+import { useCart } from "../../Context/PreviewCartContext/hooks";
+import * as actions from "../../Context/PreviewCartContext/actions";
+import AppContext from "../../Context/AppContext/AppContext";
+import { useContext } from "react";
 
 const PreviewCartItem = ({ item }) => {
+
+    const { formatCurrency } = useContext(AppContext);
 
     const [, dispatch] = useCart();
 
     const handleRemoveItem = () => {
         dispatch(actions.removeFromCart(item.id));
+    }
+
+    const handleIncreaseQuantity = () => {
+        dispatch(actions.increaseQuantity(item.id));
+    }
+
+    const handleDecreaseQuantity = () => {
+        dispatch(actions.decreaseQuantity(item.id));
     }
 
     return (
@@ -30,11 +42,11 @@ const PreviewCartItem = ({ item }) => {
 
                 {/* Số lượng & Giá */}
                 <div className="preview-cart-item-change">
-                    <span className="preview-cart-item-price">{item.salePrice}</span>
+                    <span className="preview-cart-item-price">{formatCurrency(item.totalPrice)}</span>
                     <div className="preview-cart-item-quantity">
-                        <button className="preview-cart-item-quantity-btn">-</button>
+                        <button className="preview-cart-item-quantity-btn" onClick={handleDecreaseQuantity}>-</button>
                         <span className="preview-cart-item-quantity-number">{item.quantity}</span>
-                        <button className="preview-cart-item-quantity-btn">+</button>
+                        <button className="preview-cart-item-quantity-btn" onClick={handleIncreaseQuantity}>+</button>
                     </div>
                 </div>
             </div>
