@@ -1,53 +1,45 @@
 import { useState } from "react";
-import { Button, Image, Container, Col } from "react-bootstrap";
+import { useParams } from "react-router-dom";
+import { useProducts } from "../../Context/PreviewCartContext/ProductProvider";
+import { Container, Image, Button, Col } from "react-bootstrap";
 import { ChevronUp, ChevronDown } from "lucide-react";
 import "../../css/productDetail/imageCarousel.css";
 
-const products = [
-  {
-    id: "3",
-    product_name:
-      "Thức Ăn Hạt Chay Cho Chó Hữu Cơ Natural Core - Gạo Lứt, Khoai Lang & Nhân Sâm",
-    brand_name: "Natural Core",
-    rating: 4.8,
-    price: [88000, 270000, 1250000],
-    discountPercentage: 10,
-    images: [
-      "https://paddy.vn/cdn/shop/files/thuc-an-cho-cho-con-huu-co-natural-core-puppy.png",
-      "https://paddy.vn/cdn/shop/products/hat-huu-co-natural-core-puppy-vi-cuu-cho-cho-con-paddy-2.jpg",
-      "https://paddy.vn/cdn/shop/products/hat-huu-co-natural-core-puppy-vi-cuu-cho-cho-con-paddy-3.jpg",
-    ],
-  },
-];
+const ImageCarousel = () => {
+  const { id } = useParams(); // Lấy ID sản phẩm từ URL
+  const { products } = useProducts(); // Lấy danh sách sản phẩm từ context
+  const product = products.find((item) => item.id.toString() === id); // Tìm sản phẩm theo ID
 
-export default function ImageCarousel() {
-  const productImages = products[0].images; // Lấy danh sách ảnh từ sản phẩm
+  if (!product || !product.images || product.images.length === 0) {
+    return <h2 className="text-center mt-5">Không có hình ảnh hiển thị!</h2>;
+  }
+
   const [currentIndex, setCurrentIndex] = useState(0);
+  const images = product.images;
 
   const handleUp = () => {
     setCurrentIndex((prevIndex) =>
-      prevIndex === 0 ? productImages.length - 1 : prevIndex - 1
+      prevIndex === 0 ? images.length - 1 : prevIndex - 1
     );
   };
 
   const handleDown = () => {
     setCurrentIndex((prevIndex) =>
-      prevIndex === productImages.length - 1 ? 0 : prevIndex + 1
+      prevIndex === images.length - 1 ? 0 : prevIndex + 1
     );
   };
 
   return (
     <Container className="d-flex gap-4 p-4">
-      {/* Danh sách hình ảnh */}
       <Col xs={2} className="d-flex flex-column align-items-center">
         <Button variant="light" onClick={handleUp} className="mb-2">
           <ChevronUp size={24} />
         </Button>
         <div className="d-flex flex-column gap-2">
-          {productImages.map((img, index) => (
+          {images.map((img, index) => (
             <Image
               key={index}
-              src={img}
+              src={img || "fallback-image.jpg"}
               alt={`Thumbnail ${index}`}
               className={`w-100 cursor-pointer ${
                 index === currentIndex ? "border border-primary" : ""
@@ -62,17 +54,22 @@ export default function ImageCarousel() {
           <ChevronDown size={24} />
         </Button>
       </Col>
-      {/* Hình ảnh lớn */}
       <Col
         xs={10}
         className="d-flex justify-content-center align-items-center img-container"
       >
-        <Image
-          src={productImages[currentIndex]}
-          alt="Large preview"
-          className="img-fluid rounded"
-        />
+        {images[currentIndex] ? (
+          <Image
+            src={images[currentIndex]}
+            alt="Large preview"
+            className="img-fluid rounded"
+          />
+        ) : (
+          <h2 className="text-center">Không có hình ảnh hiển thị!</h2>
+        )}
       </Col>
     </Container>
   );
-}
+};
+
+export default ImageCarousel;

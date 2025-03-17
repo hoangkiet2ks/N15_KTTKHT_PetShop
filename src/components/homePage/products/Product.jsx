@@ -1,4 +1,3 @@
-import "../../../css/homePage/products/Product.css";
 import { Link } from "react-router-dom";
 import { useCart } from "../../../Context/PreviewCartContext/hooks";
 import * as actions from "../../../Context/PreviewCartContext/actions";
@@ -27,9 +26,14 @@ const Product = ({ item }) => {
   return (
     <div className="card">
       <div className="image">
-        <Link to={`product_detail`}>
-          <img src={item.images[0]} className="card-img-top" alt={item.productName} />
+        <Link to={`/product_detail/${item.id}`}>
+          <img
+            src={item.images[0]}
+            className="card-img-top"
+            alt={item.productName}
+          />
         </Link>
+
         <div className="addCart-box">
           <a href="#" className="btn btn-light" onClick={handleAddToCart}>
             Thêm vào giỏ hàng
@@ -44,14 +48,15 @@ const Product = ({ item }) => {
         </Link>
         <div className="price">
           <div className="price-regular">
-            <s className="price-regular-item">{formatCurrency(item.price[0])}</s>
-          </div>
-          <div className="price-compare">
-            {/* Có thể thêm giá so sánh nếu cần */}
+            <s className="price-regular-item">
+              {formatCurrency(item.price[0])}
+            </s>
           </div>
           <div className="price-sale">
             <p className="price-sale-item">
-              {formatCurrency((item.price[0] * (100 - item.discountPercentage)) / 100)}
+              {formatCurrency(
+                (item.price[0] * (100 - item.discountPercentage)) / 100
+              )}
             </p>
           </div>
         </div>

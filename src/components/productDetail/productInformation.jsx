@@ -1,32 +1,18 @@
-import React, { useState } from "react";
-import { Container } from "react-bootstrap";
+import { useState } from "react";
+import { useParams } from "react-router-dom";
+import { useProducts } from "../../Context/PreviewCartContext/ProductProvider";
+import { Container, Button } from "react-bootstrap";
 import "../../css/productDetail/productInformation.css";
 
-const products = [
-  {
-    id: "1",
-    product_name:
-      "Thức Ăn Hạt Chay Cho Chó Hữu Cơ Natural Core - Gạo Lứt, Khoai Lang & Nhân Sâm",
-    brand_name: "Natural Core",
-    rating: 4.8,
-    price: [88000, 270000, 1250000], // Giá gốc
-    discountPercentage: 10, // Giảm giá 10%
-    images: [
-      "https://paddy.vn/cdn/shop/files/thuc-an-cho-cho-con-huu-co-natural-core-puppy.png",
-      "https://paddy.vn/cdn/shop/products/hat-huu-co-natural-core-puppy-vi-cuu-cho-cho-con-paddy-2.jpg",
-      "https://paddy.vn/cdn/shop/products/hat-huu-co-natural-core-puppy-vi-cuu-cho-cho-con-paddy-3.jpg",
-    ],
-    size: [
-      { label: "Túi Lẻ 400g", available: true },
-      { label: "1kg", available: true },
-      { label: "6kg", available: true },
-    ],
-    category: "Thức ăn hữu cơ",
-  },
-];
-
 const ProductInformation = () => {
-  const product = products[0];
+  const { id } = useParams(); // Lấy ID sản phẩm từ URL
+  const { products } = useProducts(); // Lấy danh sách sản phẩm từ context
+  const product = products.find((item) => item.id.toString() === id); // Tìm sản phẩm theo ID
+
+  if (!product) {
+    return <h2 className="text-center mt-5">Sản phẩm không tồn tại!</h2>;
+  }
+
   const [selectedSize, setSelectedSize] = useState(product.size[0].label);
   const [quantity, setQuantity] = useState(1);
 
@@ -34,29 +20,30 @@ const ProductInformation = () => {
     (size) => size.label === selectedSize
   );
 
-  // Tính toán giá giảm
+  // Tính giá sau giảm
   const pricePerUnit =
     product.price[selectedIndex] * (1 - product.discountPercentage / 100);
   const totalPrice = quantity * pricePerUnit;
 
   return (
-    <Container>
+    <Container className="product_information_container">
       <div className="breadcrumb">
         <ul>
           <li>
             <a href="/">Trang chủ</a>
           </li>
           <li> &gt; </li>
-          <li>{product.product_name}</li>
+          <li>{product.productName}</li>
         </ul>
       </div>
-      <div className="product-name">
-        <p>{product.product_name}</p>
-      </div>
-      <div className="brand-name">
-        <p className="brand">Thương hiệu: </p>
-        <p>{product.brand_name}</p>
-      </div>
+
+      <h5 style={{ color: "#052D9D", fontWeight: "bold" }}>
+        {product.productName}
+      </h5>
+      <p>
+        <b>Thương hiệu:</b> {product.brandName}
+      </p>
+
       <div className="price">
         <ul>
           <li className="old-price">
@@ -67,10 +54,9 @@ const ProductInformation = () => {
         </ul>
       </div>
 
-      {/* Phần chọn size */}
       <div className="size">
-        <p className="size-title">
-          <strong>Size:</strong> {selectedSize}
+        <p>
+          <b>Size:</b> {selectedSize}
         </p>
         <div className="size-options">
           {product.size.map((size, index) => (
@@ -88,7 +74,6 @@ const ProductInformation = () => {
         </div>
       </div>
 
-      {/* Số lượng sản phẩm */}
       <div className="amount">
         <p>Số Lượng:</p>
         <button
@@ -107,20 +92,17 @@ const ProductInformation = () => {
         </button>
       </div>
 
-      {/* Tổng tiền */}
       <div className="total-price">
         <p>
-          <strong>Tổng số tiền:</strong> {totalPrice.toLocaleString()}đ
+          <b>Tổng số tiền:</b> {totalPrice.toLocaleString()}đ
         </p>
       </div>
 
-      {/* Nút thêm vào giỏ hàng */}
-      <button className="add-to-cart-btn">Thêm Vào Giỏ Hàng</button>
+      <Button className="add-to-cart-btn">Thêm Vào Giỏ Hàng</Button>
 
-      {/* Thông tin vận chuyển */}
       <div className="shipping-information">
         <p>
-          <strong>Miễn Phí Vận Chuyển</strong>
+          <b>Miễn Phí Vận Chuyển</b>
         </p>
         <p>Tối đa 30K cho đơn hàng từ 500K</p>
         <p>Hoả tốc 4h trong nội thành HCM</p>
