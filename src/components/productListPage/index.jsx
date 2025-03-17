@@ -25,7 +25,7 @@ export default function ProductListPage() {
 
   useEffect(() => {
     axios
-      .get("http://localhost:3003/product")
+      .get("http://localhost:3000/product")
       .then((response) => {
         let filtered = slug
           ? response.data.filter((item) => item.category === categoryFromUrl)

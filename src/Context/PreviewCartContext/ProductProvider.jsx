@@ -9,7 +9,7 @@ const ProductProvider = ({ children }) => {
   useEffect(() => {
     const fetchProducts = async () => {
       try {
-        const res = await axios.get("http://localhost:3003/product");
+        const res = await axios.get("http://localhost:3000/product");
         setProducts(res.data);
       } catch (error) {
         console.error("Lỗi tải sản phẩm:", error);

@@ -27,13 +27,13 @@ const Product = ({ item }) => {
   return (
     <div className="card">
       <div className="image">
-        <Link to={`/product_detail/${item.id}`}>
+        <Link to={`product_detail`}>
           <img src={item.images[0]} className="card-img-top" alt={item.productName} />
         </Link>
         <div className="addCart-box">
-          <button className="btn btn-light" onClick={handleAddToCart}>
+          <a href="#" className="btn btn-light" onClick={handleAddToCart}>
             Thêm vào giỏ hàng
-          </button>
+          </a>
         </div>
       </div>
 
@@ -45,6 +45,9 @@ const Product = ({ item }) => {
         <div className="price">
           <div className="price-regular">
             <s className="price-regular-item">{formatCurrency(item.price[0])}</s>
+          </div>
+          <div className="price-compare">
+            {/* Có thể thêm giá so sánh nếu cần */}
           </div>
           <div className="price-sale">
             <p className="price-sale-item">

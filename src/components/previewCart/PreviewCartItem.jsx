@@ -6,6 +6,10 @@ import { useContext } from "react";
 
 const PreviewCartItem = ({ item }) => {
 
+    if (!item) {
+        return null; // Tránh render component khi dữ liệu chưa sẵn sàng
+    }
+
     const { formatCurrency } = useContext(AppContext);
 
     const [, dispatch] = useCart();
