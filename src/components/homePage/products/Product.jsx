@@ -3,6 +3,7 @@ import { useCart } from "../../../Context/PreviewCartContext/hooks";
 import * as actions from "../../../Context/PreviewCartContext/actions";
 import { useContext } from "react";
 import AppContext from "../../../Context/AppContext/AppContext";
+import "../../../css/homePage/products/Product.css";
 import PropTypes from "prop-types";
 
 const Product = ({ item }) => {
@@ -51,6 +52,9 @@ const Product = ({ item }) => {
             <s className="price-regular-item">
               {formatCurrency(item.price[0])}
             </s>
+          </div>
+          <div className="price-compare">
+            {/* Có thể thêm giá so sánh nếu cần */}
           </div>
           <div className="price-sale">
             <p className="price-sale-item">
