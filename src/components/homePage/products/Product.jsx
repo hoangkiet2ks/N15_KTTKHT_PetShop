@@ -44,11 +44,11 @@ const Product = ({ item }) => {
         </Link>
         <div className="price">
           <div className="price-regular">
-            <s className="price-regular-item">{formatCurrency(item.price[0])}đ</s>
+            <s className="price-regular-item">{formatCurrency(item.price[0])}</s>
           </div>
           <div className="price-sale">
             <p className="price-sale-item">
-              {formatCurrency((item.price[0] * (100 - item.discountPercentage)) / 100)}đ
+              {formatCurrency((item.price[0] * (100 - item.discountPercentage)) / 100)}
             </p>
           </div>
         </div>
