@@ -1,32 +1,79 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { useParams } from "react-router-dom";
 import { useProducts } from "../../Context/PreviewCartContext/ProductProvider";
-import { Container, Button } from "react-bootstrap";
+import axios from "axios";
+import { Container } from "react-bootstrap";
 import "../../css/productDetail/productInformation.css";
 
 const ProductInformation = () => {
-  const { id } = useParams(); // Lấy ID sản phẩm từ URL
-  const { products } = useProducts(); // Lấy danh sách sản phẩm từ context
-  const product = products.find((item) => item.id.toString() === id); // Tìm sản phẩm theo ID
+  const { id } = useParams();
+  const { products } = useProducts();
 
-  if (!product) {
-    return <h2 className="text-center mt-5">Sản phẩm không tồn tại!</h2>;
-  }
+  const [product, setProduct] = useState(null);
+  const [loading, setLoading] = useState(true);
 
-  const [selectedSize, setSelectedSize] = useState(product.size[0].label);
+  // ✅ Fetch product từ Context hoặc API
+  useEffect(() => {
+    const foundProduct = products.find((p) => p.id.toString() === id);
+    if (foundProduct) {
+      setProduct(foundProduct);
+      setLoading(false);
+    } else {
+      axios
+        .get(`http://localhost:3000/products/${id}`)
+        .then((res) => setProduct(res.data))
+        .finally(() => setLoading(false));
+    }
+  }, [id, products]);
+
+  // ✅ Tránh lỗi hooks bằng cách đặt hooks ngoài if
+  const hasFlavors = product?.flavors?.length > 0;
+  const hasTypes = product?.type?.length > 0;
+
+  const [selectedFlavor, setSelectedFlavor] = useState(null);
+  const [selectedSize, setSelectedSize] = useState("");
+  const [selectedType, setSelectedType] = useState(null);
   const [quantity, setQuantity] = useState(1);
 
-  const selectedIndex = product.size.findIndex(
-    (size) => size.label === selectedSize
-  );
+  // Cập nhật state khi product thay đổi
+  useEffect(() => {
+    if (product) {
+      setSelectedFlavor(
+        hasFlavors ? product.flavors.find((f) => f.available) || null : null
+      );
+      setSelectedSize(
+        hasFlavors
+          ? product.flavors?.[0]?.size?.[0]?.label || ""
+          : product.size?.[0]?.label || ""
+      );
+      setSelectedType(
+        hasTypes ? product.type.find((t) => t.available) || null : null
+      );
+    }
+  }, [product, hasFlavors, hasTypes]);
 
-  // Tính giá sau giảm
+  // Hiển thị loading nếu đang fetch API
+  if (loading) return <p>Loading...</p>;
+
+  // ✅ Nếu không tìm thấy sản phẩm, quay về trang chủ
+  if (!product) return <p>Không tìm thấy sản phẩm</p>;
+
+  // Tính giá tiền
+  const availableSizes = hasFlavors
+    ? selectedFlavor?.size?.filter((s) => s.available) || []
+    : product.size || [];
+
+  const selectedIndex = product.price?.findIndex(
+    (_, i) => availableSizes[i]?.label === selectedSize
+  );
+  const validIndex = selectedIndex !== -1 ? selectedIndex : 0;
+
   const pricePerUnit =
-    product.price[selectedIndex] * (1 - product.discountPercentage / 100);
+    (product.price?.[validIndex] || 0) * (1 - product.discountPercentage / 100);
   const totalPrice = quantity * pricePerUnit;
 
   return (
-    <Container className="product_information_container">
+    <Container>
       <div className="breadcrumb">
         <ul>
           <li>
@@ -37,42 +84,94 @@ const ProductInformation = () => {
         </ul>
       </div>
 
-      <h5 style={{ color: "#052D9D", fontWeight: "bold" }}>
-        {product.productName}
-      </h5>
-      <p>
-        <b>Thương hiệu:</b> {product.brandName}
-      </p>
+      <div className="product-name">
+        <p>{product.productName}</p>
+      </div>
+
+      <div className="brand-name">
+        <p>
+          <strong>Thương hiệu:</strong> {product.brandName}
+        </p>
+      </div>
 
       <div className="price">
-        <ul>
-          <li className="old-price">
-            {product.price[selectedIndex].toLocaleString()}đ
-          </li>
-          <li>|</li>
-          <li className="new-price">{pricePerUnit.toLocaleString()}đ</li>
-        </ul>
+        <span className="old-price">
+          {product.price[validIndex]?.toLocaleString()}đ
+        </span>
+        <span>|</span>
+        <span className="new-price">{pricePerUnit.toLocaleString()}đ</span>
       </div>
 
-      <div className="size">
-        <p>
-          <b>Size:</b> {selectedSize}
-        </p>
-        <div className="size-options">
-          {product.size.map((size, index) => (
-            <button
-              key={index}
-              className={`size-btn ${
-                selectedSize === size.label ? "selected" : ""
-              } ${!size.available ? "disabled" : ""}`}
-              onClick={() => size.available && setSelectedSize(size.label)}
-              disabled={!size.available}
-            >
-              {size.label}
-            </button>
-          ))}
+      {hasFlavors && (
+        <div className="flavor">
+          <p className="flavor-title">
+            <strong>Vị:</strong> {selectedFlavor?.label || ""}
+          </p>
+          <div className="flavor-options">
+            {product.flavors.map((flavor, index) => (
+              <button
+                key={index}
+                className={`flavor-btn ${
+                  selectedFlavor?.label === flavor.label ? "selected" : ""
+                } ${!flavor.available ? "disabled" : ""}`}
+                onClick={() => {
+                  if (flavor.available) {
+                    setSelectedFlavor(flavor);
+                    setSelectedSize(flavor.size?.[0]?.label || "");
+                  }
+                }}
+                disabled={!flavor.available}
+              >
+                {flavor.label}
+              </button>
+            ))}
+          </div>
         </div>
-      </div>
+      )}
+
+      {availableSizes.length > 0 && (
+        <div className="size">
+          <p className="size-title">
+            <strong>Size:</strong> {selectedSize}
+          </p>
+          <div className="size-options">
+            {availableSizes.map((size, index) => (
+              <button
+                key={index}
+                className={`size-btn ${
+                  selectedSize === size.label ? "selected" : ""
+                } ${!size.available ? "disabled" : ""}`}
+                onClick={() => size.available && setSelectedSize(size.label)}
+                disabled={!size.available}
+              >
+                {size.label}
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {hasTypes && !hasFlavors && (
+        <div className="type">
+          <p className="type-title">
+            <strong>Loại:</strong> {selectedType?.label || ""}
+          </p>
+          <div className="type-options">
+            {product.type.map((type, index) => (
+              <button
+                key={index}
+                className={`type-btn ${
+                  selectedType?.label === type.label ? "selected" : ""
+                } ${!type.available ? "disabled" : ""}`}
+                onClick={() => type.available && setSelectedType(type)}
+                disabled={!type.available}
+              >
+                {type.label}
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
 
       <div className="amount">
         <p>Số Lượng:</p>
@@ -94,19 +193,11 @@ const ProductInformation = () => {
 
       <div className="total-price">
         <p>
-          <b>Tổng số tiền:</b> {totalPrice.toLocaleString()}đ
+          <strong>Tổng số tiền:</strong> {totalPrice.toLocaleString()}đ
         </p>
       </div>
 
-      <Button className="add-to-cart-btn">Thêm Vào Giỏ Hàng</Button>
-
-      <div className="shipping-information">
-        <p>
-          <b>Miễn Phí Vận Chuyển</b>
-        </p>
-        <p>Tối đa 30K cho đơn hàng từ 500K</p>
-        <p>Hoả tốc 4h trong nội thành HCM</p>
-      </div>
+      <button className="add-to-cart-btn">Thêm Vào Giỏ Hàng</button>
     </Container>
   );
 };

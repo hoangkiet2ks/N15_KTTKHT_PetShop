@@ -15,13 +15,18 @@ export default function ProductListPage() {
 
   const [products, setProducts] = useState([]);
   const [filteredProducts, setFilteredProducts] = useState([]);
-  const [selectedSort, setSelectedSort] = useState("popular");
+  const [visibleCount, setVisibleCount] = useState(5);
+  const [selectedSort, setSelectedSort] = useState("default");
   const [selectedBrands, setSelectedBrands] = useState([]);
   const [selectedProductType, setSelectedProductType] = useState([]);
   const [priceRange, setPriceRange] = useState([0, 100000]);
   const [maxPrice, setMaxPrice] = useState(100000);
   const [brands, setBrands] = useState([]);
   const [types, setTypes] = useState([]);
+  const [itemsPerPage, setItemsPerPage] = useState(5);
+  const [showProductType, setShowProductType] = useState(true);
+  const [showBrands, setShowBrands] = useState(true);
+  const [showPriceRange, setShowPriceRange] = useState(true);
 
   useEffect(() => {
     axios
@@ -75,6 +80,17 @@ export default function ProductListPage() {
     setFilteredProducts(filtered);
   }, [products, selectedBrands, selectedProductType, priceRange, selectedSort]);
 
+  // Khi chọn số sản phẩm hiển thị, reset visibleCount
+  useEffect(() => {
+    setVisibleCount(itemsPerPage);
+  }, [itemsPerPage]);
+
+  const handleLoadMore = () => {
+    setVisibleCount((prev) =>
+      Math.min(prev + itemsPerPage, filteredProducts.length)
+    );
+  };
+
   return (
     <div className="container mt-4">
       <h2 className="text-center">
@@ -86,73 +102,124 @@ export default function ProductListPage() {
           className="me-3 p-3 bg-light rounded"
           style={{ width: "20%", minHeight: "800px" }}
         >
-          <div className="mb-4">
-            <h5 className="mb-4">Thương hiệu</h5>
-            {brands.map((brand, index) => (
-              <Form.Check
-                key={brand}
-                type="checkbox"
-                id={`brand-${index}`}
-                label={brand}
-                checked={selectedBrands.includes(brand)}
-                onChange={() =>
-                  setSelectedBrands((prev) =>
-                    prev.includes(brand)
-                      ? prev.filter((b) => b !== brand)
-                      : [...prev, brand]
-                  )
-                }
-              />
-            ))}
+          {/* Loại Sản Phẩm */}
+          <div className="mb-5">
+            <h5
+              className="d-flex justify-content-between align-items-center mb-5"
+              onClick={() => setShowProductType(!showProductType)}
+              style={{ cursor: "pointer" }}
+            >
+              Loại Sản Phẩm <span>{showProductType ? "−" : "+"}</span>
+            </h5>
+            {showProductType && (
+              <div>
+                {types.map((type, index) => (
+                  <Form.Check
+                    key={type}
+                    type="checkbox"
+                    id={`type-${index}`}
+                    label={type}
+                    checked={selectedProductType.includes(type)}
+                    onChange={() =>
+                      setSelectedProductType((prev) =>
+                        prev.includes(type)
+                          ? prev.filter((b) => b !== type)
+                          : [...prev, type]
+                      )
+                    }
+                  />
+                ))}
+              </div>
+            )}
           </div>
-          <div className="mb-4">
-            <h5 className="mb-4">Loại sản phẩm</h5>
-            {types.map((type, index) => (
-              <Form.Check
-                key={type}
-                type="checkbox"
-                id={`type-${index}`}
-                label={type}
-                checked={selectedProductType.includes(type)}
-                onChange={() =>
-                  setSelectedProductType((prev) =>
-                    prev.includes(type)
-                      ? prev.filter((b) => b !== type)
-                      : [...prev, type]
-                  )
-                }
-              />
-            ))}
+
+          {/* Thương Hiệu */}
+          <div className="mb-5">
+            <h5
+              className="d-flex justify-content-between align-items-center mb-5"
+              onClick={() => setShowBrands(!showBrands)}
+              style={{ cursor: "pointer" }}
+            >
+              Thương Hiệu <span>{showBrands ? "−" : "+"}</span>
+            </h5>
+            {showBrands && (
+              <div>
+                {brands.map((brand, index) => (
+                  <Form.Check
+                    key={brand}
+                    type="checkbox"
+                    id={`brand-${index}`}
+                    label={brand}
+                    checked={selectedBrands.includes(brand)}
+                    onChange={() =>
+                      setSelectedBrands((prev) =>
+                        prev.includes(brand)
+                          ? prev.filter((b) => b !== brand)
+                          : [...prev, brand]
+                      )
+                    }
+                  />
+                ))}
+              </div>
+            )}
           </div>
-          <div className="mb-4">
-            <h5 className="mb-4">Khoảng giá</h5>
-            <div className="d-flex gap-2 align-items-center">
-              <Form.Control
-                type="number"
-                name="min"
-                value={priceRange[0]}
-                onChange={(e) => setPriceRange([Number(e.target.value), priceRange[1]])}
-              />
-              <span>-</span>
-              <Form.Control
-                type="number"
-                name="max"
-                value={priceRange[1]}
-                onChange={(e) => setPriceRange([priceRange[0], Number(e.target.value)])}
-                max={maxPrice}
-              />
-            </div>
+
+          {/* Khoảng Giá */}
+          <div className="mb-5">
+            <h5
+              className="d-flex justify-content-between align-items-center mb-5"
+              onClick={() => setShowPriceRange(!showPriceRange)}
+              style={{ cursor: "pointer" }}
+            >
+              Khoảng Giá <span>{showPriceRange ? "−" : "+"}</span>
+            </h5>
+            {showPriceRange && (
+              <div className="d-flex gap-2 align-items-center">
+                <Form.Control
+                  type="number"
+                  name="min"
+                  value={priceRange[0]}
+                  onChange={(e) =>
+                    setPriceRange([Number(e.target.value), priceRange[1]])
+                  }
+                />
+                <span>-</span>
+                <Form.Control
+                  type="number"
+                  name="max"
+                  value={priceRange[1]}
+                  onChange={(e) =>
+                    setPriceRange([priceRange[0], Number(e.target.value)])
+                  }
+                  max={maxPrice}
+                />
+              </div>
+            )}
           </div>
         </div>
         <div className="flex-grow-1" style={{ width: "70%" }}>
           <div className="d-flex justify-content-end align-items-center mb-3">
-            <div className="d-flex align-items-center gap-2">
-              <div className="w-100 fw-bold">Sắp xếp theo</div>
+            <div className="d-flex justify-content-center align-items-center gap-3">
+              <Form.Select
+                value={itemsPerPage}
+                onChange={(e) => setItemsPerPage(Number(e.target.value))}
+                style={{ width: "80px" }}
+              >
+                <option value={5}>5</option>
+                <option value={10}>10</option>
+                <option value={15}>15</option>
+                <option value={20}>20</option>
+                <option value={25}>25</option>
+                <option value={30}>30</option>
+                <option value={50}>50</option>
+              </Form.Select>
+              <div className="fw-bold text-uppercase">Sắp xếp theo</div>
               <Form.Select
                 value={selectedSort}
                 onChange={(e) => setSelectedSort(e.target.value)}
+                style={{ width: "150px" }}
               >
-                <option value="popular">Bình thường</option>
+                <option value="default">Mặc định</option>
                 <option value="price_low">Giá thấp - cao</option>
                 <option value="price_high">Giá cao - thấp</option>
               </Form.Select>
@@ -160,9 +227,67 @@ export default function ProductListPage() {
           </div>
 
           <div className="product">
-            {filteredProducts.map((item) => (
+            {filteredProducts.slice(0, visibleCount).map((item) => (
               <ProductItem key={item.id} item={item} />
             ))}
+          </div>
+
+          <div className="text-center mt-4">
+            <p>
+              {filteredProducts.length === 0
+                ? "Không có sản phẩm nào"
+                : `1 - ${Math.min(visibleCount, filteredProducts.length)}`}
+            </p>
+
+            <div
+              className="progress"
+              style={{
+                height: "5px",
+                width: "200px",
+                margin: "0 auto",
+              }}
+            >
+              <div
+                className="progress-bar bg-primary"
+                role="progressbar"
+                style={{
+                  width: `${
+                    filteredProducts.length > 0
+                      ? (Math.min(visibleCount, filteredProducts.length) /
+                          filteredProducts.length) *
+                        100
+                      : 0
+                  }%`,
+                }}
+              ></div>
+            </div>
+
+            {visibleCount < filteredProducts.length ? (
+              <button
+                className="btn mt-2 px-5 py-2 rounded-pill"
+                style={{
+                  backgroundColor: "#E37133", // Cam đậm giống ảnh
+                  color: "white",
+                  fontWeight: "bold",
+                }}
+                onClick={handleLoadMore}
+              >
+                Xem Thêm
+              </button>
+            ) : (
+              <button
+                className="btn mt-2 px-5 py-2 rounded-pill"
+                style={{
+                  backgroundColor: "#F4A98E", // Cam nhạt hơn một chút
+                  color: "white",
+                  cursor: "not-allowed",
+                  fontWeight: "bold",
+                }}
+                disabled
+              >
+                Không Còn Sản Phẩm Nào
+              </button>
+            )}
           </div>
         </div>
       </div>
