@@ -13,7 +13,6 @@ const Product = ({ item }) => {
 
   const navigate = useNavigate();
   const handleClick = () => {
-    console.log("Navigating to:", `/product/${item.id}`);
     navigate(`/product/${item.id}`);
   };
 
@@ -32,12 +31,12 @@ const Product = ({ item }) => {
   };
 
   return (
-    <div className="card" onClick={handleClick}>
+    <div className="card">
       <div className="image">
         <img
           src={item.images[0]}
           className="card-img-top"
-          alt={item.productName}
+          alt={item.productName} onClick={handleClick}
         />
         <div className="addCart-box">
           <button className="btn btn-light" onClick={handleAddToCart}>
@@ -48,7 +47,7 @@ const Product = ({ item }) => {
 
       <div className="card-body">
         <h5 className="card-title">{item.brandName}</h5>
-        <Link to={`/product_detail/${item.id}`} className="product_description">
+        <Link to={`/product/${item.id}`} className="product_description">
           {item.productName}
         </Link>
         <div className="price">
