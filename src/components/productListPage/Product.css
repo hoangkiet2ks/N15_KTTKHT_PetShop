@@ -15,14 +15,18 @@
 }
 
 .product__item {
-  width: calc(25% - 15px);
+  width: calc(25% - 15px); /* Chia 4 cột và trừ khoảng cách */
   background: #fff;
   border-radius: 8px;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
   overflow: hidden;
   transition: transform 0.3s ease-in-out;
   position: relative;
-  padding-bottom: 10px;
+  padding-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Để nội dung căn đều */
+  align-items: center;
 }
 
 .product__item:hover {
@@ -35,12 +39,15 @@
   height: 200px;
   overflow: hidden;
   border-bottom: 1px solid #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .product__image img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain; /* Giữ nguyên tỉ lệ */
   transition: transform 0.3s ease-in-out;
 }
 
@@ -76,7 +83,7 @@
 
 .product__body {
   padding: 10px;
-  text-align: left;
+  text-align: center;
 }
 
 .product__title {
@@ -99,6 +106,7 @@
 
 .price {
   display: flex;
+  justify-content: center;
   align-items: center;
   font-size: 14px;
   font-weight: 600;
@@ -122,3 +130,67 @@
   color: red;
   font-weight: 700;
 }
+
+/* Nút mặc định */
+.load-more-btn {
+  width: 200px;
+  background-color: #E37133;
+  color: white;
+  font-weight: bold;
+  padding: 12px 32px;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* Hover: đổi màu */
+.load-more-btn:hover {
+  background-color: none;
+  border: 1px solid #111;
+}
+
+/* Khi loading */
+.load-more-btn.loading {
+  background-color: none;
+  cursor: not-allowed;
+}
+
+/* Custom loader nhiều màu */
+.custom-spinner {
+  width: 24px;
+  height: 24px;
+  border: 3px solid transparent;
+  border-top: 3px solid red;
+  border-right: 3px solid yellow;
+  border-bottom: 3px solid cyan;
+  border-left: 3px solid orange;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.related-products-swiper .swiper-slide {
+  display: flex;
+  flex-direction: column;
+  justify-content: stretch;
+  align-items: center;
+  height: 350px;
+}
+
+.related-products-swiper .product__item {
+  width: 100% !important;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Tránh nội dung bị co dãn lộn xộn */
+  height: 100%; /* Đảm bảo chiều cao cố định */
+}
+
+

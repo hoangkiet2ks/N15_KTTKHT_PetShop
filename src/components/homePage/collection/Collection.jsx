@@ -6,9 +6,10 @@ import catVeSinh from "../../../assets/img/collection-item/catVeSinh.webp";
 import doChoiMeo from "../../../assets/img/collection-item/doChoiMeo.webp";
 import nhaChoMeo from "../../../assets/img/collection-item/nhaChoMeo.webp";
 import suaTam from "../../../assets/img/collection-item/suaTam.webp";
+// import thucAnCho from "../../../assets/img/collection-item/thucAnCho.webp";
 
 export const collectionData = [
-  { name: "Pate Cho Mèo", slug:"pate-cho-meo", image: pateMeo1 },
+  { name: "Thức Ăn Cho Mèo", slug:"thuc-an-cho-meo", image: pateMeo1 },
   { name: "Thức Ăn Cho Chó", slug:"thuc-an-cho-cho", image: pateMeo2 },
   { name: "Cát Vệ Sinh Cho Mèo", slug:"cat-ve-sinh-cho-meo", image: catVeSinh },
   { name: "Đồ Chơi Cho Mèo", slug:"do-choi-cho-meo", image: doChoiMeo },

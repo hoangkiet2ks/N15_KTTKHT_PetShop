@@ -27,6 +27,7 @@ export default function ProductListPage() {
   const [showProductType, setShowProductType] = useState(true);
   const [showBrands, setShowBrands] = useState(true);
   const [showPriceRange, setShowPriceRange] = useState(true);
+  const [loading, setLoading] = useState(false);
 
   useEffect(() => {
     axios
@@ -86,9 +87,13 @@ export default function ProductListPage() {
   }, [itemsPerPage]);
 
   const handleLoadMore = () => {
-    setVisibleCount((prev) =>
-      Math.min(prev + itemsPerPage, filteredProducts.length)
-    );
+    setLoading(true);
+    setTimeout(() => {
+      setVisibleCount((prev) =>
+        Math.min(prev + itemsPerPage, filteredProducts.length)
+      );
+      setLoading(false);
+    }, 1000);
   };
 
   return (
@@ -232,7 +237,7 @@ export default function ProductListPage() {
             ))}
           </div>
 
-          <div className="text-center mt-4">
+          <div className="text-center mt-4 d-flex flex-column align-items-center">
             <p>
               {filteredProducts.length === 0
                 ? "Không có sản phẩm nào"
@@ -263,21 +268,17 @@ export default function ProductListPage() {
 
             {visibleCount < filteredProducts.length ? (
               <button
-                className="btn mt-2 px-5 py-2 rounded-pill"
-                style={{
-                  backgroundColor: "#E37133", // Cam đậm giống ảnh
-                  color: "white",
-                  fontWeight: "bold",
-                }}
+                className={`btn load-more-btn mt-3 ${loading ? "loading" : ""}`}
                 onClick={handleLoadMore}
+                disabled={loading}
               >
-                Xem Thêm
+                {loading ? <div className="custom-spinner"></div> : "Xem Thêm"}
               </button>
             ) : (
               <button
                 className="btn mt-2 px-5 py-2 rounded-pill"
                 style={{
-                  backgroundColor: "#F4A98E", // Cam nhạt hơn một chút
+                  backgroundColor: "#F4A98E",
                   color: "white",
                   cursor: "not-allowed",
                   fontWeight: "bold",
