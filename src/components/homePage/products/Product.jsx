@@ -5,7 +5,6 @@ import * as actions from "../../../Context/PreviewCartContext/actions";
 import { useContext } from "react";
 import AppContext from "../../../Context/AppContext/AppContext";
 import PropTypes from "prop-types";
-import "../../../css/homePage/products/Product.css";
 
 const Product = ({ item }) => {
   const { formatCurrency } = useContext(AppContext);
@@ -39,9 +38,9 @@ const Product = ({ item }) => {
           alt={item.productName} onClick={handleClick}
         />
         <div className="addCart-box">
-          <button className="btn btn-light" onClick={handleAddToCart}>
+          <a href="#" className="btn btn-light" onClick={handleAddToCart}>
             Thêm vào giỏ hàng
-          </button>
+          </a>
         </div>
       </div>
 
@@ -50,11 +49,14 @@ const Product = ({ item }) => {
         <Link to={`/product/${item.id}`} className="product_description">
           {item.productName}
         </Link>
-        <div className="price">
+        <div className="card-price">
           <div className="price-regular">
             <s className="price-regular-item">
               {formatCurrency(item.price[0])}
             </s>
+          </div>
+          <div className="price-compare">
+            {/* Có thể thêm giá so sánh nếu cần */}
           </div>
           <div className="price-sale">
             <p className="price-sale-item">
