@@ -1,14 +1,21 @@
-import { Link } from "react-router-dom";
+import "../../../css/homePage/products/Product.css";
+import { Link, useNavigate } from "react-router-dom";
 import { useCart } from "../../../Context/PreviewCartContext/hooks";
 import * as actions from "../../../Context/PreviewCartContext/actions";
 import { useContext } from "react";
 import AppContext from "../../../Context/AppContext/AppContext";
-import "../../../css/homePage/products/Product.css";
 import PropTypes from "prop-types";
+import "../../../css/homePage/products/Product.css";
 
 const Product = ({ item }) => {
   const { formatCurrency } = useContext(AppContext);
   const [, dispatch] = useCart();
+
+  const navigate = useNavigate();
+  const handleClick = () => {
+    console.log("Navigating to:", `/product/${item.id}`);
+    navigate(`/product/${item.id}`);
+  };
 
   const handleAddToCart = (e) => {
     e.preventDefault(); // Ngăn chặn chuyển trang khi click vào link
@@ -25,20 +32,17 @@ const Product = ({ item }) => {
   };
 
   return (
-    <div className="card">
+    <div className="card" onClick={handleClick}>
       <div className="image">
-        <Link to={`/product_detail/${item.id}`}>
-          <img
-            src={item.images[0]}
-            className="card-img-top"
-            alt={item.productName}
-          />
-        </Link>
-
+        <img
+          src={item.images[0]}
+          className="card-img-top"
+          alt={item.productName}
+        />
         <div className="addCart-box">
-          <a href="#" className="btn btn-light" onClick={handleAddToCart}>
+          <button className="btn btn-light" onClick={handleAddToCart}>
             Thêm vào giỏ hàng
-          </a>
+          </button>
         </div>
       </div>
 
@@ -52,9 +56,6 @@ const Product = ({ item }) => {
             <s className="price-regular-item">
               {formatCurrency(item.price[0])}
             </s>
-          </div>
-          <div className="price-compare">
-            {/* Có thể thêm giá so sánh nếu cần */}
           </div>
           <div className="price-sale">
             <p className="price-sale-item">
