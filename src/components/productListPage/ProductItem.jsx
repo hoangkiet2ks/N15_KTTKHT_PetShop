@@ -1,13 +1,13 @@
-import { useState } from "react";
+import { useContext, useState } from "react";
 import PropTypes from "prop-types";
 // import { motion } from "framer-motion";
 import { Link, useNavigate } from "react-router-dom";
-// import AppContext from "../../Context/AppContext/AppProvider";
+import AppContext from "../../Context/AppContext/AppContext";
 
 function ProductItem({ item }) {
   const [currentImage, setCurrentImage] = useState(item.images[0]);
   const navigate = useNavigate();
-  // const { formatCurrency } = useContext(AppContext);
+  const { formatCurrency } = useContext(AppContext);
 
   const handleClick = () => {
     navigate(`/product/${item.id}`);
@@ -63,11 +63,11 @@ function ProductItem({ item }) {
         </Link>
         <div className="price">
           <div className="price__regular">
-            <s>{item.price[0]}đ</s>
+            <s>{formatCurrency(Number(item.price[0]))}</s>
           </div>
           <span className="price__separator">|</span>
           <div className="price__sale">
-            {(item.price[0] * (100 - item.discountPercentage)) / 100}đ
+            {formatCurrency(Number(item.price[0] * (100 - item.discountPercentage)) / 100)}
           </div>
         </div>
       </div>

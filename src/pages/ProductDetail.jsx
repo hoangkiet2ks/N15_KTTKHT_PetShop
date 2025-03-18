@@ -4,6 +4,7 @@ import { Col, Container, Row } from "react-bootstrap";
 import ImageCarousel from "../components/productDetail/ImageCarousel";
 import ProductInformation from "../components/productDetail/ProductInformation";
 import ProductDescription from "../components/productDetail/ProductDescription";
+import RelatedProduct from "./RelatedProduct";
 
 const ProductDetail = () => {
   const { id } = useParams(); // Lấy id từ URL
@@ -31,6 +32,9 @@ const ProductDetail = () => {
         <Col>
           <ProductDescription product={product} />
         </Col>
+      </Row>
+      <Row>
+        <RelatedProduct category = {product.category}/>
       </Row>
     </Container>
   );
