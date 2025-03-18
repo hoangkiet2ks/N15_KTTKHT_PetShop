@@ -1,14 +1,19 @@
-import { Link } from "react-router-dom";
+import "../../../css/homePage/products/Product.css";
+import { Link, useNavigate } from "react-router-dom";
 import { useCart } from "../../../Context/PreviewCartContext/hooks";
 import * as actions from "../../../Context/PreviewCartContext/actions";
 import { useContext } from "react";
 import AppContext from "../../../Context/AppContext/AppContext";
-import "../../../css/homePage/products/Product.css";
 import PropTypes from "prop-types";
 
 const Product = ({ item }) => {
   const { formatCurrency } = useContext(AppContext);
   const [, dispatch] = useCart();
+
+  const navigate = useNavigate();
+  const handleClick = () => {
+    navigate(`/product/${item.id}`);
+  };
 
   const handleAddToCart = (e) => {
     e.preventDefault(); // Ngăn chặn chuyển trang khi click vào link
@@ -19,6 +24,7 @@ const Product = ({ item }) => {
       description: item.description,
       originalPrice: item.price[0],
       salePrice: (item.price[0] * (100 - item.discountPercentage)) / 100,
+      size: item.size
     };
     console.log("Adding product to cart:", product);
     dispatch(actions.addToCart(product));
@@ -27,14 +33,11 @@ const Product = ({ item }) => {
   return (
     <div className="card">
       <div className="image">
-        <Link to={`/product_detail/${item.id}`}>
-          <img
-            src={item.images[0]}
-            className="card-img-top"
-            alt={item.productName}
-          />
-        </Link>
-
+        <img
+          src={item.images[0]}
+          className="card-img-top"
+          alt={item.productName} onClick={handleClick}
+        />
         <div className="addCart-box">
           <a href="#" className="btn btn-light" onClick={handleAddToCart}>
             Thêm vào giỏ hàng
@@ -44,10 +47,10 @@ const Product = ({ item }) => {
 
       <div className="card-body">
         <h5 className="card-title">{item.brandName}</h5>
-        <Link to={`/product_detail/${item.id}`} className="product_description">
+        <Link to={`/product/${item.id}`} className="product_description">
           {item.productName}
         </Link>
-        <div className="price">
+        <div className="card-price">
           <div className="price-regular">
             <s className="price-regular-item">
               {formatCurrency(item.price[0])}
@@ -78,6 +81,7 @@ Product.propTypes = {
     description: PropTypes.string,
     price: PropTypes.arrayOf(PropTypes.number).isRequired,
     discountPercentage: PropTypes.number.isRequired,
+    size: PropTypes.arrayOf(PropTypes.string).isRequired,
   }).isRequired,
 };
 

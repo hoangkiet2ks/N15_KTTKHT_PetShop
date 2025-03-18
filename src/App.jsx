@@ -11,7 +11,7 @@ import NewsEvent1 from "./components/news/NewsEvent1";
 import NotFound from "./pages/NotFound";
 import ScrollToTop from "./utils/ScrollToTop";
 import Cart from "./components/previewCart/Cart";
-import ProductListPage from "./components/productListPage";
+import ProductListPage from "./components/productListPage/ProductListPage";
 
 const App = () => {
   console.log("App loaded");
@@ -24,7 +24,7 @@ const App = () => {
           <Route path="/" element={<HomePage />} />
           <Route path="/news" element={<EventList />} />
           <Route path="/news-event-1" element={<NewsEvent1 />} />
-          <Route path="/product_detail/:id" element={<ProductDetail />} />
+          <Route path="/product/:id" element={<ProductDetail />} />
           <Route path="/checkout" element={<Checkout />} />
           <Route path="/cart" element={<Cart />} />
           <Route path="/products/:slug" element={<ProductListPage />} />

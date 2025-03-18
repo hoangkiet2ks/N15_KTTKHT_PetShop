@@ -1,40 +1,48 @@
 import { useState } from "react";
-import { useParams } from "react-router-dom";
-
-import { useProducts } from "../../Context/PreviewCartContext/ProductProvider";
 import { Container, Button } from "react-bootstrap";
+import { useParams } from "react-router-dom";
+import { useProducts } from "../../Context/PreviewCartContext/ProductProvider";
 import "../../css/productDetail/productDescription.css";
 
 const ProductDescription = () => {
-  const { id } = useParams(); // Lấy ID từ URL
-  const { products } = useProducts(); // Lấy danh sách sản phẩm từ context
-  const product = products.find((item) => item.id.toString() === id); // Tìm sản phẩm theo ID
+  const { id } = useParams();
+  const { products } = useProducts();
+  const [expanded, setExpanded] = useState(false);
 
-  if (!product) {
-    return <h2 className="text-center mt-5">Sản phẩm không tồn tại!</h2>;
+  // Kiểm tra nếu products rỗng
+  if (!products || products.length === 0) {
+    return <p className="text-danger">Không tìm thấy sản phẩm</p>;
   }
 
-  const [expanded, setExpanded] = useState(false);
-  const handleToggle = () => setExpanded(!expanded);
+  const product = products.find((p) => p.id.toString() === id);
+
+  if (!product) {
+    return <p className="text-danger">Sản phẩm không tồn tại</p>;
+  }
+
+  const handleToggle = () => {
+    setExpanded(!expanded);
+  };
 
   return (
     <Container
-      style={{ marginBottom: "100px" }}
       className="product_description_tab"
+      style={{ marginBottom: "100px" }}
     >
-      <h4>{product.descriptions[0].title}</h4>
+      <h4>{product.descriptions?.[0]?.title || "Thông tin sản phẩm"}</h4>
       <div>
         <p style={{ textAlign: "center" }}>
-          <b>{product.product_name}</b>
+          <b>{product.productName}</b>
         </p>
         <p>
-          <b>Thương hiệu:</b> {product.brand_name}
+          <b>Thương hiệu:</b> {product.brandName}
         </p>
+        <p>{product.descriptions?.[0]?.content || "Không có mô tả"}</p>
 
         <div
           className={`content-container ${expanded ? "expanded" : "collapsed"}`}
         >
-          {product.descriptions.map((desc, index) => (
+          {product.descriptions?.map((desc, index) => (
             <div key={index}>
               <p>
                 <b>{desc.title}:</b>

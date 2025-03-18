@@ -1,5 +1,6 @@
 import { createContext, useContext, useEffect, useState } from "react";
 import axios from "axios";
+import PropTypes from "prop-types";
 
 export const ProductContext = createContext();
 
@@ -24,6 +25,10 @@ const ProductProvider = ({ children }) => {
       {children}
     </ProductContext.Provider>
   );
+};
+
+ProductProvider.propTypes = {
+  children: PropTypes.node.isRequired,
 };
 
 export const useProducts = () => {

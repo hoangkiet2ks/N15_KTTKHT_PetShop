@@ -57785,7 +57785,7 @@
           "available": true
         }
       ],
-      "category": "Pate Cho Mèo",
+      "category": "Thức Ăn Cho Chó",
       "descriptions": [
         {
           "title": "Mô tả",
@@ -58013,6 +58013,268 @@
             "Giúp tăng cường sức đề kháng, phòng tránh bệnh tật",
             "Duy trì cơ thể cân đối, đốt cháy lượng mỡ dư thừa, cho các chú chó vóc dáng đẹp"
           ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "productName": "Thức Ăn Hạt Điều Trị Bệnh Tiết Niệu Cho Mèo Royal Canin Urinary S/O",
+      "brandName": "Royal Canin",
+      "rating": 4.5,
+      "price": [169000, 439000, 600000, 1100000],
+      "discountPercentage": 3.5,
+      "productType": "Thức ăn điều trị bệnh",
+      "images": [
+        "http://cityzoo.vn/img_data/images/HINH-SP-08.jpg",
+        "http://cityzoo.vn/img_data/images/HINH-SP-08.jpg"
+      ],
+      "size": [
+        { "label": "400g", "available": true },
+        { "label": "1.5kg", "available": true },
+        { "label": "4kg", "available": true },
+        { "label": "7kg", "available": false }
+      ],
+      "category": "Thức Ăn Cho Mèo",
+      "descriptions": [
+        {
+          "title": "Mô tả",
+          "content": "Royal Canin Urinary S/O là thức ăn hạt được thiết kế đặc biệt cho mèo trưởng thành có vấn đề về tiết niệu, giúp hỗ trợ làm tan sỏi struvite và ngăn ngừa sự hình thành sỏi oxalate. Công thức này tạo môi trường nước tiểu không thuận lợi cho sự phát triển của tinh thể, đồng thời khuyến khích mèo uống nhiều nước hơn."
+        },
+        {
+          "title": "Lợi ích",
+          "content": [
+            "Hỗ trợ làm tan sỏi struvite",
+            "Ngăn ngừa sỏi oxalate",
+            "Tăng cường sức khỏe đường tiết niệu"
+          ]
+        },
+        {
+          "title": "Thành phần",
+          "content": "Gạo, gluten ngô, bột gà, mỡ gà, bột lúa mì, chất xơ đậu, hương vị tự nhiên, muối, dầu cá, canxi sulfat, kali clorua, vitamin (A, D3, E), khoáng chất (kẽm, sắt, mangan), chiết xuất cúc vạn thọ..."
+        },
+        {
+          "title": "Chỉ định",
+          "content": [
+            "Sỏi Struvite: Hòa tan sỏi Struvite và giảm nguy cơ tái phát.",
+            "Sỏi Canxi Oxalate: Giảm nguy cơ tái phát."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "productName": "Thức Ăn Hạt Điều Trị Tiêu Hóa Cho Mèo Royal Canin Gastrointestinal",
+      "brandName": "Royal Canin",
+      "rating": 4.7,
+      "price": [55000, 119000, 229000, 500000],
+      "discountPercentage": 4.0,
+      "productType": "Thức ăn điều trị bệnh",
+      "images": [
+        "https://product.hstatic.net/1000217401/product/66_ddf8ef85c195445e8ea4c8f4272414cb.png",
+        "https://product.hstatic.net/1000217401/product/65_940b5b19bf4a44fda00b576dae1f3a07.png"
+      ],
+      "size": [
+        { "label": "400g", "available": true },
+        { "label": "2kg", "available": true },
+        { "label": "4kg", "available": false },
+        { "label": "8kg", "available": true }
+      ],
+      "category": "Thức Ăn Cho Mèo",
+      "descriptions": [
+        {
+          "title": "Mô tả",
+          "content": "Royal Canin Gastrointestinal là thức ăn điều trị dành cho mèo gặp vấn đề về tiêu hóa như tiêu chảy, viêm ruột hoặc khó tiêu. Công thức chứa protein dễ tiêu hóa và chất xơ cân bằng giúp hỗ trợ hệ tiêu hóa khỏe mạnh, đồng thời cung cấp năng lượng cần thiết cho mèo hồi phục."
+        },
+        {
+          "title": "Lợi ích",
+          "content": [
+            "Hỗ trợ sức khỏe đường ruột",
+            "Giảm triệu chứng tiêu hóa",
+            "Tăng cường hấp thụ chất dinh dưỡng"
+          ]
+        },
+        {
+          "title": "Thành phần",
+          "content": "Bột gà, gạo nấu bia, gluten ngô, mỡ gà, chất xơ đậu, men khô, dầu cá, psyllium, fructo-oligosaccharides (FOS), vitamin (B1, B6, B12), khoáng chất (canxi, phốt pho), chiết xuất hương thảo..."
+        },
+        {
+          "title": "Khuyến cáo",
+          "content": [
+            "Trong trường hợp mèo mắc chứng đường ruột cấp tính, để cải thiện đường ruột yêu cầu phải kiểm soát dinh dưỡng ít nhất 3 tuần. Đối với những chú mèo mắc chứng mãn tính nên duy trì sử dụng chế độ ăn Royal Canin Gastrointestinal suốt đời."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "productName": "Bánh Thưởng Cho Mèo Royal Canin Original Feline Treats",
+      "brandName": "Royal Canin",
+      "rating": 4.3,
+      "price": [50000, 110000, 195000],
+      "discountPercentage": 6.0,
+      "productType": "Bánh thưởng mèo",
+      "images": [
+        "https://www.vietpet.net/wp-content/uploads/2018/09/banh-thuong-cho-meo-royal-canin-veterinary-diet-original-feline-768x768.jpg",
+        "https://www.vietpet.net/wp-content/uploads/2018/09/banh-thuong-cho-meo-royal-canin-veterinary-diet-original-feline.jpg"
+      ],
+      "size": [
+        { "label": "220g", "available": true },
+        { "label": "500g", "available": false },
+        { "label": "1kg", "available": true }
+      ],
+      "category": "Thức Ăn Cho Mèo",
+      "descriptions": [
+        {
+          "title": "Mô tả",
+          "content": "Royal Canin Original Feline Treats là loại bánh thưởng thơm ngon dành cho mèo trưởng thành, phù hợp với mọi kích cỡ và độ tuổi. Bánh được thiết kế ít calo, giàu vitamin và axit béo omega, giúp hỗ trợ sức khỏe tổng thể và giữ cho bộ lông của mèo bóng mượt."
+        },
+        {
+          "title": "Lợi ích",
+          "content": [
+            "Hỗ trợ sức khỏe da và lông",
+            "Ít calo, phù hợp với chế độ ăn kiêng",
+            "Tăng cường gắn kết với mèo"
+          ]
+        },
+        {
+          "title": "Thành phần",
+          "content": "Bột gà, ngô, gluten lúa mì, mỡ gà, hương vị tự nhiên, dầu cá, vitamin (A, E, D3), khoáng chất (kẽm, selen), chiết xuất hương thảo, chất chống oxy hóa..."
+        },
+        {
+          "title": "Hướng dẫn sử dụng",
+          "content": [
+            "Chọn snack cho mèo phù hợp với tuổi, giống, sở thích và nhu cầu dinh dưỡng của mèo.",
+            "Không cho mèo ăn quá nhiều snack, chỉ nên cho ăn từ 5-10% lượng calo hàng ngày của mèo.",
+            "Luôn cung cấp đủ nước sạch cho mèo khi cho ăn snack.",
+            "Bảo quản snack cho mèo ở nơi khô ráo, thoáng mát và kín đáo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "productName": "Thức Ăn Hạt Cho Mèo Trưởng Thành Nuôi Trong Nhà Royal Canin Indoor 27",
+      "brandName": "Royal Canin",
+      "rating": 4,
+      "price": [100000, 220000, 400000, 800000, 180000],
+      "discountPercentage": 5.2,
+      "productType": "Thức ăn hạt",
+      "images": [
+        "https://paddy.vn/cdn/shop/files/thuc-an-cho-meo-royal-canin-indoor.jpg?v=1724921575",
+        "https://paddy.vn/cdn/shop/files/indoor.jpg?v=1724921575"
+      ],
+      "size": [
+        { "label": "400g", "available": true },
+        { "label": "2kg", "available": true },
+        { "label": "4kg", "available": false },
+        { "label": "10kg", "available": true },
+        { "label": "Túi Chia 1kg", "available": false }
+      ],
+      "category": "Thức Ăn Cho Mèo",
+      "descriptions": [
+        {
+          "title": "Mô tả",
+          "content": "Thức ăn Royal Canin Indoor sẽ là sự lựa chọn phù hợp với bé cưng của bạn. Được thiết kế với mức độ calo vừa phải, hạt Royal Canin giúp mèo hạn chế tăng trọng lượng. Các sợi psyllium và các chất đạm dễ tiêu hóa có trong thức ăn cũng giúp loại bỏ búi lông trong bụng và giảm thiểu mùi hôi khó chịu trong hộp cát. Dạng hạt khô độc đáo còn giúp mèo giảm sự tích tụ của cao răng và mảng bám."
+        },
+        {
+          "title": "Lợi ích",
+          "content": [
+            "Giảm mùi hôi chất thải",
+            "Quản lý cân nặng",
+            "Điều chỉnh búi lông"
+          ]
+        },
+        {
+          "title": "Thành phần",
+          "content": "Bột gà, ngô, gạo nấu bia, gluten ngô, lúa mì, mỡ gà, gluten lúa mì, hương vị tự nhiên, gạo lứt, chất xơ đậu, trấu, bột củ cải khô, dầu thực vật, canxi sulfat, men khô chưng cất ngũ cốc, dầu cá, chiết xuất hương thảo..."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "productName": "Thức Ăn Hạt Cho Mèo Con Royal Canin Kitten 36",
+      "brandName": "Royal Canin",
+      "rating": 5,
+      "price": [100000, 220000, 400000, 800000, 180000],
+      "discountPercentage": 4.2,
+      "productType": "Thức ăn hạt",
+      "images": [
+        "https://paddy.vn/cdn/shop/products/thuc-an-hat-meo-con-royal-canin-kitten-36-paddy-1.jpg?v=1737351672",
+        "https://paddy.vn/cdn/shop/products/B_nsaoFIT324KG.png?v=1737351672"
+      ],
+      "size": [
+        { "label": "400g", "available": true },
+        { "label": "2kg", "available": true },
+        { "label": "4kg", "available": true },
+        { "label": "10kg", "available": false },
+        { "label": "Túi Chia 1kg", "available": false }
+      ],
+      "category": "Thức Ăn Cho Mèo",
+      "descriptions": [
+        {
+          "title": "Mô tả",
+          "content": "Thương hiệu: Royal Canin. Phù hợp cho: Mèo con (từ 4 đến 12 tháng tuổi). Thức ăn cho mèo Royal Canin Kitten hỗ trợ sức khỏe của mèo con bằng việc cung cấp các chất dinh dưỡng chính xác dựa trên nghiên cứu của các nhà khoa học từ ROYAL CANIN. Trong giai đoạn tăng trưởng, hệ thống tiêu hóa của mèo con chưa phát triển đầy đủ, chính vì vậy ROYAL CANIN Kitten thúc đẩy sự cân bằng hệ vi sinh đường ruột, hỗ trợ sự phát triển khỏe mạnh."
+        },
+        {
+          "title": "Lợi ích",
+          "content": [
+            "Hỗ trợ quá trình tăng trưởng và phát triển toàn diện.",
+            "Thúc đẩy phát triển xương và khớp.",
+            "Giúp hệ tiêu hóa khỏe mạnh. Tăng cường sức đề kháng.",
+            "Hạn chế mùi hôi phân."
+          ]
+        },
+        {
+          "title": "Thành phần",
+          "content": "Protein gia cầm, gạo, protein thực vật, chất béo động vật, bột bắp, protein động vật, bột lúa mì, gluten bắp,..."
+        },
+        {
+          "title": "Hướng dẫn sử dụng",
+          "content": [
+            "Chia làm 2-3 bữa/ngày",
+            "Lượng cho ăn hàng ngày được khuyến nghị (gam mỗi ngày) theo trọng lượng cơ thể (kg) và hình dáng của mèo.",
+            "Khẩu phần ăn hàng ngày có thể thay đổi liên quan đến nhiệt độ môi trường, lối sống của mèo (trong nhà-ngoài trời), tính khí và hoạt động của mèo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "productName": "Hạt Cho Mèo Mọi Lứa Tuổi Catsrang",
+      "brandName": "Catsrang",
+      "rating": 3,
+      "price": [100000, 220000, 400000, 800000, 180000],
+      "discountPercentage": 5.2,
+      "productType": "Thức ăn hạt",
+      "images": [
+        "https://paddy.vn/cdn/shop/files/hat-cho-meo-catsrang-moi-do-tuoi_2.png?v=1704521168",
+        "https://paddy.vn/cdn/shop/products/hat-catsrang-cho-meo-moi-lua-tuoi-paddy-2.jpg?v=1702264312"
+      ],
+      "size": [
+        { "label": "400g", "available": true },
+        { "label": "1kg", "available": true },
+        { "label": "2kg", "available": true },
+        { "label": "3kg", "available": true },
+        { "label": "5g", "available": true }
+      ],
+      "category": "Thức Ăn Cho Mèo",
+      "descriptions": [
+        {
+          "title": "Mô tả",
+          "content": "Thương hiệu: Catsrang. Với đặc tính dễ tiêu, hạt Catsrang giúp mèo đi phân rắn và giảm thiểu mùi hôi khó chịu. Ngăn ngừa lông vón cục trong ruột mèo. Hàm lượng dinh dưỡng cân bằng, catsrang phù hợp trong việc cải thiện da lông, phòng tránh bệnh quáng gà ở mèo. Sử dụng protein cao cấp tốt cho hệ tiêu hóa. Đặc biệt, sản phẩm không sử dụng chất bảo quản, chất kháng sinh, phẩm màu hay hương liệu nhân tạo khác."
+        },
+        {
+          "title": "Lợi ích",
+          "content": [
+            "Hỗ trợ quá trình tăng trưởng và phát triển toàn diện.",
+            "Ngăn ngừa lông vón cục trong ruột mèo.",
+            "Giúp hệ tiêu hóa khỏe mạnh, tăng cường sức đề kháng.",
+            "Hạn chế mùi hôi phân."
+          ]
+        },
+        {
+          "title": "Thành phần",
+          "content": "Protein gia cầm, gạo, protein thực vật, chất béo động vật, bột bắp, protein động vật, bột lúa mì, gluten bắp,..."
         }
       ]
     },
@@ -58447,6 +58709,12 @@
           "label": "Chó Con - Gà: Tăng trưởng",
           "available": true
         }
+        { "label": "Gà & Bò (Tím): Fit & Firm", "available": true },
+        { "label": "Gà & Vịt (Cam): Tăng Cường Miễn Dịch", "available": true },
+        { "label": "Gà & Gan (Vàng): Hỗ trợ tiêu hóa", "available": true },
+        { "label": "Gà & Gà tây: Kiểm soát cân nặng", "available": true },
+        { "label": "Gà & Cá hồi: Dưỡng da lông", "available": true },
+        { "label": "Chó Con - Gà: Tăng trưởng", "available": true }
       ],
       "category": "Thức Ăn Cho Chó",
       "descriptions": [
@@ -58648,6 +58916,12 @@
       "price": [15000],
       "discountPercentage": 3.2,
       "productType": "Pate dạng thạch",
+      "productName": "Pate Mèo Dạng Thạch Nekko Jelly 70g",
+      "brandName": "Nekko",
+      "rating": 5,
+      "price": [100000, 220000, 300000],
+      "discountPercentage": 3.2,
+      "productType": "Thức ăn ướt",
       "images": [
         "https://paddy.vn/cdn/shop/files/1_78c33f70-06c0-46ef-b797-ee0902a8c6c0.png?v=1719993845",
         "https://paddy.vn/cdn/shop/products/pate-nekko-thach-jelly-cho-meo-moi-lua-tuoi-70g-paddy-3.jpg?v=1719993845"
@@ -58674,6 +58948,37 @@
         {
           "title": "Hướng dẫn sử dụng",
           "content": "Nên cho ăn kèm với các loại thức ăn khác để đáp ứng đủ nhu cầu dinh dưỡng và luôn cung cấp nước sạch cho các bé. 1.5-4 túi/ngày đối với mèo trọng lượng 1-3 kg. 4-7 túi/ngày đối với mèo trọng lượng 3-5 kg. Lượng thức ăn mỗi bữa có thể điều chỉnh phù hợp với kích thước, cân nặng, độ tuổi và mức hoạt động của mèo. Dùng trực tiếp không cần hâm nóng. Bảo quản và lưu trữ ở nơi mát mẻ, khô thoáng. Sau khi mở miệng gói sốt, nên dùng hết trong vòng tối đa 3 ngày."
+      "category": "Thức Ăn Cho Mèo",
+      "descriptions": [
+        {
+          "title": "Mô tả",
+          "content": "Thương hiệu: Nekko, Phù hợp cho: Mèo (từ 6 tháng tuổi trở lên), Nếu bạn đang tìm kiếm một loại pate mèo chất lượng thì không thể bỏ qua Pate Nekko Jelly. Pate Nekko được cung cấp bởi công ty Unicorn Public Co Nhật Bản, có cơ sở sản xuất tại Thái Lan. Với công nghệ tiên tiến và công thức đặc biệt tạo ra hương vị ngon miệng tuyệt vời, Pate Nekko dễ dàng chinh phục được khẩu vị các bé mèo. Các sản phẩm đều trong một quy trình khép kín, bảo đảm vệ sinh an toàn thực phẩm, đảm bảo sức khỏe cho mèo cưng."
+        },
+        {
+          "title": "Lợi ích",
+          "content": [
+            "Cung cấp Protein nguyên chất từ thịt cá chất lượng cao, đủ năng lượng cần thiết trong một bữa ăn cho mèo",
+            "Tạo điều kiện phát triển hình thể, cơ bắp một cách tốt nhất.",
+            "Thân thiện với đường ruột, bảo vệ sức khỏe và nâng cao hiệu quả hệ tiêu hóa.",
+            "Cung cấp axit amin cần thiết đóng vai trò vô cùng quan trọng giúp mèo phát triển trí não, hệ thần kinh.",
+            "Dạng nước sốt giúp các bé mèo dễ ăn, dễ hấp thụ, đồng thời tăng thêm tính ngon miệng, bổ sung năng lượng tức thời."
+          ]
+        },
+        {
+          "title": "Thành phần",
+          "content": "Cá ngừ, Bột rau câu, Chất điều vị, Prebiotic, Fructooligosacchares, Vitamin E, Taurine, Dầu cá."
+        },
+        {
+          "title": "Hướng dẫn sử dụng",
+          "content": [
+            "Nên cho ăn kèm với các loại thức ăn khác để đáp ứng đủ nhu cầu dinh dưỡng và luôn cung cấp nước sạch cho các bé.",
+            "1.5-4 túi/ngày đối với mèo trọng lượng 1-3 kg.",
+            "4-7 túi/ngày đối với mèo trọng lượng 3-5 kg.",
+            "Lượng thức ăn mỗi bữa có thể điều chỉnh phù hợp với kích thước, cân nặng, độ tuổi và mức hoạt động của mèo.",
+            "Dùng trực tiếp không cần hâm nóng.",
+            "Bảo quản và lưu trữ ở nơi mát mẻ, khô thoáng.",
+            "Sau khi mở miệng gói sốt, nên dùng hết trong vòng tối đa 3 ngày."
+          ]
         }
       ]
     },
@@ -58684,6 +58989,13 @@
       "rating": 5,
       "price": [27000],
       "discountPercentage": 3.2,
+      "id": 20,
+      "productName": "Pate Mèo Kit Cat Sữa Dê Bổ Sung Canxi (Lon 85g)",
+      "brandName": "Kit Cat",
+      "rating": 5,
+      "price": [100000, 220000, 300000],
+      "discountPercentage": 3.2,
+      "productType": "Thức ăn ướt",
       "images": [
         "https://paddy.vn/cdn/shop/files/pate-meo-kit-cat-sua-de.png?v=1704517162",
         "https://paddy.vn/cdn/shop/products/pate-kit-cat-sua-de-bo-sung-canxi-cho-meo-lon-85g-paddy-3.jpg?v=1697772389"
@@ -58698,18 +59010,25 @@
         {
           "title": "Mô tả",
           "content": "Thương hiệu: Kit Cat. Thức ăn hoàn hảo cho những bé mèo có dạ dày yếu hoặc tiêu hoá kém. Giảm chất nhày và viêm dạ dày. Sữa dê có đặc tính chống viêm và tăng cường miễn dịch. Nhờ chứa vitamin, khoáng vi lượng, axit béo, enzym tốt cho sức khoẻ. Sức khoẻ sẽ được cải thiện rõ rệt sau khi bổ sung sữa dê."
+      "category": "Thức Ăn Cho Mèo",
+      "descriptions": [
+        {
+          "title": "Mô tả",
+          "content": "Thương hiệu: Nekko, Thức ăn hoàn hảo cho những bé mèo có dạ dày yếu hoặc tiêu hoá kém. Giảm chất nhày và viêm dạ dày. Sữa dê có đặc tính chống viêm và tăng cuờng miễn dịch. Nhờ chứa vitamin , khoáng vi lượng , axit béo , enzym tốt cho sức khoẻ. Sức khoẻ sẽ được cải thiện rõ sau khi bổ sung sữa dê "
         },
         {
           "title": "Lợi ích",
           "content": [
             "Giảm chất nhày và viêm dạ dày.",
             "Chống viêm và tăng cường miễn dịch.",
+            "Chống viêm và tăng cuờng miễn dịch.",
             "Thân thiện với đường ruột, bảo vệ sức khỏe và nâng cao hiệu quả hệ tiêu hóa."
           ]
         },
         {
           "title": "Thành phần",
           "content": "Crude Protein: Min 11.0%, Crude Fat: Min 1.0%, Crude Fiber: Max 1.0%, Crush Ash: Max 1.0%, Moisture: Max 84.0%, Energy (Kcal.): Max 70.0 Kcal/100g, Calories – 70.0 Kcal/hộp."
+          "content": "Crude Protein: Min 11.0 %, Crude Fat: Min 1.0 %, Crude Fiber: Max 1.0 %, Crush Ash: Max 1.0 %, Moisture: Max 84.0 %, Energy(Kcal.): Max 70.0 Kcal/100g, Calories – 70.0 Kcal / hộp"
         }
       ]
     },
@@ -58720,6 +59039,13 @@
       "rating": 5,
       "price": [40000],
       "discountPercentage": 5.2,
+      "id": 21,
+      "productName": "Pate Mèo Trưởng Thành Nutri Plan Chăm Sóc Sức Khỏe",
+      "brandName": "Nutri Plan",
+      "rating": 5,
+      "price": [100000, 220000, 300000],
+      "discountPercentage": 5.2,
+      "productType": "Thức ăn ướt",
       "images": [
         "https://paddy.vn/cdn/shop/files/Pate-chuc-nang-Nutri-Plan-can-nang-xuong-khop.jpg?v=1733909545",
         "https://paddy.vn/cdn/shop/files/Pate-chuc-nang-Nutri-Plan-long-da.jpg?v=1733909545"
@@ -58734,6 +59060,11 @@
         {
           "title": "Mô tả",
           "content": "Pate chức năng Nutri Plan dành cho mèo trưởng thành. Sản xuất tại: Dongwon, 68 Mabang-ro, Seocho-gu, Seoul, Hàn Quốc."
+      "category": "Thức ăn cho mèo",
+      "descriptions": [
+        {
+          "title": "Mô tả",
+          "content": "Thông tin sản phẩm Pate chức năng Nutri Plan. Đối tượng sử dụng: Mèo trưởng thành. Sản xuất tại: Dongwon, 68 Mabang-ro, Seocho-gu, Seoul, Hàn Quốc."
         },
         {
           "title": "Lợi ích",
@@ -58741,6 +59072,9 @@
             "Hỗ trợ da lông khỏe đẹp, bóng mượt.",
             "Tốt cho hệ tiêu hóa và đường tiết niệu.",
             "Kiểm soát cân nặng và bảo vệ xương khớp."
+            "Pate chức năng Nutri Plan da lông khoẻ đẹp bóng mượt.",
+            "Pate chức năng Nutri Plan đường ruột & tiết niệu.",
+            "Pate chức năng Nutri Plan kiểm soát cân nặng & xương khớp."
           ]
         },
         {
@@ -58750,5 +59084,203 @@
       ]
     }    
     
+          "content": "Chất béo Omega-3, Vitamin và khoáng chất Dongwon, Inulin, Nguyên liệu 100% từ cá ngừ Dongwon, Inulin Canxi, Men tiêu hóa, Chiết xuất Yucca, Chiết xuất quả nam việt quất, Chất xơ, Đường Maltodextrin, Chiết xuất hạt cỏ sữa, Glucosamin, Bột sụn cá mập, Saponin, Vitamin E, Cá ngừ thịt đỏ, Chiết xuất hồng sâm."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "productName": "Pate Cho Chó Bị Dị Ứng Royal Canin Hypoallergenic 400g",
+      "brandName": "Royal Canin",
+      "rating": 5,
+      "price": [150000],
+      "discountPercentage": 3,
+      "productType": "Thức ăn điều trị bệnh",
+      "images": [
+        "https://paddy.vn/cdn/shop/files/1_6ee22dcd-2281-48d4-86b5-d3da3f7bed5a.png?v=1697452144",
+        "https://paddy.vn/cdn/shop/files/45.jpg?v=1697014557"
+      ],
+      "category": "Thức Ăn Cho Chó",
+      "descriptions": [
+        {
+          "title": "Mô tả",
+          "content": "Pate Cho Chó Royal Canin Hypoallergenic là sản phẩm thức ăn ướt dành cho chó trưởng thành bị dị ứng thực phẩm hoặc không dung nạp thức ăn. Sản phẩm được sản xuất bởi thương hiệu Royal Canin nổi tiếng của Pháp, với các thành phần dinh dưỡng cao cấp giúp hỗ trợ điều trị và phòng ngừa các vấn đề về da và đường ruột ở chó. Khi nghi ngờ chó dị ứng thực phẩm hoặc không dung nạp thức ăn, có thể cho chó đổi sang chế độ ăn Royal Canin Hypoallergenic mà không cần bước chuyển đổi (quy tắc đổi thức ăn 7 ngày)."
+        },
+        {
+          "title": "Thành phần",
+          "content": "Gạo, protein đậu nành phân lập, chất béo động vật, gan gia cầm thủy phân, củ cải đường, khoáng chất, dầu đậu nành, dầu cá, fructo-oligo-sacarit, dầu borage, chiết xuất cúc vạn thọ (lutein), protein đậu nành, gan gia cầm, gạo..."
+        },
+        {
+          "title": "Hướng dẫn sử dụng",
+          "content": [
+            "Những chú chó viêm da mãn tính cần kiểm soát dinh dưỡng có thể duy trì sử dụng Hypoallergenic suốt đời. Nên chia khẩu phần ăn ở bảng dưới thành 2 bữa chính trong ngày.",
+            "Bảo quản nơi thoáng mát"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "productName": "Thức Ăn Cho Chó Royal Canin Mini Dermacomfort – Hỗ Trợ Viêm Da",
+      "brandName": "Royal Canin",
+      "rating": 4.8,
+      "price": [340000, 1570000],
+      "discountPercentage": 5,
+      "productType": "Thức ăn điều trị bệnh",
+      "images": [
+        "https://paddy.vn/cdn/shop/files/Thuc-an-cho-cho-Royal-Cani-Mini-Dermacomfort.jpg",
+        "https://paddy.vn/cdn/shop/products/2_1e6a2354-f5ce-4fba-b35a-f9b073e344e6.jpg",
+        "https://paddy.vn/cdn/shop/files/f01poayq0vdol7kbrbnt-1024x1024.webp"
+      ],
+      "size": [
+        { "label": "1kg", "available": true },
+        { "label": "8kg", "available": true }
+      ],
+      "category": "Thức Ăn Cho Chó",
+      "descriptions": [
+        {
+          "title": "Mô tả",
+          "content": "Thức ăn khô Royal Canin Mini Dermacomfort là công thức dinh dưỡng giúp giảm nguy cơ kích ứng da và duy trì bộ lông khỏe mạnh. Dành cho chó trưởng thành có làn da nhạy cảm hoặc dễ bị viêm da."
+        },
+        {
+          "title": "Thành phần",
+          "content": "Protein thủy phân, tinh bột ngô, chất béo động vật, bột lúa mì, gạo, bột cá, dầu cá, chiết xuất nấm men, dầu đậu nành, bột củ cải đường, khoáng chất, chiết xuất cúc vạn thọ (lutein)..."
+        },
+        {
+          "title": "Hướng dẫn sử dụng",
+          "content": [
+            "Sử dụng hàng ngày theo khẩu phần hướng dẫn trên bao bì.",
+            "Để nơi khô ráo, tránh ánh nắng trực tiếp."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "productName": "Thức Ăn Cho Chó Con Royal Canin Gastrointestinal Puppy",
+      "brandName": "Royal Canin",
+      "rating": 4.9,
+      "price": [450000],
+      "discountPercentage": 4,
+      "productType": "Thức ăn tươi",
+      "images": [
+        "https://paddy.vn/cdn/shop/files/RoyalCaninGastrointestinalPuppy.jpg",
+        "https://paddy.vn/cdn/shop/files/Hinhsptachn_n_5.png",
+        "https://paddy.vn/cdn/shop/files/royal-canin-gastro-intestinal-kitten-dry-food-ne35.jpg"
+      ],
+      "size": [{ "label": "2kg", "available": true }],
+      "category": "Thức Ăn Cho Chó",
+      "descriptions": [
+        {
+          "title": "Mô tả",
+          "content": "Royal Canin Gastrointestinal Puppy là thức ăn chuyên dụng cho chó con bị rối loạn tiêu hóa, giúp hỗ trợ hệ tiêu hóa và tăng cường sức khỏe đường ruột."
+        },
+        {
+          "title": "Thành phần",
+          "content": "Gạo, bột gia cầm, chất béo động vật, bột củ cải đường, dầu cá, dầu đậu nành, men bia, khoáng chất, vitamin, FOS, MOS..."
+        },
+        {
+          "title": "Hướng dẫn sử dụng",
+          "content": [
+            "Chia khẩu phần ăn thành nhiều bữa nhỏ trong ngày.",
+            "Luôn cung cấp đủ nước sạch cho thú cưng.",
+            "Bảo quản nơi thoáng mát, tránh ẩm ướt."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "productName": "Thức Ăn Tươi Cho Chó Mèo Mastercare Vị Gà 500g",
+      "brandName": "Mastercare",
+      "rating": 4.9,
+      "price": [32000],
+      "discountPercentage": 0,
+      "productType": "Thức ăn tươi",
+      "images": [
+        "https://mastercareforpet.com/wp-content/uploads/2022/09/Thit-ga-600x600.jpg",
+        "https://mastercareforpet.com/wp-content/uploads/2022/09/vn-11134207-7qukw-liscgi1h97maed-600x600.webp",
+        "https://mastercareforpet.com/wp-content/uploads/2022/09/Vi-ga-thanh-phan-600x600.jpg"
+      ],
+      "size": [{ "label": "500g", "available": true }],
+      "category": "Thức Ăn Cho Chó",
+      "descriptions": [
+        {
+          "title": "Mô tả",
+          "content": "Thức ăn tươi cho chó mèo Mastercare vị gà được chế biến từ 65% thịt gà tươi kết hợp với 35% rau củ như cà rốt, bí đỏ, khoai lang tím và khoai lang Nhật. Sản phẩm cung cấp đầy đủ dưỡng chất cần thiết cho thú cưng trong quá trình phát triển."
+        },
+        {
+          "title": "Lợi ích",
+          "content": [
+            "Hỗ trợ phát triển thể lực toàn diện từ giai đoạn còn bé.",
+            "Cải thiện hệ miễn dịch, giúp hoạt động hiệu quả hơn.",
+            "Ngăn ngừa rụng lông, xơ lông.",
+            "Cung cấp lượng đạm cao, đáp ứng nhu cầu dinh dưỡng hàng ngày.",
+            "Nguyên liệu tươi ngon, bổ sung nhiều vitamin và khoáng chất."
+          ]
+        },
+        {
+          "title": "Hướng dẫn sử dụng",
+          "content": [
+            "Rã đông tự nhiên bằng cách ngâm nước và xào không dầu với chảo hoặc thêm nước nấu với nồi.",
+            "Rã đông qua đêm trong ngăn mát tủ lạnh và chế biến như thịt gà bình thường.",
+            "Có thể thêm rau củ, trứng, cơm,… trộn cùng thịt gà tươi để tăng khẩu phần và giúp thú cưng ngon miệng hơn."
+          ]
+        },
+        {
+          "title": "Bảo quản",
+          "content": [
+            "Bảo quản lưu trữ ở ngăn đông tủ lạnh, nhiệt độ dưới 0 độ C.",
+            "Thịt sau khi rã đông, nếu ăn tươi sống thì nên sử dụng hết trong ngày.",
+            "Thịt sau khi nấu chín, có thể trữ trong ngăn mát tủ lạnh không quá 3 ngày."
+          ]
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "productName": "Pate Tươi The Pet Cho Chó Mèo Biếng Ăn (1kg)",
+      "brandName": "The Pet",
+      "rating": 5,
+      "price": [85000, 105000, 150000, 165000],
+      "discountPercentage": 12.5,
+      "productType": "Thức ăn tươi",
+      "images": [
+        "https://paddy.vn/cdn/shop/files/123.jpg?v=1692494835",
+        "https://paddy.vn/cdn/shop/products/pate-tuoi-the-pet-cho-cho-meo-bieng-an-1kg-ship-nowgrab-2h-paddy-10.png?v=1691391171",
+        "https://paddy.vn/cdn/shop/products/pate-tuoi-the-pet-cho-cho-meo-bieng-an-1kg-ship-nowgrab-2h-paddy-11.jpg?v=1691391171"
+      ],
+      "type": [
+        { "label": "Hỗn Hợp Gà", "available": true },
+        { "label": "Gà Cá", "available": true },
+        { "label": "Cá Ngừ", "available": true },
+        { "label": "Cá Nước Ngọt (Viêm Da)", "available": true },
+        { "label": "Heo (Viêm Da)", "available": true },
+        { "label": "Gà Collagen", "available": true }
+      ],
+      "category": "Thức Ăn Cho Chó",
+      "descriptions": [
+        {
+          "title": "Mô tả",
+          "content": "Pate Tươi The Pet được làm từ 100% nguyên liệu tự nhiên, không độn rau củ, chứa độ ẩm và đạm tự nhiên cao từ 60-84%. Sản phẩm cung cấp năng lượng cao, trung bình ở mức 400kcal/kg, giúp ngăn ngừa sỏi thận và phù hợp cho chó mèo biếng ăn hoặc kén ăn."
+        },
+        {
+          "title": "Lợi ích",
+          "content": [
+            "Hỗ trợ cung cấp đầy đủ dưỡng chất cho thú cưng.",
+            "Ngăn ngừa sỏi thận nhờ công thức siêu cấp nước.",
+            "Nguyên liệu tự nhiên, không chứa chất độn, đảm bảo an toàn cho sức khỏe."
+          ]
+        },
+        {
+          "title": "Hướng dẫn sử dụng",
+          "content": [
+            "Sản phẩm có thể sử dụng trực tiếp, không cần chế biến hay hâm nóng.",
+            "Bảo quản trong ngăn mát tủ lạnh.",
+            "Sử dụng trong ngày sau khi mở bao bì."
+          ]
+        }
+      ]
+    }
   ]
 }
