@@ -24,6 +24,7 @@ const Product = ({ item }) => {
       description: item.description,
       originalPrice: item.price[0],
       salePrice: (item.price[0] * (100 - item.discountPercentage)) / 100,
+      size: item.size
     };
     console.log("Adding product to cart:", product);
     dispatch(actions.addToCart(product));
