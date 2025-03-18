@@ -57707,7 +57707,12 @@
       "productName": "Thức Ăn Hạt Cho Chó Mọi Lứa Tuổi Hữu Cơ Natural Core M50 Gà & Cá Hồi",
       "brandName": "Natural Core",
       "rating": 5,
-      "price": [62000, 260000, 680000, 1130000],
+      "price": [
+        62000,
+        260000,
+        680000,
+        1130000
+      ],
       "discountPercentage": 5.2,
       "productType": "Thức ăn hữu cơ",
       "images": [
@@ -57716,10 +57721,22 @@
         "https://paddy.vn/cdn/shop/products/hat-natural-core-m50-ga-and-ca-hoi-cho-cho-moi-lua-tuoi-paddy-2.jpg"
       ],
       "size": [
-        { "label": "Túi mini 400g", "available": true },
-        { "label": "2kg", "available": true },
-        { "label": "5kg", "available": false },
-        { "label": "Bao 10kg", "available": true }
+        {
+          "label": "Túi mini 400g",
+          "available": true
+        },
+        {
+          "label": "2kg",
+          "available": true
+        },
+        {
+          "label": "5kg",
+          "available": false
+        },
+        {
+          "label": "Bao 10kg",
+          "available": true
+        }
       ],
       "category": "Thức Ăn Cho Chó",
       "descriptions": [
@@ -57742,7 +57759,11 @@
       "productName": "Thức Ăn Hạt Cho Chó Hữu Cơ Natural Core ECO Value Gấp Đôi Thịt",
       "brandName": "Natural Core",
       "rating": 4.8,
-      "price": [250000, 630000, 1670000],
+      "price": [
+        250000,
+        630000,
+        1670000
+      ],
       "discountPercentage": 10,
       "productType": "Thức ăn hữu cơ",
       "images": [
@@ -57751,9 +57772,18 @@
         "https://paddy.vn/cdn/shop/products/hat-huu-co-natural-core-puppy-vi-cuu-cho-cho-con-paddy-3.jpg"
       ],
       "size": [
-        { "label": "1kg", "available": true },
-        { "label": "2.4kg", "available": false },
-        { "label": "Bao 7kg", "available": true }
+        {
+          "label": "1kg",
+          "available": true
+        },
+        {
+          "label": "2.4kg",
+          "available": false
+        },
+        {
+          "label": "Bao 7kg",
+          "available": true
+        }
       ],
       "category": "Pate Cho Mèo",
       "descriptions": [
@@ -57772,7 +57802,11 @@
       "productName": "Thức Ăn Hạt Chay Cho Chó Hữu Cơ Natural Core - Gạo Lứt, Khoai Lang & Nhân Sâm",
       "brandName": "Natural Core",
       "rating": 4.8,
-      "price": [88000, 270000, 1250000],
+      "price": [
+        88000,
+        270000,
+        1250000
+      ],
       "discountPercentage": 10,
       "productType": "Thức ăn hữu cơ",
       "images": [
@@ -57781,9 +57815,18 @@
         "https://paddy.vn/cdn/shop/products/hat-huu-co-natural-core-puppy-vi-cuu-cho-cho-con-paddy-3.jpg"
       ],
       "size": [
-        { "label": "Túi Lẻ 400g", "available": true },
-        { "label": "1kg", "available": true },
-        { "label": "6kg", "available": true }
+        {
+          "label": "Túi Lẻ 400g",
+          "available": true
+        },
+        {
+          "label": "1kg",
+          "available": true
+        },
+        {
+          "label": "6kg",
+          "available": true
+        }
       ],
       "category": "Thức Ăn Cho Chó",
       "descriptions": [
@@ -57811,7 +57854,11 @@
       "productName": "Hạt Mềm Cho Chó Già Zenith Senior",
       "brandName": "Zenith",
       "rating": 5,
-      "price": [55000, 205000, 455000],
+      "price": [
+        55000,
+        205000,
+        455000
+      ],
       "discountPercentage": 10,
       "productType": "Thức ăn không ngũ cốc",
       "images": [
@@ -57820,12 +57867,20 @@
         "https://paddy.vn/cdn/shop/products/hat-mem-zenith-senior-cho-cho-gia-paddy-3.jpg"
       ],
       "size": [
-        { "label": "Túi Lẻ 300g", "available": true },
-        { "label": "1.kg", "available": false },
-        { "label": "3kg", "available": false }
+        {
+          "label": "Túi Lẻ 300g",
+          "available": true
+        },
+        {
+          "label": "1.kg",
+          "available": false
+        },
+        {
+          "label": "3kg",
+          "available": false
+        }
       ],
       "category": "Thức Ăn Cho Chó",
-
       "descriptions": [
         {
           "title": "Mô tả",
@@ -57861,7 +57916,11 @@
       "productName": "Hạt Mềm Cho Chó Con Zenith Adult",
       "brandName": "Zenith",
       "rating": 5,
-      "price": [58000, 230000, 495000],
+      "price": [
+        58000,
+        230000,
+        495000
+      ],
       "discountPercentage": 10,
       "productType": "Thức ăn không ngũ cốc",
       "images": [
@@ -57870,9 +57929,18 @@
         "https://paddy.vn/cdn/shop/products/Zenith-puppy-cho-con.jpg"
       ],
       "size": [
-        { "label": "Túi Lẻ 300g", "available": true },
-        { "label": "1.kg", "available": true },
-        { "label": "3kg", "available": false }
+        {
+          "label": "Túi Lẻ 300g",
+          "available": true
+        },
+        {
+          "label": "1.kg",
+          "available": true
+        },
+        {
+          "label": "3kg",
+          "available": false
+        }
       ],
       "category": "Thức Ăn Cho Chó",
       "descriptions": [
@@ -57903,7 +57971,11 @@
       "productName": "Hạt Mềm Cho Chó Trưởng Thành Zenith Adult",
       "brandName": "Zenith",
       "rating": 5,
-      "price": [58000, 230000, 495000],
+      "price": [
+        58000,
+        230000,
+        495000
+      ],
       "discountPercentage": 10,
       "productType": "Thức ăn không ngũ cốc",
       "images": [
@@ -57912,9 +57984,18 @@
         "https://paddy.vn/cdn/shop/products/hat-mem-zenith-adult-cho-cho-truong-thanh-paddy-2.png"
       ],
       "size": [
-        { "label": "Túi Lẻ 300g", "available": true },
-        { "label": "1.kg", "available": true },
-        { "label": "3kg", "available": false }
+        {
+          "label": "Túi Lẻ 300g",
+          "available": true
+        },
+        {
+          "label": "1.kg",
+          "available": true
+        },
+        {
+          "label": "3kg",
+          "available": false
+        }
       ],
       "category": "Thức Ăn Cho Chó",
       "descriptions": [
@@ -57940,7 +58021,12 @@
       "productName": "Hạt Ganador Adult Cho Chó Trưởng Thành Vị Gà Quay",
       "brandName": "Ganador",
       "rating": 5,
-      "price": [22000, 155000, 350000, 950000],
+      "price": [
+        22000,
+        155000,
+        350000,
+        950000
+      ],
       "discountPercentage": 4.5,
       "productType": "Thức ăn hạt",
       "images": [
@@ -57949,10 +58035,22 @@
         "https://paddy.vn/cdn/shop/products/hat-ganador-adult-cho-cho-truong-thanh-vi-ga-quay-paddy-4.jpg"
       ],
       "size": [
-        { "label": "400g", "available": true },
-        { "label": "3kg", "available": true },
-        { "label": "10kg", "available": true },
-        { "label": "20kg", "available": true }
+        {
+          "label": "400g",
+          "available": true
+        },
+        {
+          "label": "3kg",
+          "available": true
+        },
+        {
+          "label": "10kg",
+          "available": true
+        },
+        {
+          "label": "20kg",
+          "available": true
+        }
       ],
       "category": "Thức Ăn Cho Chó",
       "descriptions": [
@@ -57980,13 +58078,17 @@
         }
       ]
     },
-
     {
       "id": 14,
       "productName": "Thức Ăn Cho Chó Trên 6 Tháng ANF 6Free Hữu Cơ",
       "brandName": "ANF",
       "rating": 5,
-      "price": [46000, 79000, 420000, 1150000],
+      "price": [
+        46000,
+        79000,
+        420000,
+        1150000
+      ],
       "discountPercentage": 4.5,
       "productType": "Thức ăn hạt",
       "images": [
@@ -58000,34 +58102,69 @@
           "label": "Cừu",
           "available": true,
           "size": [
-            { "label": "400g", "available": true },
-            { "label": "3kg", "available": false },
-            { "label": "10kg", "available": true },
-            { "label": "20kg", "available": true }
+            {
+              "label": "400g",
+              "available": true
+            },
+            {
+              "label": "3kg",
+              "available": false
+            },
+            {
+              "label": "10kg",
+              "available": true
+            },
+            {
+              "label": "20kg",
+              "available": true
+            }
           ]
         },
         {
           "label": "Vịt",
           "available": true,
           "size": [
-            { "label": "400g", "available": true },
-            { "label": "3kg", "available": true },
-            { "label": "10kg", "available": true },
-            { "label": "20kg", "available": false }
+            {
+              "label": "400g",
+              "available": true
+            },
+            {
+              "label": "3kg",
+              "available": true
+            },
+            {
+              "label": "10kg",
+              "available": true
+            },
+            {
+              "label": "20kg",
+              "available": false
+            }
           ]
         },
         {
           "label": "Cá hồi",
           "available": false,
           "size": [
-            { "label": "400g", "available": false },
-            { "label": "3kg", "available": false },
-            { "label": "10kg", "available": false },
-            { "label": "20kg", "available": false }
+            {
+              "label": "400g",
+              "available": false
+            },
+            {
+              "label": "3kg",
+              "available": false
+            },
+            {
+              "label": "10kg",
+              "available": false
+            },
+            {
+              "label": "20kg",
+              "available": false
+            }
           ]
         }
       ],
-
       "category": "Thức Ăn Cho Chó",
       "descriptions": [
         {
@@ -58054,13 +58191,18 @@
         }
       ]
     },
-
     {
       "id": 15,
       "productName": "Hạt Ganador Adult Cho Chó Trưởng Thành Vị Cừu & Gạo",
       "brandName": "Ganador",
       "rating": 5,
-      "price": [25000, 75000, 175000, 420000, 1220000],
+      "price": [
+        25000,
+        75000,
+        175000,
+        420000,
+        1220000
+      ],
       "discountPercentage": 4.5,
       "productType": "Thức ăn hạt",
       "images": [
@@ -58070,11 +58212,26 @@
         "https://paddy.vn/cdn/shop/products/hat-ganador-adult-cho-cho-truong-thanh-vi-cuu-and-gao-paddy-9.png"
       ],
       "size": [
-        { "label": "400g", "available": true },
-        { "label": "1.5kg", "available": true },
-        { "label": "3kg", "available": true },
-        { "label": "10kg", "available": true },
-        { "label": "20kg", "available": true }
+        {
+          "label": "400g",
+          "available": true
+        },
+        {
+          "label": "1.5kg",
+          "available": true
+        },
+        {
+          "label": "3kg",
+          "available": true
+        },
+        {
+          "label": "10kg",
+          "available": true
+        },
+        {
+          "label": "20kg",
+          "available": true
+        }
       ],
       "category": "Thức Ăn Cho Chó",
       "descriptions": [
@@ -58102,13 +58259,14 @@
         }
       ]
     },
-
     {
       "id": 16,
       "productName": "Pate TƯƠI The Pet Cho Chó Mèo Biếng Ăn (1kg)",
       "brandName": "The Pet",
       "rating": 5,
-      "price": [120000],
+      "price": [
+        120000
+      ],
       "discountPercentage": 4.5,
       "productType": "Thức ăn ướt",
       "images": [
@@ -58118,13 +58276,34 @@
         "https://paddy.vn/cdn/shop/products/pate-tuoi-the-pet-cho-cho-meo-bieng-an-1kg-ship-nowgrab-2h-paddy-4.jpg"
       ],
       "type": [
-        { "label": "Hỗn Hợp Gà", "available": true },
-        { "label": "Gà Cá", "available": true },
-        { "label": "Cá Ngừ", "available": true },
-        { "label": "Cá Nước Ngọt (Viêm Da)", "available": true },
-        { "label": "Cá Trích", "available": true },
-        { "label": "Cá Collagen", "available": true },
-        { "label": "Gan (Gà)", "available": true }
+        {
+          "label": "Hỗn Hợp Gà",
+          "available": true
+        },
+        {
+          "label": "Gà Cá",
+          "available": true
+        },
+        {
+          "label": "Cá Ngừ",
+          "available": true
+        },
+        {
+          "label": "Cá Nước Ngọt (Viêm Da)",
+          "available": true
+        },
+        {
+          "label": "Cá Trích",
+          "available": true
+        },
+        {
+          "label": "Cá Collagen",
+          "available": true
+        },
+        {
+          "label": "Gan (Gà)",
+          "available": true
+        }
       ],
       "category": "Thức Ăn Cho Chó",
       "descriptions": [
@@ -58151,13 +58330,14 @@
         }
       ]
     },
-
     {
       "id": 17,
       "productName": "Pate Cho Chó Pate Monge Nhiều Vị 100g (Nhập Khẩu Ý)",
       "brandName": "Monge",
       "rating": 5,
-      "price": [25000],
+      "price": [
+        25000
+      ],
       "discountPercentage": 4.5,
       "productType": "Thức ăn ướt",
       "images": [
@@ -58167,13 +58347,34 @@
         "https://paddy.vn/cdn/shop/products/pate-monge-nhieu-vi-thom-ngon-cho-cho-100g-nhap-khau-y-paddy-5.jpg"
       ],
       "type": [
-        { "label": "Cá ngừ", "available": true },
-        { "label": "Gà tây", "available": true },
-        { "label": "Gà & rau", "available": true },
-        { "label": "Vịt", "available": true },
-        { "label": "Cá hồi", "available": true },
-        { "label": "Heo", "available": true },
-        { "label": "Heo & thơm", "available": true }
+        {
+          "label": "Cá ngừ",
+          "available": true
+        },
+        {
+          "label": "Gà tây",
+          "available": true
+        },
+        {
+          "label": "Gà & rau",
+          "available": true
+        },
+        {
+          "label": "Vịt",
+          "available": true
+        },
+        {
+          "label": "Cá hồi",
+          "available": true
+        },
+        {
+          "label": "Heo",
+          "available": true
+        },
+        {
+          "label": "Heo & thơm",
+          "available": true
+        }
       ],
       "category": "Thức Ăn Cho Chó",
       "descriptions": [
@@ -58206,13 +58407,14 @@
         }
       ]
     },
-
     {
       "id": 18,
       "productName": "Pate Cho Chó Mọi Lứa Tuổi MooChie Gà Sốt 85g (Thái Lan)",
       "brandName": "Moochie",
       "rating": 5,
-      "price": [17000],
+      "price": [
+        17000
+      ],
       "discountPercentage": 4.5,
       "productType": "Thức ăn ướt",
       "images": [
@@ -58221,12 +58423,30 @@
         "https://paddy.vn/cdn/shop/files/pate-cho-moochie-85g-thai-lan_3.png"
       ],
       "type": [
-        { "label": "Gà & Bò (Tím): Fit & Firm", "available": true },
-        { "label": "Gà & Vịt (Cam): Tăng Cường Miễn Dịch", "available": true },
-        { "label": "Gà & Gan (Vàng): Hỗ trợ tiêu hóa", "available": true },
-        { "label": "Gà & Gà tây: Kiểm soát cân nặng", "available": true },
-        { "label": "Gà & Cá hồi: Dưỡng da lông", "available": false },
-        { "label": "Chó Con - Gà: Tăng trưởng", "available": true }
+        {
+          "label": "Gà & Bò (Tím): Fit & Firm",
+          "available": true
+        },
+        {
+          "label": "Gà & Vịt (Cam): Tăng Cường Miễn Dịch",
+          "available": true
+        },
+        {
+          "label": "Gà & Gan (Vàng): Hỗ trợ tiêu hóa",
+          "available": true
+        },
+        {
+          "label": "Gà & Gà tây: Kiểm soát cân nặng",
+          "available": true
+        },
+        {
+          "label": "Gà & Cá hồi: Dưỡng da lông",
+          "available": false
+        },
+        {
+          "label": "Chó Con - Gà: Tăng trưởng",
+          "available": true
+        }
       ],
       "category": "Thức Ăn Cho Chó",
       "descriptions": [
@@ -58253,9 +58473,282 @@
         },
         {
           "title": "Hướng dẫn sử dụng",
-          "content": ["Chó 2-4 kg: 3-4 gói/ngày.", "Chó 5-10kg: 5-9 gói/ngày."]
+          "content": [
+            "Chó 2-4 kg: 3-4 gói/ngày.",
+            "Chó 5-10kg: 5-9 gói/ngày."
+          ]
         }
       ]
-    }
+    },
+    {
+      "id": 19,
+      "productName": "Thức Ăn Hạt Cho Mèo Trưởng Thành Nuôi Trong Nhà Royal Canin Indoor 27",
+      "brandName": "Royal Canin",
+      "rating": 4,
+      "price": [
+        27000
+      ],
+      "discountPercentage": 4.5,
+      "productType": "Thức ăn khô",
+      "images": [
+        "https://paddy.vn/cdn/shop/files/thuc-an-cho-meo-royal-canin-indoor.jpg?v=1724921575",
+        "https://paddy.vn/cdn/shop/files/indoor.jpg?v=1724921575"
+      ],
+      "size": [
+        {
+          "label": "400g",
+          "available": true
+        },
+        {
+          "label": "2kg",
+          "available": true
+        },
+        {
+          "label": "4kg",
+          "available": true
+        },
+        {
+          "label": "10kg",
+          "available": true
+        },
+        {
+          "label": "Túi Chia 1kg",
+          "available": true
+        }
+      ],
+      "category": "Pate Cho Mèo",
+      "descriptions": [
+        {
+          "title": "Mô tả",
+          "content": "Thức ăn Royal Canin Indoor sẽ là sự lựa chọn phù hợp với bé cưng của bạn. Được thiết kế với mức độ calo vừa phải, hạt Royal Canin giúp mèo hạn chế tăng trọng lượng. Các sợi psyllium và các chất đạm dễ tiêu hóa có trong thức ăn cũng giúp loại bỏ búi lông trong bụng và giảm thiểu mùi hôi khó chịu trong hộp cát. Dạng hạt khô độc đáo còn giúp mèo giảm sự tích tụ của cao răng và mảng bám."
+        },
+        {
+          "title": "Lợi ích",
+          "content": [
+            "Giảm mùi hôi chất thải",
+            "Quản lý cân nặng",
+            "Điều chỉnh búi lông"
+          ]
+        },
+        {
+          "title": "Thành phần",
+          "content": "Bột gà, ngô, gạo nấu bia, gluten ngô, lúa mì, mỡ gà, gluten lúa mì, hương vị tự nhiên, gạo lứt, chất xơ đậu, trấu, bột củ cải khô, dầu thực vật, canxi sulfat, men khô chưng cất ngũ cốc, dầu cá, chiết xuất hương thảo..."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "productName": "Thức Ăn Hạt Cho Mèo Con Royal Canin Kitten 36",
+      "brandName": "Royal Canin",
+      "rating": 5,
+      "price": [120000],
+      "discountPercentage": 4.2,
+      "productType": "Thức ăn khô",
+      "images": [
+        "https://paddy.vn/cdn/shop/products/thuc-an-hat-meo-con-royal-canin-kitten-36-paddy-1.jpg?v=1737351672",
+        "https://paddy.vn/cdn/shop/products/B_nsaoFIT324KG.png?v=1737351672"
+      ],
+      "size": [
+        { "label": "400g", "available": true },
+        { "label": "2kg", "available": true },
+        { "label": "4kg", "available": true },
+        { "label": "10kg", "available": false },
+        { "label": "Túi Chia 1kg", "available": false }
+      ],
+      "category": "Pate Cho Mèo",
+      "descriptions": [
+        {
+          "title": "Mô tả",
+          "content": "Thức ăn cho mèo Royal Canin Kitten hỗ trợ sức khỏe của mèo con bằng việc cung cấp các chất dinh dưỡng chính xác dựa trên nghiên cứu của các nhà khoa học từ ROYAL CANIN. Trong giai đoạn tăng trưởng, hệ thống tiêu hóa của mèo con chưa phát triển đầy đủ, chính vì vậy ROYAL CANIN Kitten thúc đẩy sự cân bằng hệ vi sinh đường ruột, hỗ trợ sự phát triển khỏe mạnh."
+        },
+        {
+          "title": "Lợi ích",
+          "content": [
+            "Hỗ trợ quá trình tăng trưởng và phát triển toàn diện.",
+            "Thúc đẩy phát triển xương và khớp.",
+            "Giúp hệ tiêu hóa khỏe mạnh. Tăng cường sức đề kháng.",
+            "Hạn chế mùi hôi phân."
+          ]
+        },
+        {
+          "title": "Thành phần",
+          "content": "Protein gia cầm, gạo, protein thực vật, chất béo động vật, bột bắp, protein động vật, bột lúa mì, gluten bắp,..."
+        },
+        {
+          "title": "Hướng dẫn sử dụng",
+          "content": [
+            { "weight": "3 kg", "low": "36 g", "medium": "45 g", "high": "54 g" },
+            { "weight": "4 kg", "low": "45 g", "medium": "56 g", "high": "67 g" },
+            { "weight": "5 kg", "low": "52 g", "medium": "65 g", "high": "78 g" },
+            { "weight": "6 kg", "low": "59 g", "medium": "74 g", "high": "89 g" },
+            { "weight": "7 kg", "low": "66 g", "medium": "83 g", "high": "100 g" },
+            { "weight": "8 kg", "low": "73 g", "medium": "91 g", "high": "109 g" },
+            { "weight": "9 kg", "low": "79 g", "medium": "99 g", "high": "119 g" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "productName": "Hạt Cho Mèo Mọi Lứa Tuổi Catsrang",
+      "brandName": "Catsrang",
+      "rating": 3,
+      "price": [59000],
+      "discountPercentage": 5.2,
+      "productType": "Thức ăn khô",
+      "images": [
+        "https://paddy.vn/cdn/shop/files/hat-cho-meo-catsrang-moi-do-tuoi_2.png?v=1704521168",
+        "https://paddy.vn/cdn/shop/products/hat-catsrang-cho-meo-moi-lua-tuoi-paddy-2.jpg?v=1702264312"
+      ],
+      "size": [
+        { "label": "400g", "available": true },
+        { "label": "1kg", "available": true },
+        { "label": "2kg", "available": true },
+        { "label": "3kg", "available": true },
+        { "label": "5kg", "available": true }
+      ],
+      "category": "Pate Cho Mèo",
+      "descriptions": [
+        {
+          "title": "Mô tả",
+          "content": "Thương hiệu: Catsrang. Với đặc tính dễ tiêu, hạt Catsrang giúp mèo đi phân rắn và giảm thiểu mùi hôi khó chịu. Ngăn ngừa lông vón cục trong ruột mèo. Hàm lượng dinh dưỡng cân bằng, Catsrang phù hợp trong việc cải thiện da lông, phòng tránh bệnh quáng gà ở mèo. Sử dụng protein cao cấp tốt cho hệ tiêu hóa. Đặc biệt, sản phẩm không sử dụng chất bảo quản, chất kháng sinh, phẩm màu hay hương liệu nhân tạo khác."
+        },
+        {
+          "title": "Lợi ích",
+          "content": [
+            "Hỗ trợ quá trình tăng trưởng và phát triển toàn diện.",
+            "Ngăn ngừa lông vón cục trong ruột mèo.",
+            "Giúp hệ tiêu hóa khỏe mạnh, tăng cường sức đề kháng.",
+            "Hạn chế mùi hôi phân."
+          ]
+        },
+        {
+          "title": "Thành phần",
+          "content": "Protein gia cầm, gạo, protein thực vật, chất béo động vật, bột bắp, protein động vật, bột lúa mì, gluten bắp,..."
+        },
+        {
+          "title": "Hướng dẫn sử dụng",
+          "content": [
+            { "weight": "3 kg", "low": "36 g", "medium": "45 g", "high": "54 g" },
+            { "weight": "4 kg", "low": "45 g", "medium": "56 g", "high": "67 g" },
+            { "weight": "5 kg", "low": "52 g", "medium": "65 g", "high": "78 g" },
+            { "weight": "6 kg", "low": "59 g", "medium": "74 g", "high": "89 g" },
+            { "weight": "7 kg", "low": "66 g", "medium": "83 g", "high": "100 g" },
+            { "weight": "8 kg", "low": "73 g", "medium": "91 g", "high": "109 g" },
+            { "weight": "9 kg", "low": "79 g", "medium": "99 g", "high": "119 g" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "productName": "Pate Mèo Dạng Thạch Nekko Jelly 70g",
+      "brandName": "Nekko",
+      "rating": 5,
+      "price": [15000],
+      "discountPercentage": 3.2,
+      "productType": "Pate dạng thạch",
+      "images": [
+        "https://paddy.vn/cdn/shop/files/1_78c33f70-06c0-46ef-b797-ee0902a8c6c0.png?v=1719993845",
+        "https://paddy.vn/cdn/shop/products/pate-nekko-thach-jelly-cho-meo-moi-lua-tuoi-70g-paddy-3.jpg?v=1719993845"
+      ],
+      "size": [
+        { "label": "1 gói", "available": true },
+        { "label": "Combo 12", "available": true },
+        { "label": "Combo 24", "available": true }
+      ],
+      "category": "Pate Cho Mèo",
+      "descriptions": [
+        {
+          "title": "Mô tả",
+          "content": "Thương hiệu: Nekko. Phù hợp cho: Mèo (từ 6 tháng tuổi trở lên). Nếu bạn đang tìm kiếm một loại pate mèo chất lượng thì không thể bỏ qua Pate Nekko Jelly. Pate Nekko được cung cấp bởi công ty Unicorn Public Co Nhật Bản, có cơ sở sản xuất tại Thái Lan. Với công nghệ tiên tiến và công thức đặc biệt tạo ra hương vị ngon miệng tuyệt vời, Pate Nekko dễ dàng chinh phục được khẩu vị các bé mèo. Các sản phẩm đều trong một quy trình khép kín, bảo đảm vệ sinh an toàn thực phẩm, đảm bảo sức khỏe cho mèo cưng."
+        },
+        {
+          "title": "Lợi ích",
+          "content": "Cung cấp Protein nguyên chất từ thịt cá chất lượng cao, đủ năng lượng cần thiết trong một bữa ăn cho mèo. Tạo điều kiện phát triển hình thể, cơ bắp một cách tốt nhất. Thân thiện với đường ruột, bảo vệ sức khỏe và nâng cao hiệu quả hệ tiêu hóa. Cung cấp axit amin cần thiết giúp mèo phát triển trí não, hệ thần kinh. Dạng nước sốt giúp các bé mèo dễ ăn, dễ hấp thụ, đồng thời tăng thêm tính ngon miệng, bổ sung năng lượng tức thời."
+        },
+        {
+          "title": "Thành phần",
+          "content": "Cá ngừ, Bột rau câu, Chất điều vị, Prebiotic, Fructooligosaccharides, Vitamin E, Taurine, Dầu cá."
+        },
+        {
+          "title": "Hướng dẫn sử dụng",
+          "content": "Nên cho ăn kèm với các loại thức ăn khác để đáp ứng đủ nhu cầu dinh dưỡng và luôn cung cấp nước sạch cho các bé. 1.5-4 túi/ngày đối với mèo trọng lượng 1-3 kg. 4-7 túi/ngày đối với mèo trọng lượng 3-5 kg. Lượng thức ăn mỗi bữa có thể điều chỉnh phù hợp với kích thước, cân nặng, độ tuổi và mức hoạt động của mèo. Dùng trực tiếp không cần hâm nóng. Bảo quản và lưu trữ ở nơi mát mẻ, khô thoáng. Sau khi mở miệng gói sốt, nên dùng hết trong vòng tối đa 3 ngày."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "productName": "Pate Mèo Kit Cat Sữa Dê Bổ Sung Canxi (Lon 85g)",
+      "brandName": "Kit Cat",
+      "rating": 5,
+      "price": [27000],
+      "discountPercentage": 3.2,
+      "images": [
+        "https://paddy.vn/cdn/shop/files/pate-meo-kit-cat-sua-de.png?v=1704517162",
+        "https://paddy.vn/cdn/shop/products/pate-kit-cat-sua-de-bo-sung-canxi-cho-meo-lon-85g-paddy-3.jpg?v=1697772389"
+      ],
+      "size": [
+        { "label": "1 hộp", "available": true },
+        { "label": "Combo 5 hộp", "available": true },
+        { "label": "Combo 10 hộp", "available": true }
+      ],
+      "category": "Pate Cho Mèo",
+      "descriptions": [
+        {
+          "title": "Mô tả",
+          "content": "Thương hiệu: Kit Cat. Thức ăn hoàn hảo cho những bé mèo có dạ dày yếu hoặc tiêu hoá kém. Giảm chất nhày và viêm dạ dày. Sữa dê có đặc tính chống viêm và tăng cường miễn dịch. Nhờ chứa vitamin, khoáng vi lượng, axit béo, enzym tốt cho sức khoẻ. Sức khoẻ sẽ được cải thiện rõ rệt sau khi bổ sung sữa dê."
+        },
+        {
+          "title": "Lợi ích",
+          "content": [
+            "Giảm chất nhày và viêm dạ dày.",
+            "Chống viêm và tăng cường miễn dịch.",
+            "Thân thiện với đường ruột, bảo vệ sức khỏe và nâng cao hiệu quả hệ tiêu hóa."
+          ]
+        },
+        {
+          "title": "Thành phần",
+          "content": "Crude Protein: Min 11.0%, Crude Fat: Min 1.0%, Crude Fiber: Max 1.0%, Crush Ash: Max 1.0%, Moisture: Max 84.0%, Energy (Kcal.): Max 70.0 Kcal/100g, Calories – 70.0 Kcal/hộp."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "productName": "Pate Mèo Trưởng Thành Nutri Plan Chăm Sóc Sức Khỏe",
+      "brandName": "Nutri Plan",
+      "rating": 5,
+      "price": [40000],
+      "discountPercentage": 5.2,
+      "images": [
+        "https://paddy.vn/cdn/shop/files/Pate-chuc-nang-Nutri-Plan-can-nang-xuong-khop.jpg?v=1733909545",
+        "https://paddy.vn/cdn/shop/files/Pate-chuc-nang-Nutri-Plan-long-da.jpg?v=1733909545"
+      ],
+      "size": [
+        { "label": "1 hộp", "available": true },
+        { "label": "Combo 5 hộp", "available": true },
+        { "label": "Combo 10 hộp", "available": true }
+      ],
+      "category": "Pate Cho Mèo",
+      "descriptions": [
+        {
+          "title": "Mô tả",
+          "content": "Pate chức năng Nutri Plan dành cho mèo trưởng thành. Sản xuất tại: Dongwon, 68 Mabang-ro, Seocho-gu, Seoul, Hàn Quốc."
+        },
+        {
+          "title": "Lợi ích",
+          "content": [
+            "Hỗ trợ da lông khỏe đẹp, bóng mượt.",
+            "Tốt cho hệ tiêu hóa và đường tiết niệu.",
+            "Kiểm soát cân nặng và bảo vệ xương khớp."
+          ]
+        },
+        {
+          "title": "Thành phần",
+          "content": "Chất béo Omega-3, Vitamin và khoáng chất Dongwon, Inulin, Nguyên liệu 100% từ cá ngừ, Men tiêu hóa, Chiết xuất Yucca, Chiết xuất quả nam việt quất, Chất xơ, Đường Maltodextrin, Chiết xuất hạt cỏ sữa, Glucosamine, Bột sụn cá mập, Saponin, Vitamin E, Cá ngừ thịt đỏ, Chiết xuất hồng sâm."
+        }
+      ]
+    }    
+    
   ]
 }

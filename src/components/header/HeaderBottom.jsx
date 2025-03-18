@@ -1,18 +1,122 @@
 import { Link } from "react-router-dom";
+import { useState } from "react";
 import "../../css/header/HeaderBottom.css";
 
 const HeaderBottom = () => {
+  const [showDogDropdown, setShowDogDropdown] = useState(false);
+  const [showCatDropdown, setShowCatDropdown] = useState(false);
+
   return (
     <div className="header-bottom">
       <div className="header-bottom-container">
         <div className="header-bottom-container-wrapper">
           <div className="nav-menu">
             <ul>
-              <li>
+              <li
+                className="nav-item"
+                onMouseEnter={() => setShowDogDropdown(true)}
+                onMouseLeave={() => setShowDogDropdown(false)}
+              >
                 <Link to="/">Chó</Link>
+                {showDogDropdown && (
+                  <div className="dropdown-menu">
+                    <div className="dropdown-section">
+                      <h4>Thức Ăn Cho Chó</h4>
+                      <Link to="/">Thức Ăn Hạt</Link>
+                      <Link to="/">Thức Ăn Ướt</Link>
+                      <Link to="/">Thức Ăn Hỗ Trợ Điều Trị Bệnh</Link>
+                      <Link to="/">Thức Ăn Thịt Tươi</Link>
+                      <Link to="/">Thức Ăn Hữu Cơ</Link>
+                      <Link to="/">Thức Ăn Không Ngũ Cốc</Link>
+                    </div>
+                    <div className="dropdown-section">
+                      <h4>Phụ Kiện</h4>
+                      <Link to="/">Vòng Cổ & Dây Dắt</Link>
+                      <Link to="/">Quần Áo & Nón Mũ</Link>
+                      <Link to="/">Dụng Cụ Ăn Uống</Link>
+                      <Link to="/">Nệm - Chuồng Cho Cún</Link>
+                      <Link to="/">Tã Lót & Khay Vệ Sinh</Link>
+                    </div>
+                    <div className="dropdown-section">
+                      <h4>Bánh Thưởng</h4>
+                      <Link to="/">Bánh Thưởng Mềm</Link>
+                      <Link to="/">Xương Gặm Sạch Răng</Link>
+                      <Link to="/">Súp Thưởng</Link>
+                      <Link to="/">Bánh Quy</Link>
+                      <Link to="/">Thịt Sấy Khô</Link>
+                    </div>
+                    <div className="dropdown-section">
+                      <h4>Chăm Sóc Vệ Sinh Cún</h4>
+                      <Link to="/">Vệ Sinh Răng Miệng</Link>
+                      <Link to="/">Vệ Sinh Tai - Mắt</Link>
+                      <Link to="/">Sữa Tắm & Phụ Kiện Tắm</Link>
+                      <Link to="/">Xịt Khử Mùi</Link>
+                    </div>
+                    <div className="dropdown-section">
+                      <h4>Chăm Sóc Sức Khoẻ Cún</h4>
+                      <Link to="/">Vitamin Cho Chó</Link>
+                      <Link to="/">Trị Ve Rận & Xổ Giun</Link>
+                      <Link to="/">Thực Phẩm Chức Năng</Link>
+                    </div>
+                    <div className="dropdown-section">
+                      <h4>Đồ Chơi</h4>
+                      <Link to="/">Xương Gặm</Link>
+                      <Link to="/">Nhồi Bông</Link>
+                      <Link to="/">Huấn Luyện & Tương Tác</Link>
+                    </div>
+                   
+                  </div>
+                )}
               </li>
-              <li>
+              <li
+                className="nav-item"
+                onMouseEnter={() => setShowCatDropdown(true)}
+                onMouseLeave={() => setShowCatDropdown(false)}
+              >
                 <Link to="/">Mèo</Link>
+                {showCatDropdown && (
+                  <div className="dropdown-menu">
+                    <div className="dropdown-section">
+                      <h4>Thức Ăn Cho Mèo</h4>
+                      <Link to="/">Thức Ăn Hạt</Link>
+                      <Link to="/">Thức Ăn Ướt</Link>
+                      <Link to="/">Thức Ăn Raw</Link>
+                      <Link to="/">Pate Cho Mèo</Link>
+                    </div>
+                    <div className="dropdown-section">
+                      <h4>Bánh Thưởng</h4>
+                      <Link to="/">Bánh Thưởng Mềm</Link>
+                      <Link to="/">Súp Thưởng</Link>
+                      <Link to="/">Bánh Quy</Link>
+                      <Link to="/">Thịt Sấy Khô</Link>
+                    </div>
+                    <div className="dropdown-section">
+                      <h4>Phụ Kiện</h4>
+                      <Link to="/">Vòng Cổ & Dây Dắt</Link>
+                      <Link to="/">Đồ Chơi</Link>
+                      <Link to="/">Cát Vệ Sinh</Link>
+                      <Link to="/">Nhà & Giường Cho Mèo</Link>
+                    </div>
+                    <div className="dropdown-section">
+                      <h4>Chăm Sóc Sức Khoẻ</h4>
+                      <Link to="/">Vitamin & Dinh Dưỡng</Link>
+                      <Link to="/">Sữa Tắm & Vệ Sinh</Link>
+                      <Link to="/">Thuốc & Điều Trị</Link>
+                    </div>
+                    <div className="dropdown-section">
+                      <h4>Vận Chuyển Chuồng</h4>
+                      <Link to="/">Chuồng - Nhà - Nệm</Link>
+                      <Link to="/">Lồng Vận Chuyển</Link>
+                    </div>
+                    <div className="dropdown-section">
+                      <h4>Chăm Sóc Vệ Sinh Cho Mèo</h4>
+                      <Link to="/">Vệ Sinh Răng Miệng</Link>
+                      <Link to="/">Sữa Tắm Cho Mèo</Link>
+                      <Link to="/">Cát Mèo</Link>
+                      <Link to="/">Xịt Khử Mùi</Link>
+                    </div>
+                  </div>
+                )}
               </li>
               <li>
                 <Link to="/">Thiết bị thông minh</Link>
@@ -28,8 +132,7 @@ const HeaderBottom = () => {
               </li>
               <li>
                 <Link to="/news">News</Link>
-              </li>{" "}
-              {/* Điều hướng đến /news */}
+              </li>
               <li>
                 <Link to="/">Today's Sale</Link>
               </li>
