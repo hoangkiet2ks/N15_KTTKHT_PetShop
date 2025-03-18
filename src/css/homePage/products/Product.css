@@ -4,6 +4,10 @@
     height: 100%;
 }
 
+.product .card {
+    width: calc(25% - 15px); 
+}
+
 .addCart-box {
     display: none;
     position: absolute;

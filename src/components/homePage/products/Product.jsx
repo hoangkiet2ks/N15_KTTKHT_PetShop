@@ -81,6 +81,7 @@ Product.propTypes = {
     description: PropTypes.string,
     price: PropTypes.arrayOf(PropTypes.number).isRequired,
     discountPercentage: PropTypes.number.isRequired,
+    size: PropTypes.arrayOf(PropTypes.string).isRequired,
   }).isRequired,
 };
 

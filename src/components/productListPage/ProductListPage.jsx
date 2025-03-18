@@ -6,7 +6,6 @@ import "./ProductListPage.css";
 import { useLocation, useParams } from "react-router-dom";
 import { collectionData } from "../homePage/collection/Collection";
 import Product from "../homePage/products/Product";
-import "../../css/homePage/products/ProductList.css"
 
 export default function ProductListPage() {
   const { slug } = useParams();
@@ -233,7 +232,7 @@ export default function ProductListPage() {
             </div>
           </div>
 
-          <div className="block-info-product">
+          <div className="product">
             {filteredProducts.slice(0, visibleCount).map((item) => (
               <Product key={item.id} item={item} />
             ))}
