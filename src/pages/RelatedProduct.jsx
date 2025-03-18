@@ -3,15 +3,16 @@ import { Navigation } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
-import ProductItem from "../components/productListPage/ProductItem";
+// import ProductItem from "../components/productListPage/ProductItem";
 import { useProducts } from "../Context/PreviewCartContext/ProductProvider";
+import Product from "../components/homePage/products/Product";
+import PropTypes from "prop-types";
 
 const RelatedProduct = ({ category }) => {
   const { products } = useProducts();
 
   console.log(category)
   let productsCopy = products.filter((product) => product.category === category);
-  console.log(productsCopy);
 
   return (
     <div className="mb-5">
@@ -29,13 +30,17 @@ const RelatedProduct = ({ category }) => {
         {productsCopy.map((p, index) => (
           <SwiperSlide key={index}>
             <div className="product__item">
-              <ProductItem item={p} />
+              <Product item={p} />
             </div>
           </SwiperSlide>
         ))}
       </Swiper>
     </div>
   );
+};
+
+RelatedProduct.propTypes = {
+  category: PropTypes.string.isRequired,
 };
 
 export default RelatedProduct;
