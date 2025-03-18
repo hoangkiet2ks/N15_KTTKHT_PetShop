@@ -58708,7 +58708,7 @@
         {
           "label": "Chó Con - Gà: Tăng trưởng",
           "available": true
-        }
+        },
         { "label": "Gà & Bò (Tím): Fit & Firm", "available": true },
         { "label": "Gà & Vịt (Cam): Tăng Cường Miễn Dịch", "available": true },
         { "label": "Gà & Gan (Vàng): Hỗ trợ tiêu hóa", "available": true },
@@ -58784,7 +58784,7 @@
           "available": true
         }
       ],
-      "category": "Pate Cho Mèo",
+      "category": "Thức ăn cho mèo",
       "descriptions": [
         {
           "title": "Mô tả",
@@ -58823,7 +58823,7 @@
         { "label": "10kg", "available": false },
         { "label": "Túi Chia 1kg", "available": false }
       ],
-      "category": "Pate Cho Mèo",
+      "category": "Thức ăn cho mèo",
       "descriptions": [
         {
           "title": "Mô tả",
@@ -58875,7 +58875,7 @@
         { "label": "3kg", "available": true },
         { "label": "5kg", "available": true }
       ],
-      "category": "Pate Cho Mèo",
+      "category": "Thức ăn cho mèo",
       "descriptions": [
         {
           "title": "Mô tả",
@@ -58931,7 +58931,7 @@
         { "label": "Combo 12", "available": true },
         { "label": "Combo 24", "available": true }
       ],
-      "category": "Pate Cho Mèo",
+      "category": "Thức ăn cho mèo",
       "descriptions": [
         {
           "title": "Mô tả",
@@ -58948,39 +58948,9 @@
         {
           "title": "Hướng dẫn sử dụng",
           "content": "Nên cho ăn kèm với các loại thức ăn khác để đáp ứng đủ nhu cầu dinh dưỡng và luôn cung cấp nước sạch cho các bé. 1.5-4 túi/ngày đối với mèo trọng lượng 1-3 kg. 4-7 túi/ngày đối với mèo trọng lượng 3-5 kg. Lượng thức ăn mỗi bữa có thể điều chỉnh phù hợp với kích thước, cân nặng, độ tuổi và mức hoạt động của mèo. Dùng trực tiếp không cần hâm nóng. Bảo quản và lưu trữ ở nơi mát mẻ, khô thoáng. Sau khi mở miệng gói sốt, nên dùng hết trong vòng tối đa 3 ngày."
-      "category": "Thức Ăn Cho Mèo",
-      "descriptions": [
-        {
-          "title": "Mô tả",
-          "content": "Thương hiệu: Nekko, Phù hợp cho: Mèo (từ 6 tháng tuổi trở lên), Nếu bạn đang tìm kiếm một loại pate mèo chất lượng thì không thể bỏ qua Pate Nekko Jelly. Pate Nekko được cung cấp bởi công ty Unicorn Public Co Nhật Bản, có cơ sở sản xuất tại Thái Lan. Với công nghệ tiên tiến và công thức đặc biệt tạo ra hương vị ngon miệng tuyệt vời, Pate Nekko dễ dàng chinh phục được khẩu vị các bé mèo. Các sản phẩm đều trong một quy trình khép kín, bảo đảm vệ sinh an toàn thực phẩm, đảm bảo sức khỏe cho mèo cưng."
-        },
-        {
-          "title": "Lợi ích",
-          "content": [
-            "Cung cấp Protein nguyên chất từ thịt cá chất lượng cao, đủ năng lượng cần thiết trong một bữa ăn cho mèo",
-            "Tạo điều kiện phát triển hình thể, cơ bắp một cách tốt nhất.",
-            "Thân thiện với đường ruột, bảo vệ sức khỏe và nâng cao hiệu quả hệ tiêu hóa.",
-            "Cung cấp axit amin cần thiết đóng vai trò vô cùng quan trọng giúp mèo phát triển trí não, hệ thần kinh.",
-            "Dạng nước sốt giúp các bé mèo dễ ăn, dễ hấp thụ, đồng thời tăng thêm tính ngon miệng, bổ sung năng lượng tức thời."
-          ]
-        },
-        {
-          "title": "Thành phần",
-          "content": "Cá ngừ, Bột rau câu, Chất điều vị, Prebiotic, Fructooligosacchares, Vitamin E, Taurine, Dầu cá."
-        },
-        {
-          "title": "Hướng dẫn sử dụng",
-          "content": [
-            "Nên cho ăn kèm với các loại thức ăn khác để đáp ứng đủ nhu cầu dinh dưỡng và luôn cung cấp nước sạch cho các bé.",
-            "1.5-4 túi/ngày đối với mèo trọng lượng 1-3 kg.",
-            "4-7 túi/ngày đối với mèo trọng lượng 3-5 kg.",
-            "Lượng thức ăn mỗi bữa có thể điều chỉnh phù hợp với kích thước, cân nặng, độ tuổi và mức hoạt động của mèo.",
-            "Dùng trực tiếp không cần hâm nóng.",
-            "Bảo quản và lưu trữ ở nơi mát mẻ, khô thoáng.",
-            "Sau khi mở miệng gói sốt, nên dùng hết trong vòng tối đa 3 ngày."
-          ]
         }
       ]
+      
     },
     {
       "id": 23,
@@ -59010,6 +58980,8 @@
         {
           "title": "Mô tả",
           "content": "Thương hiệu: Kit Cat. Thức ăn hoàn hảo cho những bé mèo có dạ dày yếu hoặc tiêu hoá kém. Giảm chất nhày và viêm dạ dày. Sữa dê có đặc tính chống viêm và tăng cường miễn dịch. Nhờ chứa vitamin, khoáng vi lượng, axit béo, enzym tốt cho sức khoẻ. Sức khoẻ sẽ được cải thiện rõ rệt sau khi bổ sung sữa dê."
+        }
+      ],
       "category": "Thức Ăn Cho Mèo",
       "descriptions": [
         {
@@ -59028,7 +59000,6 @@
         {
           "title": "Thành phần",
           "content": "Crude Protein: Min 11.0%, Crude Fat: Min 1.0%, Crude Fiber: Max 1.0%, Crush Ash: Max 1.0%, Moisture: Max 84.0%, Energy (Kcal.): Max 70.0 Kcal/100g, Calories – 70.0 Kcal/hộp."
-          "content": "Crude Protein: Min 11.0 %, Crude Fat: Min 1.0 %, Crude Fiber: Max 1.0 %, Crush Ash: Max 1.0 %, Moisture: Max 84.0 %, Energy(Kcal.): Max 70.0 Kcal/100g, Calories – 70.0 Kcal / hộp"
         }
       ]
     },
@@ -59037,13 +59008,7 @@
       "productName": "Pate Mèo Trưởng Thành Nutri Plan Chăm Sóc Sức Khỏe",
       "brandName": "Nutri Plan",
       "rating": 5,
-      "price": [40000],
-      "discountPercentage": 5.2,
-      "id": 21,
-      "productName": "Pate Mèo Trưởng Thành Nutri Plan Chăm Sóc Sức Khỏe",
-      "brandName": "Nutri Plan",
-      "rating": 5,
-      "price": [100000, 220000, 300000],
+      "price": [40000, 100000, 220000, 300000],
       "discountPercentage": 5.2,
       "productType": "Thức ăn ướt",
       "images": [
@@ -59055,11 +59020,6 @@
         { "label": "Combo 5 hộp", "available": true },
         { "label": "Combo 10 hộp", "available": true }
       ],
-      "category": "Pate Cho Mèo",
-      "descriptions": [
-        {
-          "title": "Mô tả",
-          "content": "Pate chức năng Nutri Plan dành cho mèo trưởng thành. Sản xuất tại: Dongwon, 68 Mabang-ro, Seocho-gu, Seoul, Hàn Quốc."
       "category": "Thức ăn cho mèo",
       "descriptions": [
         {
@@ -59071,7 +59031,7 @@
           "content": [
             "Hỗ trợ da lông khỏe đẹp, bóng mượt.",
             "Tốt cho hệ tiêu hóa và đường tiết niệu.",
-            "Kiểm soát cân nặng và bảo vệ xương khớp."
+            "Kiểm soát cân nặng và bảo vệ xương khớp.",
             "Pate chức năng Nutri Plan da lông khoẻ đẹp bóng mượt.",
             "Pate chức năng Nutri Plan đường ruột & tiết niệu.",
             "Pate chức năng Nutri Plan kiểm soát cân nặng & xương khớp."
@@ -59082,14 +59042,9 @@
           "content": "Chất béo Omega-3, Vitamin và khoáng chất Dongwon, Inulin, Nguyên liệu 100% từ cá ngừ, Men tiêu hóa, Chiết xuất Yucca, Chiết xuất quả nam việt quất, Chất xơ, Đường Maltodextrin, Chiết xuất hạt cỏ sữa, Glucosamine, Bột sụn cá mập, Saponin, Vitamin E, Cá ngừ thịt đỏ, Chiết xuất hồng sâm."
         }
       ]
-    }    
-    
-          "content": "Chất béo Omega-3, Vitamin và khoáng chất Dongwon, Inulin, Nguyên liệu 100% từ cá ngừ Dongwon, Inulin Canxi, Men tiêu hóa, Chiết xuất Yucca, Chiết xuất quả nam việt quất, Chất xơ, Đường Maltodextrin, Chiết xuất hạt cỏ sữa, Glucosamin, Bột sụn cá mập, Saponin, Vitamin E, Cá ngừ thịt đỏ, Chiết xuất hồng sâm."
-        }
-      ]
     },
     {
-      "id": 22,
+      "id": 25,
       "productName": "Pate Cho Chó Bị Dị Ứng Royal Canin Hypoallergenic 400g",
       "brandName": "Royal Canin",
       "rating": 5,
@@ -59120,7 +59075,7 @@
       ]
     },
     {
-      "id": 23,
+      "id": 26,
       "productName": "Thức Ăn Cho Chó Royal Canin Mini Dermacomfort – Hỗ Trợ Viêm Da",
       "brandName": "Royal Canin",
       "rating": 4.8,
@@ -59156,7 +59111,7 @@
       ]
     },
     {
-      "id": 24,
+      "id": 27,
       "productName": "Thức Ăn Cho Chó Con Royal Canin Gastrointestinal Puppy",
       "brandName": "Royal Canin",
       "rating": 4.9,
@@ -59190,7 +59145,7 @@
       ]
     },
     {
-      "id": 25,
+      "id": 28,
       "productName": "Thức Ăn Tươi Cho Chó Mèo Mastercare Vị Gà 500g",
       "brandName": "Mastercare",
       "rating": 4.9,
@@ -59238,7 +59193,7 @@
       ]
     },
     {
-      "id": 26,
+      "id": 29,
       "productName": "Pate Tươi The Pet Cho Chó Mèo Biếng Ăn (1kg)",
       "brandName": "The Pet",
       "rating": 5,
