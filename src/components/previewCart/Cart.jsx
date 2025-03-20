@@ -4,6 +4,8 @@ import { useCart } from "../../Context/PreviewCartContext/CartContext";
 import { useContext } from "react";
 import AppContext from "../../Context/AppContext/AppContext";
 import EmptyCart from "./EmptyCart";
+import Swal from "sweetalert2/dist/sweetalert2.js";
+import "sweetalert2/src/sweetalert2.scss";
 
 const Cart = () => {
   const { cart, dispatch } = useCart();
@@ -40,8 +42,31 @@ const Cart = () => {
   };
 
   const handleDelete = (id) => {
-    dispatch({ type: "REMOVE_FROM_CART", payload: id });
+    Swal.fire({
+      title: "Bạn có chắc muốn xóa không?",
+      text: "Nếu xóa thì bạn không thể khôi phục lại được!",
+      icon: "warning",
+      showCancelButton: true,
+      confirmButtonColor: "green",
+      cancelButtonColor: "#d33",
+      confirmButtonText: "Vẫn xóa!",
+      cancelButtonText: "Hủy",
+    }).then((result) => {
+      if (result.isConfirmed) {
+        dispatch({ type: "REMOVE_FROM_CART", payload: id });
+        Swal.fire({
+          title: "Đã xóa!",
+          text: "Bạn đã xóa thành công.",
+          icon: "success",
+        });
+      }
+    });
   };
+  
+
+  // const handleDelete = (id) => {
+  //   dispatch({ type: "REMOVE_FROM_CART", payload: id });
+  // };
 
   return (
     <div className="container cart py-5">

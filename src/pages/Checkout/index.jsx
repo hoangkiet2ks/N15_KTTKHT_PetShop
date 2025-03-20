@@ -1,16 +1,25 @@
 import { useState } from "react";
-// import DeliveryForm from "./DeliveryForm.jsx";
 import DeliveryMethod from "./DeliveryMethod";
 import PaymentMethod from "./PaymentMethod";
 import OrderSummary from "./OrderSummary";
 import "./Checkout.css";
 import CheckoutForm from "./CheckoutForm";
 import "bootstrap/dist/css/bootstrap.min.css";
-// import GoBack from "../../components/GoBack";
+import Swal from "sweetalert2/dist/sweetalert2.js";
+import "sweetalert2/src/sweetalert2.scss";
 
 const Checkout = () => {
   const [selectedDelivery, setSelectedDelivery] = useState(null);
   const [selectedPayment, setSelectedPayment] = useState(null);
+
+  const handleConfirm = () => {
+    Swal.fire({
+      icon: "success",
+      title: "Hoàn tất đơn hàng!",
+      showConfirmButton: false,
+      timer: 2000,
+    });
+  }
 
   return (
     <>
@@ -32,7 +41,7 @@ const Checkout = () => {
               setSelectedPayment={setSelectedPayment}
             />
 
-            <button className="checkout-button">Hoàn tất đơn hàng</button>
+            <button className="checkout-button" onClick={handleConfirm}>Hoàn tất đơn hàng</button>
           </div>
           <div className="checkout-right">
             <OrderSummary selectedDelivery={selectedDelivery} />

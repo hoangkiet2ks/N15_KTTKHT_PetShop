@@ -28,6 +28,7 @@ export default function ProductListPage() {
   const [showBrands, setShowBrands] = useState(true);
   const [showPriceRange, setShowPriceRange] = useState(true);
   const [loading, setLoading] = useState(false);
+  const initialProductType = location.state?.productType || null;
 
   useEffect(() => {
     axios
@@ -80,6 +81,12 @@ export default function ProductListPage() {
 
     setFilteredProducts(filtered);
   }, [products, selectedBrands, selectedProductType, priceRange, selectedSort]);
+
+  useEffect(() => {
+    if (initialProductType) {
+      setSelectedProductType([initialProductType]);
+    }
+  }, [initialProductType]);
 
   // Khi chọn số sản phẩm hiển thị, reset visibleCount
   useEffect(() => {
@@ -256,12 +263,13 @@ export default function ProductListPage() {
                 className="progress-bar bg-primary"
                 role="progressbar"
                 style={{
-                  width: `${filteredProducts.length > 0
-                    ? (Math.min(visibleCount, filteredProducts.length) /
-                      filteredProducts.length) *
-                    100
-                    : 0
-                    }%`,
+                  width: `${
+                    filteredProducts.length > 0
+                      ? (Math.min(visibleCount, filteredProducts.length) /
+                          filteredProducts.length) *
+                        100
+                      : 0
+                  }%`,
                 }}
               ></div>
             </div>

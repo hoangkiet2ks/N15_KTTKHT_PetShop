@@ -21,13 +21,45 @@ const HeaderBottom = () => {
                 {showDogDropdown && (
                   <div className="dropdown-menu">
                     <div className="dropdown-section">
-                      <h4>Thức Ăn Cho Chó</h4>
-                      <Link to="/">Thức Ăn Hạt</Link>
-                      <Link to="/">Thức Ăn Ướt</Link>
-                      <Link to="/">Thức Ăn Hỗ Trợ Điều Trị Bệnh</Link>
-                      <Link to="/">Thức Ăn Thịt Tươi</Link>
-                      <Link to="/">Thức Ăn Hữu Cơ</Link>
-                      <Link to="/">Thức Ăn Không Ngũ Cốc</Link>
+                      <Link to="/products/thuc-an-cho-c">
+                        <h4>Thức Ăn Cho Chó</h4>
+                      </Link>
+                      <Link
+                        to="/products/thuc-an-cho-cho"
+                        state={{ productType: "Thức ăn hạt" }}
+                      >
+                        Thức Ăn Hạt
+                      </Link>
+                      <Link
+                        to="/products/thuc-an-cho-cho"
+                        state={{ productType: "Thức ăn ướt" }}
+                      >
+                        Thứ Ăn Ướt
+                      </Link>
+                      <Link
+                        to="/products/thuc-an-cho-cho"
+                        state={{ productType: "Thức ăn điều trị bệnh" }}
+                      >
+                        Thức Ăn Hỗ Trợ Điều Trị Bệnh
+                      </Link>
+                      <Link
+                        to="/products/thuc-an-cho-cho"
+                        state={{ productType: "Thức ăn tươi" }}
+                      >
+                        Thức Ăn Thịt Tươi
+                      </Link>
+                      <Link
+                        to="/products/thuc-an-cho-cho"
+                        state={{ productType: "Thức ăn hữu cơ" }}
+                      >
+                        Thức Ăn Hữu Cơ
+                      </Link>
+                      <Link
+                        to="/products/thuc-an-cho-cho"
+                        state={{ productType: "Thức ăn không ngũ cốc" }}
+                      >
+                        Thức Ăn Không Ngũ Cốc
+                      </Link>
                     </div>
                     <div className="dropdown-section">
                       <h4>Phụ Kiện</h4>
@@ -64,7 +96,6 @@ const HeaderBottom = () => {
                       <Link to="/">Nhồi Bông</Link>
                       <Link to="/">Huấn Luyện & Tương Tác</Link>
                     </div>
-                   
                   </div>
                 )}
               </li>
@@ -77,15 +108,37 @@ const HeaderBottom = () => {
                 {showCatDropdown && (
                   <div className="dropdown-menu">
                     <div className="dropdown-section">
-                      <h4>Thức Ăn Cho Mèo</h4>
-                      <Link to="/">Thức Ăn Hạt</Link>
-                      <Link to="/">Thức Ăn Ướt</Link>
-                      <Link to="/">Thức Ăn Raw</Link>
-                      <Link to="/">Pate Cho Mèo</Link>
+                      <Link to="/products/thuc-an-cho-meo">
+                        <h4>Thức Ăn Cho Mèo</h4>
+                      </Link>
+
+                      <Link
+                        to="/products/thuc-an-cho-meo"
+                        state={{ productType: "Thức ăn hạt" }}
+                      >
+                        Thức Ăn Hạt
+                      </Link>
+                      <Link
+                        to="/products/thuc-an-cho-meo"
+                        state={{ productType: "Thức ăn ướt" }}
+                      >
+                        Thức Ăn Ướt
+                      </Link>
+                      <Link
+                        to="/products/thuc-an-cho-meo"
+                        state={{ productType: "Thức ăn điều trị bệnh" }}
+                      >
+                        Thức Ăn Điều Trị Bệnh
+                      </Link>
                     </div>
                     <div className="dropdown-section">
                       <h4>Bánh Thưởng</h4>
-                      <Link to="/">Bánh Thưởng Mềm</Link>
+                      <Link
+                        to="/products/thuc-an-cho-meo"
+                        state={{ productType: "Bánh thưởng mèo" }}
+                      >
+                        Bánh Thưởng Mềm
+                      </Link>
                       <Link to="/">Súp Thưởng</Link>
                       <Link to="/">Bánh Quy</Link>
                       <Link to="/">Thịt Sấy Khô</Link>
