@@ -36,14 +36,14 @@
 .preview-cart-item-name {
     text-decoration: none;
     color: #222;
-    font-size: 19px;
+    font-size: 16px;
     font-weight: 400;
     overflow: hidden;
     transition: color 0.3s ease;
 }
 
 .preview-cart-item-name:hover {
-    color: #234bbb;
+    color: rgb(240, 132, 65);
     text-decoration: underline;
 }
 
@@ -83,7 +83,7 @@
 
 /* 💰 Giá sản phẩm */
 .preview-cart-item-price {
-    font-weight: bold;
+    font-weight: 500;
     font-size: 18px;
     color: #222;
     margin-bottom: 10px;
@@ -96,32 +96,45 @@
     gap: 8px;
 }
 
+.preview-cart-item-quantity {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    padding: 8px 15px;
+    width: 120px;
+    /* Điều chỉnh kích thước theo mong muốn */
+}
+
 .preview-cart-item-quantity-btn {
-    background-color: #fff;
-    border: 1px solid rgba(0, 0, 0, 0.2);
-    /* Viền đen nhẹ */
-    width: 36px;
-    height: 36px;
-    border-radius: 8px;
-    /* Bo tròn */
-    cursor: pointer;
+    background: none;
+    border: none;
     font-size: 18px;
     font-weight: bold;
-    color: #000;
-    /* Chữ đen */
-    transition: all 0.3s ease;
+    color: #aaa;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: color 0.3s ease;
 }
 
 .preview-cart-item-quantity-btn:hover {
-    border: none;
-    color: #fff;
-    background-color: rgb(240, 132, 65);
+    color: rgb(240, 132, 65);
 }
 
 .preview-cart-item-quantity-number {
     font-size: 16px;
     font-weight: bold;
+    color: #222;
+    text-align: center;
+    min-width: 20px;
 }
+
 
 /* 🗑 Nút xoá sản phẩm */
 .preview-cart-item-remove {
@@ -129,7 +142,7 @@
     right: 10px;
     top: 85%;
     transform: translateY(-50%);
-    color: #000;
+    color: #3b3b3b;
     font-size: 21px;
     cursor: pointer;
     transition: color 0.3s ease;

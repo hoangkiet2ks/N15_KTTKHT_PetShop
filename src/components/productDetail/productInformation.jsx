@@ -1,13 +1,15 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useContext } from "react";
 import { useParams } from "react-router-dom";
 import { useProducts } from "../../Context/PreviewCartContext/ProductProvider";
 import axios from "axios";
 import { Container } from "react-bootstrap";
 import "../../css/productDetail/productInformation.css";
+import AppContext from "../../Context/AppContext/AppContext";
 
 const ProductInformation = () => {
   const { id } = useParams();
   const { products } = useProducts();
+  const { formatCurrency } = useContext(AppContext);
 
   const [product, setProduct] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -96,10 +98,10 @@ const ProductInformation = () => {
 
       <div className="price">
         <span className="old-price">
-          {product.price[validIndex]?.toLocaleString()}đ
+          {formatCurrency(product.price[validIndex])}
         </span>
         <span>|</span>
-        <span className="new-price">{pricePerUnit.toLocaleString()}đ</span>
+        <span className="new-price">{formatCurrency(pricePerUnit)}</span>
       </div>
 
       {hasFlavors && (
@@ -193,7 +195,7 @@ const ProductInformation = () => {
 
       <div className="total-price">
         <p>
-          <strong>Tổng số tiền:</strong> {totalPrice.toLocaleString()}đ
+          <strong>Tổng số tiền:</strong> {formatCurrency(totalPrice)}
         </p>
       </div>
 

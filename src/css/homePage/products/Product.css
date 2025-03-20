@@ -4,6 +4,10 @@
     height: 100%;
 }
 
+.product .card {
+    width: calc(25% - 15px); 
+}
+
 .addCart-box {
     display: none;
     position: absolute;
@@ -54,8 +58,10 @@
     display: block;
 }
 
-.price {
+.card-price {
+    margin-top: 8px;
     display: flex;
+    justify-content: flex-start;
 }
 
 .price-compare {
@@ -88,6 +94,16 @@
 }
 
 .product_description {
+    font-weight: 500;
+    color: #0b352e;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    /* Giới hạn 2 dòng */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    /* Hiển thị dấu "..." nếu quá dài */
+    white-space: normal;
     text-decoration: none;
 }
 

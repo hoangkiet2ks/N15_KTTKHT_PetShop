@@ -11,8 +11,11 @@ import NewsEvent1 from "./components/news/NewsEvent1";
 import NotFound from "./pages/NotFound";
 import ScrollToTop from "./utils/ScrollToTop";
 import Cart from "./components/previewCart/Cart";
+
 import ProductListPage from "./components/productListPage";
 import Login from "./components/login/Login";
+
+import ProductListPage from "./components/productListPage/ProductListPage";
 
 const App = () => {
   console.log("App loaded");
