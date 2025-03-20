@@ -70,8 +70,13 @@ const Login = () => {
     );
 
     if (user) {
+      localStorage.setItem(
+        "loggedInUser",
+        JSON.stringify({ email: user.email })
+      );
       alert("Sign In Successful!");
-      navigate("/"); // Điều hướng về trang chủ
+      navigate("/");
+      window.location.reload(); // Cập nhật lại HeaderTop ngay sau khi đăng nhập
     } else {
       alert("Email hoặc mật khẩu không đúng!");
     }
@@ -88,7 +93,8 @@ const Login = () => {
           <div className="form-container sign-up-container">
             <form onSubmit={handleSignUp}>
               <h1 className="title">Create Account</h1>
-              <input className="login_input"
+              <input
+                className="login_input"
                 type="text"
                 placeholder="Name"
                 value={name}
@@ -98,7 +104,8 @@ const Login = () => {
               <p className="result-name" style={{ color: "red" }}>
                 {error.name}
               </p>
-              <input className="login_input"
+              <input
+                className="login_input"
                 type="email"
                 placeholder="Email"
                 value={email}
@@ -108,7 +115,8 @@ const Login = () => {
                 {error.email}
               </p>
               <div className="password-wrapper">
-                <input className="login_input"
+                <input
+                  className="login_input"
                   type={showPassword ? "text" : "password"}
                   placeholder="Password"
                   value={password}
@@ -128,7 +136,8 @@ const Login = () => {
           <div className="form-container sign-in-container">
             <form onSubmit={handleSignIn}>
               <h1 className="title">Sign in</h1>
-              <input className="login_input"
+              <input
+                className="login_input"
                 type="email"
                 placeholder="Email"
                 value={emailSignIn}
@@ -139,7 +148,8 @@ const Login = () => {
                 className="password-wrapper"
                 style={{ marginTop: "20px", marginBottom: "20px" }}
               >
-                <input className="login_input"
+                <input
+                  className="login_input"
                   type={showPasswordSignIn ? "text" : "password"}
                   placeholder="Password"
                   value={passwordSignIn}

@@ -8,8 +8,7 @@ import EventList from "./components/news/EventList";
 import ProductDetail from "./pages/ProductDetail";
 import Checkout from "./pages/Checkout";
 import NewsEvent1 from "./components/news/NewsEvent1";
-import NotFound from "./pages/NotFound";
-import ScrollToTop from "./utils/ScrollToTop";
+import NotFound from "./pages/NotFound/NotFound";
 import Cart from "./components/previewCart/Cart";
 import Login from "./components/login/Login";
 
@@ -19,11 +18,10 @@ const App = () => {
   console.log("App loaded");
   return (
     <Router>
-      <ScrollToTop />
       <div id="wrapper">
         <Header />
         <Routes>
-          <Route path="/login" element={<Login />} /> 
+          <Route path="/login" element={<Login />} />
           <Route path="/" element={<HomePage />} />
           <Route path="/news" element={<EventList />} />
           <Route path="/news-event-1" element={<NewsEvent1 />} />

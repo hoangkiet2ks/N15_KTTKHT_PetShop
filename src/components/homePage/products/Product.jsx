@@ -204,8 +204,9 @@ const Product = ({ item }) => {
                 className="confirm-btn"
                 onClick={handleConfirmAddToCart}
                 disabled={
-                  (item.flavors?.length > 0 && !selectedFlavor) ||
-                  (item.size?.length > 0 && !selectedSize) // Chỉ disable nếu có size nhưng chưa chọn
+                  (hasFlavors && !selectedFlavor) || 
+                  (availableSizes.length > 0 && !selectedSize) || 
+                  (hasTypes && !selectedType && !hasFlavors) // Chỉ bắt buộc chọn type nếu không có flavor
                 }
               >
                 Gửi

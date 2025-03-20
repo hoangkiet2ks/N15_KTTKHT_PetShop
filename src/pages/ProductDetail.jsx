@@ -5,6 +5,7 @@ import ImageCarousel from "../components/productDetail/ImageCarousel";
 import ProductInformation from "../components/productDetail/ProductInformation";
 import ProductDescription from "../components/productDetail/ProductDescription";
 import RelatedProduct from "./RelatedProduct";
+import ScrollToTop from "../utils/ScrollToTop";
 
 const ProductDetail = () => {
   const { id } = useParams(); // Lấy id từ URL
@@ -20,6 +21,7 @@ const ProductDetail = () => {
 
   return (
     <Container id="wrapper">
+      <ScrollToTop />
       <Row>
         <Col xs={7}>
           <ImageCarousel product={product} />
@@ -34,7 +36,7 @@ const ProductDetail = () => {
         </Col>
       </Row>
       <Row>
-        <RelatedProduct category = {product.category}/>
+        <RelatedProduct category={product.category} />
       </Row>
     </Container>
   );

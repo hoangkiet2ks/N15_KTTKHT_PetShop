@@ -1,86 +1,85 @@
 .header-top {
-    padding: 18px 0px;
-    display: flex;
-    background: #234bbb;
+  padding: 18px 0px;
+  display: flex;
+  background: #234bbb;
 }
 
 .header-top-container {
-    margin: 0px auto;
+  margin: 0px auto;
 }
 
 .header-top-container-wrapper {
-    display: flex;
-    align-items: center;
+  display: flex;
+  align-items: center;
 }
 
 .search-box {
-    align-items: center;
-    display: flex;
-    position: relative;
-    width: 550px;
-    border-radius: 5px;
-    border-width: 0px;
+  align-items: center;
+  display: flex;
+  position: relative;
+  width: 550px;
+  border-radius: 5px;
+  border-width: 0px;
 }
 
 .input-header-top {
-    width: 550px;
-    padding: 12px;
-    font-size: 19px;
-    border-radius: 6px;
-    border-width: 0px;
+  width: 550px;
+  padding: 12px;
+  font-size: 19px;
+  border-radius: 6px;
+  border-width: 0px;
 }
 
 .button-search {
-    right: 0;
-    background-color: transparent;
-    position: absolute;
-    border-style: none;
-    border-radius: 0px;
-    font-size: 21px;
-    padding: 13px;
-    text-align: center;
-    color: #234bbb;
+  right: 0;
+  background-color: transparent;
+  position: absolute;
+  border-style: none;
+  border-radius: 0px;
+  font-size: 21px;
+  padding: 13px;
+  text-align: center;
+  color: #234bbb;
 }
 
 .hotline {
-    text-align: center;
-    margin-left: 30px;
-    color: #fff;
-    font-size: 19px;
+  text-align: center;
+  margin-left: 30px;
+  color: #fff;
+  font-size: 19px;
 }
 
 .icon-header-top {
-    display: flex;
-    margin-left: 30px;
+  display: flex;
+  margin-left: 30px;
 }
 
-
 .icon-header-top-item {
-    position: relative;
-    text-align: center;
-    margin-left: 30px;
-    text-decoration: none;
-    color: #fff;
-    font-weight: lighter;
-    font-size: 19px;
+  position: relative;
+  text-align: center;
+  margin-left: 30px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: lighter;
+  font-size: 19px;
 }
 
 .cart-count-bubble {
-    display: flex;
-    justify-content: center;
-    width: 24px;
-    height: 24px;
-    border-radius: 50%;
-    background-color: #f7c947;
-    position: absolute;
-    text-align: center;
-    right: -4px;
-    top: -7px;
+  display: flex;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: #f7c947;
+  position: absolute;
+  text-align: center;
+  right: -4px;
+  top: -7px;
 }
 
 .cart-count-bubble .quantity {
-    color: #234bbb;
-    text-align: center;
-    font-size: 16px;
-    font-weight: 400;
+  color: #234bbb;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 400;
 }
