@@ -5,6 +5,7 @@ import axios from "axios";
 import { Container } from "react-bootstrap";
 import "../../css/productDetail/productInformation.css";
 import AppContext from "../../Context/AppContext/AppContext";
+import { useCart } from "../../Context/PreviewCartContext/CartContext";
 
 const ProductInformation = () => {
   const { id } = useParams();
@@ -13,6 +14,8 @@ const ProductInformation = () => {
 
   const [product, setProduct] = useState(null);
   const [loading, setLoading] = useState(true);
+
+  const { dispatch } = useCart();
 
   // ✅ Fetch product từ Context hoặc API
   useEffect(() => {
@@ -62,7 +65,7 @@ const ProductInformation = () => {
 
   // Tính giá tiền
   const availableSizes = hasFlavors
-    ? selectedFlavor?.size?.filter((s) => s.available) || []
+    ? selectedFlavor?.size || [] // Giữ nguyên tất cả kích thước, không lọc
     : product.size || [];
 
   const selectedIndex = product.price?.findIndex(
@@ -73,6 +76,25 @@ const ProductInformation = () => {
   const pricePerUnit =
     (product.price?.[validIndex] || 0) * (1 - product.discountPercentage / 100);
   const totalPrice = quantity * pricePerUnit;
+
+  const handleAddToCart = () => {
+    if (!selectedSize && availableSizes.length > 0) {
+      console.log("Chưa chọn size, không thêm vào giỏ hàng!");
+      return;
+    }
+
+    dispatch({
+      type: "ADD_TO_CART",
+      payload: {
+        ...product,
+        type: selectedType,
+        flavor: selectedFlavor ? selectedFlavor.label : null,
+        size: selectedSize,
+        price: pricePerUnit,
+        quantity: quantity,
+      },
+    });
+  };
 
   return (
     <Container>
@@ -199,7 +221,7 @@ const ProductInformation = () => {
         </p>
       </div>
 
-      <button className="add-to-cart-btn">Thêm Vào Giỏ Hàng</button>
+      <button className="add-to-cart-btn" onClick={handleAddToCart}>Thêm Vào Giỏ Hàng</button>
     </Container>
   );
 };

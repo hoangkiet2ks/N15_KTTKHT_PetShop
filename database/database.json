@@ -57707,12 +57707,7 @@
       "productName": "Thức Ăn Hạt Cho Chó Mọi Lứa Tuổi Hữu Cơ Natural Core M50 Gà & Cá Hồi",
       "brandName": "Natural Core",
       "rating": 5,
-      "price": [
-        62000,
-        260000,
-        680000,
-        1130000
-      ],
+      "price": [62000, 260000, 680000, 1130000],
       "discountPercentage": 5.2,
       "productType": "Thức ăn hữu cơ",
       "images": [
@@ -57759,11 +57754,7 @@
       "productName": "Thức Ăn Hạt Cho Chó Hữu Cơ Natural Core ECO Value Gấp Đôi Thịt",
       "brandName": "Natural Core",
       "rating": 4.8,
-      "price": [
-        250000,
-        630000,
-        1670000
-      ],
+      "price": [250000, 630000, 1670000],
       "discountPercentage": 10,
       "productType": "Thức ăn hữu cơ",
       "images": [
@@ -57802,11 +57793,7 @@
       "productName": "Thức Ăn Hạt Chay Cho Chó Hữu Cơ Natural Core - Gạo Lứt, Khoai Lang & Nhân Sâm",
       "brandName": "Natural Core",
       "rating": 4.8,
-      "price": [
-        88000,
-        270000,
-        1250000
-      ],
+      "price": [88000, 270000, 1250000],
       "discountPercentage": 10,
       "productType": "Thức ăn hữu cơ",
       "images": [
@@ -57854,11 +57841,7 @@
       "productName": "Hạt Mềm Cho Chó Già Zenith Senior",
       "brandName": "Zenith",
       "rating": 5,
-      "price": [
-        55000,
-        205000,
-        455000
-      ],
+      "price": [55000, 205000, 455000],
       "discountPercentage": 10,
       "productType": "Thức ăn không ngũ cốc",
       "images": [
@@ -57916,11 +57899,7 @@
       "productName": "Hạt Mềm Cho Chó Con Zenith Adult",
       "brandName": "Zenith",
       "rating": 5,
-      "price": [
-        58000,
-        230000,
-        495000
-      ],
+      "price": [58000, 230000, 495000],
       "discountPercentage": 10,
       "productType": "Thức ăn không ngũ cốc",
       "images": [
@@ -57971,11 +57950,7 @@
       "productName": "Hạt Mềm Cho Chó Trưởng Thành Zenith Adult",
       "brandName": "Zenith",
       "rating": 5,
-      "price": [
-        58000,
-        230000,
-        495000
-      ],
+      "price": [58000, 230000, 495000],
       "discountPercentage": 10,
       "productType": "Thức ăn không ngũ cốc",
       "images": [
@@ -58283,12 +58258,7 @@
       "productName": "Hạt Ganador Adult Cho Chó Trưởng Thành Vị Gà Quay",
       "brandName": "Ganador",
       "rating": 5,
-      "price": [
-        22000,
-        155000,
-        350000,
-        950000
-      ],
+      "price": [22000, 155000, 350000, 950000],
       "discountPercentage": 4.5,
       "productType": "Thức ăn hạt",
       "images": [
@@ -58345,12 +58315,7 @@
       "productName": "Thức Ăn Cho Chó Trên 6 Tháng ANF 6Free Hữu Cơ",
       "brandName": "ANF",
       "rating": 5,
-      "price": [
-        46000,
-        79000,
-        420000,
-        1150000
-      ],
+      "price": [46000, 79000, 420000, 1150000],
       "discountPercentage": 4.5,
       "productType": "Thức ăn hạt",
       "images": [
@@ -58458,13 +58423,7 @@
       "productName": "Hạt Ganador Adult Cho Chó Trưởng Thành Vị Cừu & Gạo",
       "brandName": "Ganador",
       "rating": 5,
-      "price": [
-        25000,
-        75000,
-        175000,
-        420000,
-        1220000
-      ],
+      "price": [25000, 75000, 175000, 420000, 1220000],
       "discountPercentage": 4.5,
       "productType": "Thức ăn hạt",
       "images": [
@@ -58526,9 +58485,7 @@
       "productName": "Pate TƯƠI The Pet Cho Chó Mèo Biếng Ăn (1kg)",
       "brandName": "The Pet",
       "rating": 5,
-      "price": [
-        120000
-      ],
+      "price": [120000],
       "discountPercentage": 4.5,
       "productType": "Thức ăn ướt",
       "images": [
@@ -58597,9 +58554,7 @@
       "productName": "Pate Cho Chó Pate Monge Nhiều Vị 100g (Nhập Khẩu Ý)",
       "brandName": "Monge",
       "rating": 5,
-      "price": [
-        25000
-      ],
+      "price": [25000],
       "discountPercentage": 4.5,
       "productType": "Thức ăn ướt",
       "images": [
@@ -58674,9 +58629,7 @@
       "productName": "Pate Cho Chó Mọi Lứa Tuổi MooChie Gà Sốt 85g (Thái Lan)",
       "brandName": "Moochie",
       "rating": 5,
-      "price": [
-        17000
-      ],
+      "price": [17000],
       "discountPercentage": 4.5,
       "productType": "Thức ăn ướt",
       "images": [
@@ -58708,13 +58661,7 @@
         {
           "label": "Chó Con - Gà: Tăng trưởng",
           "available": true
-        },
-        { "label": "Gà & Bò (Tím): Fit & Firm", "available": true },
-        { "label": "Gà & Vịt (Cam): Tăng Cường Miễn Dịch", "available": true },
-        { "label": "Gà & Gan (Vàng): Hỗ trợ tiêu hóa", "available": true },
-        { "label": "Gà & Gà tây: Kiểm soát cân nặng", "available": true },
-        { "label": "Gà & Cá hồi: Dưỡng da lông", "available": true },
-        { "label": "Chó Con - Gà: Tăng trưởng", "available": true }
+        }
       ],
       "category": "Thức Ăn Cho Chó",
       "descriptions": [
@@ -58741,10 +58688,7 @@
         },
         {
           "title": "Hướng dẫn sử dụng",
-          "content": [
-            "Chó 2-4 kg: 3-4 gói/ngày.",
-            "Chó 5-10kg: 5-9 gói/ngày."
-          ]
+          "content": ["Chó 2-4 kg: 3-4 gói/ngày.", "Chó 5-10kg: 5-9 gói/ngày."]
         }
       ]
     },
@@ -58753,9 +58697,7 @@
       "productName": "Thức Ăn Hạt Cho Mèo Trưởng Thành Nuôi Trong Nhà Royal Canin Indoor 27",
       "brandName": "Royal Canin",
       "rating": 4,
-      "price": [
-        27000
-      ],
+      "price": [27000],
       "discountPercentage": 4.5,
       "productType": "Thức ăn khô",
       "images": [
@@ -58784,7 +58726,7 @@
           "available": true
         }
       ],
-      "category": "Thức ăn cho mèo",
+      "category": "Thức Ăn Cho Mèo",
       "descriptions": [
         {
           "title": "Mô tả",
@@ -58823,7 +58765,7 @@
         { "label": "10kg", "available": false },
         { "label": "Túi Chia 1kg", "available": false }
       ],
-      "category": "Thức ăn cho mèo",
+      "category": "Thức Ăn Cho Mèo",
       "descriptions": [
         {
           "title": "Mô tả",
@@ -58845,13 +58787,48 @@
         {
           "title": "Hướng dẫn sử dụng",
           "content": [
-            { "weight": "3 kg", "low": "36 g", "medium": "45 g", "high": "54 g" },
-            { "weight": "4 kg", "low": "45 g", "medium": "56 g", "high": "67 g" },
-            { "weight": "5 kg", "low": "52 g", "medium": "65 g", "high": "78 g" },
-            { "weight": "6 kg", "low": "59 g", "medium": "74 g", "high": "89 g" },
-            { "weight": "7 kg", "low": "66 g", "medium": "83 g", "high": "100 g" },
-            { "weight": "8 kg", "low": "73 g", "medium": "91 g", "high": "109 g" },
-            { "weight": "9 kg", "low": "79 g", "medium": "99 g", "high": "119 g" }
+            {
+              "weight": "3 kg",
+              "low": "36 g",
+              "medium": "45 g",
+              "high": "54 g"
+            },
+            {
+              "weight": "4 kg",
+              "low": "45 g",
+              "medium": "56 g",
+              "high": "67 g"
+            },
+            {
+              "weight": "5 kg",
+              "low": "52 g",
+              "medium": "65 g",
+              "high": "78 g"
+            },
+            {
+              "weight": "6 kg",
+              "low": "59 g",
+              "medium": "74 g",
+              "high": "89 g"
+            },
+            {
+              "weight": "7 kg",
+              "low": "66 g",
+              "medium": "83 g",
+              "high": "100 g"
+            },
+            {
+              "weight": "8 kg",
+              "low": "73 g",
+              "medium": "91 g",
+              "high": "109 g"
+            },
+            {
+              "weight": "9 kg",
+              "low": "79 g",
+              "medium": "99 g",
+              "high": "119 g"
+            }
           ]
         }
       ]
@@ -58875,7 +58852,7 @@
         { "label": "3kg", "available": true },
         { "label": "5kg", "available": true }
       ],
-      "category": "Thức ăn cho mèo",
+      "category": "Thức Ăn Cho Mèo",
       "descriptions": [
         {
           "title": "Mô tả",
@@ -58897,26 +58874,55 @@
         {
           "title": "Hướng dẫn sử dụng",
           "content": [
-            { "weight": "3 kg", "low": "36 g", "medium": "45 g", "high": "54 g" },
-            { "weight": "4 kg", "low": "45 g", "medium": "56 g", "high": "67 g" },
-            { "weight": "5 kg", "low": "52 g", "medium": "65 g", "high": "78 g" },
-            { "weight": "6 kg", "low": "59 g", "medium": "74 g", "high": "89 g" },
-            { "weight": "7 kg", "low": "66 g", "medium": "83 g", "high": "100 g" },
-            { "weight": "8 kg", "low": "73 g", "medium": "91 g", "high": "109 g" },
-            { "weight": "9 kg", "low": "79 g", "medium": "99 g", "high": "119 g" }
+            {
+              "weight": "3 kg",
+              "low": "36 g",
+              "medium": "45 g",
+              "high": "54 g"
+            },
+            {
+              "weight": "4 kg",
+              "low": "45 g",
+              "medium": "56 g",
+              "high": "67 g"
+            },
+            {
+              "weight": "5 kg",
+              "low": "52 g",
+              "medium": "65 g",
+              "high": "78 g"
+            },
+            {
+              "weight": "6 kg",
+              "low": "59 g",
+              "medium": "74 g",
+              "high": "89 g"
+            },
+            {
+              "weight": "7 kg",
+              "low": "66 g",
+              "medium": "83 g",
+              "high": "100 g"
+            },
+            {
+              "weight": "8 kg",
+              "low": "73 g",
+              "medium": "91 g",
+              "high": "109 g"
+            },
+            {
+              "weight": "9 kg",
+              "low": "79 g",
+              "medium": "99 g",
+              "high": "119 g"
+            }
           ]
         }
       ]
     },
     {
       "id": 22,
-      "productName": "Pate Mèo Dạng Thạch Nekko Jelly 70g",
-      "brandName": "Nekko",
-      "rating": 5,
-      "price": [15000],
-      "discountPercentage": 3.2,
-      "productType": "Pate dạng thạch",
-      "productName": "Pate Mèo Dạng Thạch Nekko Jelly 70g",
+      "productName": "Pate Mèo Dạng Sốt Nekko Gravy 70g",
       "brandName": "Nekko",
       "rating": 5,
       "price": [100000, 220000, 300000],
@@ -58950,16 +58956,9 @@
           "content": "Nên cho ăn kèm với các loại thức ăn khác để đáp ứng đủ nhu cầu dinh dưỡng và luôn cung cấp nước sạch cho các bé. 1.5-4 túi/ngày đối với mèo trọng lượng 1-3 kg. 4-7 túi/ngày đối với mèo trọng lượng 3-5 kg. Lượng thức ăn mỗi bữa có thể điều chỉnh phù hợp với kích thước, cân nặng, độ tuổi và mức hoạt động của mèo. Dùng trực tiếp không cần hâm nóng. Bảo quản và lưu trữ ở nơi mát mẻ, khô thoáng. Sau khi mở miệng gói sốt, nên dùng hết trong vòng tối đa 3 ngày."
         }
       ]
-      
     },
     {
       "id": 23,
-      "productName": "Pate Mèo Kit Cat Sữa Dê Bổ Sung Canxi (Lon 85g)",
-      "brandName": "Kit Cat",
-      "rating": 5,
-      "price": [27000],
-      "discountPercentage": 3.2,
-      "id": 20,
       "productName": "Pate Mèo Kit Cat Sữa Dê Bổ Sung Canxi (Lon 85g)",
       "brandName": "Kit Cat",
       "rating": 5,
@@ -58975,19 +58974,13 @@
         { "label": "Combo 5 hộp", "available": true },
         { "label": "Combo 10 hộp", "available": true }
       ],
-      "category": "Pate Cho Mèo",
-      "descriptions": [
-        {
-          "title": "Mô tả",
-          "content": "Thương hiệu: Kit Cat. Thức ăn hoàn hảo cho những bé mèo có dạ dày yếu hoặc tiêu hoá kém. Giảm chất nhày và viêm dạ dày. Sữa dê có đặc tính chống viêm và tăng cường miễn dịch. Nhờ chứa vitamin, khoáng vi lượng, axit béo, enzym tốt cho sức khoẻ. Sức khoẻ sẽ được cải thiện rõ rệt sau khi bổ sung sữa dê."
-        }
-      ],
       "category": "Thức Ăn Cho Mèo",
       "descriptions": [
         {
           "title": "Mô tả",
-          "content": "Thương hiệu: Nekko, Thức ăn hoàn hảo cho những bé mèo có dạ dày yếu hoặc tiêu hoá kém. Giảm chất nhày và viêm dạ dày. Sữa dê có đặc tính chống viêm và tăng cuờng miễn dịch. Nhờ chứa vitamin , khoáng vi lượng , axit béo , enzym tốt cho sức khoẻ. Sức khoẻ sẽ được cải thiện rõ sau khi bổ sung sữa dê "
+          "content": "Thương hiệu: Kit Cat. Thức ăn hoàn hảo cho những bé mèo có dạ dày yếu hoặc tiêu hoá kém. Giảm chất nhày và viêm dạ dày. Sữa dê có đặc tính chống viêm và tăng cường miễn dịch. Nhờ chứa vitamin, khoáng vi lượng, axit béo, enzym tốt cho sức khoẻ. Sức khoẻ sẽ được cải thiện rõ rệt sau khi bổ sung sữa dê."
         },
+
         {
           "title": "Lợi ích",
           "content": [
@@ -59197,7 +59190,7 @@
       "productName": "Pate Tươi The Pet Cho Chó Mèo Biếng Ăn (1kg)",
       "brandName": "The Pet",
       "rating": 5,
-      "price": [85000, 105000, 150000, 165000],
+      "price": [85000],
       "discountPercentage": 12.5,
       "productType": "Thức ăn tươi",
       "images": [

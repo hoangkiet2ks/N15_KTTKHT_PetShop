@@ -1,70 +1,148 @@
 import { Link } from "react-router-dom";
 import "../../css/previewCart/Cart.css";
-import product1 from "../../assets/img/products/product1.webp";
-import product2 from "../../assets/img/products/product2.webp";
+import { useCart } from "../../Context/PreviewCartContext/CartContext";
+import { useContext } from "react";
+import AppContext from "../../Context/AppContext/AppContext";
+import EmptyCart from "./EmptyCart";
 
 const Cart = () => {
-  // Dữ liệu giả lập
-  const items = [
-    {
-      id: 1,
-      name: "Thức ăn cho Mèo Con Royal Canin Kitten 36",
-      image: product1,
-      variant: "400g",
-      price: 120000,
-      quantity: 1,
-    },
-    {
-      id: 2,
-      name: "Thức ăn cho Chó Con Pedigree",
-      image: product2,
-      variant: "1kg",
-      price: 180000,
-      quantity: 2,
-    },
-  ];
+  const { cart, dispatch } = useCart();
+  const { formatCurrency } = useContext(AppContext);
 
-  const totalPrice = items.reduce((total, item) => total + item.price * item.quantity, 0);
+  const total = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
+
+  const handleUp = (item) => {
+    dispatch({
+      type: "UPDATE_QUANTITY",
+      payload: {
+        id: item.id,
+        size: item.size,
+        flavor: item.flavor,
+        type: item.type,
+        amount: 1,
+      },
+    });
+  };
+
+  const handleDown = (item) => {
+    if (item.quantity > 1) {
+      dispatch({
+        type: "UPDATE_QUANTITY",
+        payload: {
+          id: item.id,
+          size: item.size,
+          flavor: item.flavor,
+          type: item.type,
+          amount: -1,
+        },
+      });
+    }
+  };
+
+  const handleDelete = (id) => {
+    dispatch({ type: "REMOVE_FROM_CART", payload: id });
+  };
 
   return (
-    <div className="cart-container">
-      <h2 className="cart-title">Giỏ hàng của bạn</h2>
-      
-      <div className="cart-layout">
-        {/* Danh sách sản phẩm */}
-        <div className="cart-items-box">
-          <div className="cart-items">
-            {items.map((item) => (
-              <div key={item.id} className="cart-item">
-                <img src={item.image} alt={item.name} className="cart-item-image" />
-                <div className="cart-item-details">
-                  <p className="cart-item-name">{item.name}</p>
-                  <p className="cart-item-variant">{item.variant}</p>
-                  <p className="cart-item-price">{item.price.toLocaleString()}₫</p>
-                  <div className="quantity-control">
-                    <button>-</button>
-                    <span>{item.quantity}</span>
-                    <button>+</button>
-                  </div>
+    <div className="container cart py-5">
+      {cart.length === 0 ? (
+        <EmptyCart />
+      ) : (
+        <>
+          <h4 className="product__heading mb-3 text-center">
+            GIỎ HÀNG CỦA BẠN
+          </h4>
+          <div className="row align-items-start">
+            <div className="col-12 col-md-8 product">
+              <table className="table cart__list">
+                <thead>
+                  <tr>
+                    <th className="text-start">Sản phẩm</th>
+                    <th className="text-center">Giá</th>
+                    <th className="text-center">Số lượng</th>
+                    <th className="text-center">Tổng</th>
+                    <th className="text-center"></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {cart.map((item) => (
+                    <tr key={item.id} className="cart-row">
+                      <td>
+                        <div className="cart-product">
+                          <img
+                            src={item.images[0]}
+                            alt={item.productName}
+                            className="cart-product-img"
+                          />
+                          <div className="cart-product-info">
+                            <p>{item.productName}</p>
+                            <span>{item.brandName}</span>
+                          </div>
+                        </div>
+                      </td>
+                      <td className="text-center">
+                        {formatCurrency(item.price)}
+                      </td>
+                      <td className="text-center">
+                        <div className="quantity-control">
+                          <button
+                            className="quantity-btn"
+                            onClick={() => handleDown(item)}
+                          >
+                            −
+                          </button>
+                          <span>{item.quantity}</span>
+                          <button
+                            className="quantity-btn"
+                            onClick={() => handleUp(item)}
+                          >
+                            +
+                          </button>
+                        </div>
+                      </td>
+                      <td className="text-center">
+                        {formatCurrency(item.price * item.quantity)}
+                      </td>
+                      <td className="text-center">
+                        <button
+                          className="delete-btn"
+                          onClick={() => handleDelete(item.id)}
+                        >
+                          ×
+                        </button>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <div className="col-12 col-md-4">
+              <div className="cart-summary p-4 border rounded">
+                <h5 className="mb-3">TỔNG SỐ TIỀN</h5>
+                <div className="d-flex justify-content-between">
+                  <span>Tổng số tiền:</span>
+                  <strong>{formatCurrency(total)}</strong>
                 </div>
-                <button className="remove-item">&times;</button>
+                <input
+                  type="text"
+                  className="form-control my-3"
+                  placeholder="Mã khuyến mãi"
+                />
+                <div className="d-flex justify-content-between">
+                  <span>Tổng:</span>
+                  <strong>{formatCurrency(total)}</strong>
+                </div>
+                <Link to="/checkout" className="btn btn-dark w-100 mt-2">
+                  Đi Đến Trang Thanh Toán
+                </Link>
+                <Link to="/" className="btn btn-warning w-100 mt-2">
+                  Tiếp Tục Mua Sắm
+                </Link>
               </div>
-            ))}
+            </div>
           </div>
-        </div>
-
-        {/* Tổng tiền và thanh toán */}
-        <div className="cart-summary-box">
-          <div className="cart-summary">
-            <p className="summary-title">Tổng số tiền:</p>
-            <p className="summary-total">{totalPrice.toLocaleString()}₫</p>
-            <input type="text" className="discount-code" placeholder="Nhập mã khuyến mãi" />
-            <button className="apply-discount">Áp dụng</button>
-            <Link to="/checkout" className="checkout-button">Đi đến Thanh toán</Link>
-            <Link to="/" className="continue-shopping">Tiếp tục mua sắm</Link>
-          </div>
-        </div>
-      </div>
+        </>
+      )}
     </div>
   );
 };

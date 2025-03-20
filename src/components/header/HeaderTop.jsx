@@ -1,12 +1,12 @@
 import { useContext } from "react";
 import "../../css/header/HeaderTop.css";
 import AppContext from "../../Context/AppContext/AppContext";
-import { useCart } from "../../Context/PreviewCartContext/hooks";
+import { useCart } from "../../Context/PreviewCartContext/CartContext";
 
 const HeaderTop = () => {
   const { setIsCartOpen } = useContext(AppContext);
 
-  const [cart] = useCart();
+  const { cart } = useCart  ();
 
   const onCartClick = () => {
     setIsCartOpen(true);

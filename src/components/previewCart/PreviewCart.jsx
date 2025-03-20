@@ -1,24 +1,26 @@
 import { Link } from "react-router-dom";
 import "../../css/previewCart/PreviewCart.css";
 import PreviewCartItem from "./PreviewCartItem";
-import product1 from "../../assets/img/products/product1.webp";
-import product2 from "../../assets/img/products/product2.webp";
-import { useCart } from "../../Context/PreviewCartContext/hooks";
+// import product1 from "../../assets/img/products/product1.webp";
+// import product2 from "../../assets/img/products/product2.webp";
+// import { useCart } from "../../Context/PreviewCartContext/hooks";
 import { useContext } from "react";
 import AppContext from "../../Context/AppContext/AppContext";
+import { useCart } from "../../Context/PreviewCartContext/CartContext";
 
 const PreviewCart = () => {
 
   const { isCartOpen, setIsCartOpen, formatCurrency } = useContext(AppContext);
-
   const onClose = () => {
     setIsCartOpen(false);
   }
 
-  const [cart] = useCart(); // Lấy danh sách sản phẩm từ giỏ hàng
+  const { cart } = useCart(); // Lấy danh sách sản phẩm từ giỏ hàng
   console.log("Cart", cart); // Kiểm tra giá trị của cart
 
-  const totalPrice = cart.reduce((total, item) => total + item.totalPrice, 0);
+  const total = cart.reduce((sum, item) => {
+    return sum + item.price * item.quantity;
+  }, 0);
 
   return (
     <>
@@ -47,14 +49,14 @@ const PreviewCart = () => {
         <div className="preview-cart-footer">
           <div className="total-price">
             <p>Tổng số tiền:</p>
-            <p className="price-text">{formatCurrency(totalPrice)}</p>
+            <p className="price-text">{formatCurrency(total)}</p>
           </div>
 
           <div className="preview-cart-button-box">
             <Link to="/checkout" className="preview-cart-button" onClick={onClose}>
               Thanh toán
             </Link>
-            <Link to="/cart" className="preview-cart-button">
+            <Link to="/cart" className="preview-cart-button" onClick={onClose}>
               Xem giỏ hàng
             </Link>
           </div>

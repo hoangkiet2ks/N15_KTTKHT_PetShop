@@ -1,11 +1,11 @@
-import { useContext } from "react";
-import CartContext from "./CartContext";
+// import { useContext } from "react";
+// import CartContext from "./CartContext";
 
-const useCart = () => {
-    const [cart, dispatch] = useContext(CartContext);
-    return [cart, dispatch];
-};
+// const useCart = () => {
+//     const [cart, dispatch] = useContext(CartContext);
+//     return [cart, dispatch];
+// };
 
-export { useCart };
+// export { useCart };
 
 

@@ -1,8 +1,14 @@
-import PropTypes from "prop-types"; // Import PropTypes
-import cat1 from "../../../assets/img/cat/cat1.webp";
-import "./OrderSummary.css"
+import PropTypes from "prop-types";
+import "./OrderSummary.css";
+import { useCart } from "../../../Context/PreviewCartContext/CartContext";
+import { useContext } from "react";
+import AppContext from "../../../Context/AppContext/AppContext";
 
 const OrderSummary = ({ selectedDelivery }) => {
+  const { formatCurrency } = useContext(AppContext);
+  const { cart } = useCart();
+
+  // Xác định phí vận chuyển dựa trên loại giao hàng
   const deliveryCost =
     selectedDelivery === "express"
       ? 30000
@@ -11,40 +17,85 @@ const OrderSummary = ({ selectedDelivery }) => {
       : selectedDelivery === "standard"
       ? 10000
       : 0;
-  const total = `${250000 + deliveryCost}đ`;
+
+  // Tính tổng tiền đơn hàng
+  const subtotal = cart.reduce(
+    (acc, item) =>
+      acc +
+      ((item.price * (100 - item.discountPercentage)) / 100) * item.quantity,
+    0
+  );
+  const total = formatCurrency(subtotal + deliveryCost);
 
   return (
-    <>
-      <ul>
-        <li className="order-summary__item">
-          <img src={cat1} alt="" className="order-summary__image" />
-          <div className="order-summary__deatils">
-            <p className="order-summary__title">Đồ ăn cho mèo</p>
-            <p className="order-summary__quantity">Số lượng: 1</p>
-            <p className="order-summary__subtotal">Thành tiền: 125,000đ</p>
+    <div className="order-summary">
+      {cart.length > 0 ? (
+        <>
+          <div className="order-summary__list">
+            <ul>
+              {cart.map((item, index) => (
+                <li key={index} className="order-summary__item">
+                  <img
+                    src={item.images[0]}
+                    alt={item.productName}
+                    className="order-summary__image"
+                  />
+                  <div className="order-summary__details">
+                    <p className="order-summary__title">{item.productName}</p>
+
+                    {/* Hiển thị thêm thông tin type, size, flavors nếu có */}
+                    {(item.type?.label || item.size || item.flavor) && (
+                      <p className="order-summary__meta">
+                        {item.type ? `Loại: ${item.type.label}` : ""}
+                        {item.size ? `  Kích cỡ: ${item.size}` : ""}
+                        {item.flavor ? `  Hương vị: ${item.flavor}` : ""}
+                      </p>
+                    )}
+
+                    <p className="order-summary__quantity">x{item.quantity}</p>
+                    <p className="order-summary__subtotal">
+                      {formatCurrency(
+                        ((item.price * (100 - item.discountPercentage)) / 100) *
+                          item.quantity
+                      )}
+                    </p>
+                  </div>
+                </li>
+              ))}
+            </ul>
           </div>
-        </li>
-        <li className="order-summary__item">
-          <img src={cat1} alt="" className="order-summary__image" />
-          <div className="order-summary__deatils">
-            <p className="order-summary__title">Đồ ăn cho mèo</p>
-            <p className="order-summary__quantity">Số lượng: 1</p>
-            <p className="order-summary__subtotal">Thành tiền: 125,000đ</p>
+
+          <div className="order-summary__discount">
+            <input type="text" placeholder="Mã giảm giá" />
+            <button>Áp dụng</button>
           </div>
-        </li>
-      </ul>
-      <div className="order-summary__shipping-fee">
-        Phí vận chuyển:{" "}
-        {selectedDelivery ? `${deliveryCost}đ` : "Chưa chọn phương thức"}
-      </div>
-      <div className="order-summary__total">Tổng: {total}</div>
-    </>
+
+          <div className="order-summary__total">
+            <p>
+              Tổng phụ - {cart.length} mặt hàng:{" "}
+              <span>{formatCurrency(subtotal)}</span>
+            </p>
+            <p>
+              Vận chuyển:{" "}
+              <span>
+                {selectedDelivery ? formatCurrency(deliveryCost) : "Miễn phí"}
+              </span>
+            </p>
+            <p className="order-summary__final">
+              Tổng: <span>{total}</span>
+            </p>
+          </div>
+        </>
+      ) : (
+        <p className="order-summary__empty">Giỏ hàng trống</p>
+      )}
+    </div>
   );
 };
 
-// Thêm propTypes để xác thực kiểu dữ liệu props
+// Xác thực kiểu dữ liệu props
 OrderSummary.propTypes = {
-  selectedDelivery: PropTypes.string.isRequired, // `selectedDelivery` là string, bắt buộc
+  selectedDelivery: PropTypes.string.isRequired,
 };
 
 export default OrderSummary;
