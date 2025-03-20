@@ -77,8 +77,15 @@ label {
 
 input[type="radio"],
 input[type="checkbox"] {
-  margin-right: 10px; /* Điều chỉnh khoảng cách giữa input và nội dung */
+  margin-right: 10px;
+  vertical-align: middle; /* Giúp radio button căn giữa với nội dung */
 }
+
+label {
+  display: flex;
+  align-items: center;
+}
+
 
 ul {
   list-style: none;
