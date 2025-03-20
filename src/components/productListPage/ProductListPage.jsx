@@ -1,13 +1,7 @@
 import { useState, useEffect } from "react";
 import axios from "axios";
 import { Form } from "react-bootstrap";
-<<<<<<< HEAD:src/components/productListPage/index.jsx
-import "./Product.css";
-import ProductItem from "./ProductItem";
-=======
 import "./ProductListPage.css";
-// import ProductItem from "./ProductItem";
->>>>>>> 92699042d0b1f7825c2b5f14f98e64610b53c41e:src/components/productListPage/ProductListPage.jsx
 import { useLocation, useParams } from "react-router-dom";
 import { collectionData } from "../homePage/collection/Collection";
 import Product from "../homePage/products/Product";
@@ -262,13 +256,12 @@ export default function ProductListPage() {
                 className="progress-bar bg-primary"
                 role="progressbar"
                 style={{
-                  width: `${
-                    filteredProducts.length > 0
-                      ? (Math.min(visibleCount, filteredProducts.length) /
-                          filteredProducts.length) *
-                        100
-                      : 0
-                  }%`,
+                  width: `${filteredProducts.length > 0
+                    ? (Math.min(visibleCount, filteredProducts.length) /
+                      filteredProducts.length) *
+                    100
+                    : 0
+                    }%`,
                 }}
               ></div>
             </div>

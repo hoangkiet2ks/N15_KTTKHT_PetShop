@@ -38,7 +38,10 @@ const PreviewCartItem = ({ item }) => {
                 <a href="#" className="preview-cart-item-name">{item.title}</a>
 
                 <div className="preview-cart-item-options">
-                    <span className="preview-cart-item-variant">{item.size[0].label}</span>
+                    <span className="preview-cart-item-variant">
+                        {item.size?.[0]?.label || "N/A"}
+                    </span>
+
                     <a href="#" className="preview-cart-item-edit">
                         <i className="fa-regular fa-pen-to-square"></i>
                     </a>
