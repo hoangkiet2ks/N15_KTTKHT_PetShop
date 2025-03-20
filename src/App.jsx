@@ -8,8 +8,7 @@ import EventList from "./components/news/EventList";
 import ProductDetail from "./pages/ProductDetail";
 import Checkout from "./pages/Checkout";
 import NewsEvent1 from "./components/news/NewsEvent1";
-import NotFound from "./pages/NotFound";
-
+import NotFound from "./pages/NotFound/NotFound";
 import Cart from "./components/previewCart/Cart";
 import Login from "./components/login/Login";
 
