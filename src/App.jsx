@@ -12,6 +12,7 @@ import NotFound from "./pages/NotFound";
 import ScrollToTop from "./utils/ScrollToTop";
 import Cart from "./components/previewCart/Cart";
 import ProductListPage from "./components/productListPage";
+import Login from "./components/login/Login";
 
 const App = () => {
   console.log("App loaded");
@@ -28,6 +29,7 @@ const App = () => {
           <Route path="/checkout" element={<Checkout />} />
           <Route path="/cart" element={<Cart />} />
           <Route path="/products/:slug" element={<ProductListPage />} />
+          <Route path="/login" element={<Login />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
         <Footer />

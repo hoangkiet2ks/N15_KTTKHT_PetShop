@@ -2,6 +2,7 @@ import { useContext } from "react";
 import "../../css/header/HeaderTop.css";
 import AppContext from "../../Context/AppContext/AppContext";
 import { useCart } from "../../Context/PreviewCartContext/hooks";
+import { Link } from "react-router-dom";
 
 const HeaderTop = () => {
   const { setIsCartOpen } = useContext(AppContext);
@@ -27,7 +28,7 @@ const HeaderTop = () => {
               placeholder="Nhập sản phẩm cần tìm..."
             />
             <button className="button-search">
-              <i className="fa-solid fa-magnifying-glass"></i>
+              <i className="fa-magnifying-glass fa-solid"></i>
             </button>
           </div>
 
@@ -39,21 +40,22 @@ const HeaderTop = () => {
 
           <div className="icon-header-top">
             <a href="" className="icon-header-top-item">
-              <i className="fa-regular fa-heart"></i>
+              <i className="fa-heart fa-regular"></i>
               <br />
               Wishlist
             </a>
-            <a href="" className="icon-header-top-item">
+            <Link to={"/login"} className="icon-header-top-item">
               <i className="fa-regular fa-user"></i>
               <br />
               Đăng nhập
-            </a>
+            </Link>
+
             <div
               className="icon-header-top-item"
               onClick={onCartClick}
               style={{ cursor: "pointer" }}
             >
-              <i className="fa-solid fa-cart-shopping"></i>
+              <i className="fa-cart-shopping fa-solid"></i>
               <div className="cart-count-bubble">
                 <span className="quantity">{cart.length}</span>
               </div>
