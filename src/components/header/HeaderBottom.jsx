@@ -1,13 +1,26 @@
 import { Link } from "react-router-dom";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import "../../css/header/HeaderBottom.css";
 
 const HeaderBottom = () => {
   const [showDogDropdown, setShowDogDropdown] = useState(false);
   const [showCatDropdown, setShowCatDropdown] = useState(false);
+  const [isFixed, setIsFixed] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsFixed(window.pageYOffset > 190);
+    };
+
+    window.addEventListener("scroll", handleScroll);
+
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, []);
 
   return (
-    <div className="header-bottom">
+    <div className={`header-bottom ${isFixed ? "fixed" : ""}`}>
       <div className="header-bottom-container">
         <div className="header-bottom-container-wrapper">
           <div className="nav-menu">
