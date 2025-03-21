@@ -1,6 +1,7 @@
-import { useEffect, useState } from "react";
+import { useContext, useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import "./OrderDetail.css";
+import AppContext from "../../../Context/AppContext/AppContext";
 
 const calculateDeliveryCost = (deliveryMethod) => {
   return deliveryMethod === "express"
@@ -15,6 +16,7 @@ const calculateDeliveryCost = (deliveryMethod) => {
 const OrderDetail = () => {
   const { orderID } = useParams();
   const [order, setOrder] = useState(null);
+  const { formatCurrency } = useContext(AppContext);
 
   useEffect(() => {
     const storedOrders = JSON.parse(localStorage.getItem("orders")) || [];
@@ -34,7 +36,6 @@ const OrderDetail = () => {
       <h2>Chi Tiết Đơn Hàng</h2>
       <p><strong>Mã đơn hàng:</strong> {order.orderID}</p>
       <p><strong>Ngày tạo:</strong> {order.date}</p>
-      <p><strong>Phương thức vận chuyển:</strong> {order.deliveryMethod || "Không xác định"}</p>
 
       <h3>Danh sách sản phẩm:</h3>
       <table className="order-table">
@@ -50,18 +51,18 @@ const OrderDetail = () => {
           {order.items.map((item, index) => (
             <tr key={index}>
               <td>{item.productName}</td>
-              <td>{item.price.toLocaleString()}đ</td>
+              <td>{formatCurrency(item.price)}</td>
               <td>{item.quantity}</td>
-              <td>{(item.price * item.quantity).toLocaleString()}đ</td>
+              <td>{formatCurrency(item.price * item.quantity)}</td>
             </tr>
           ))}
         </tbody>
       </table>
 
       <div className="order-summary">
-        <p><strong>Tổng tiền:</strong> {order.totalAmount.toLocaleString()}đ</p>
-        <p><strong>Vận chuyển:</strong> {deliveryCost.toLocaleString()}đ</p>
-        <h3><strong>Tổng thanh toán:</strong> {finalTotalAmount.toLocaleString()} VND</h3>
+        <p><strong>Tổng tiền:</strong> {formatCurrency(order.totalAmount)}</p>
+        <p><strong>Vận chuyển:</strong> {formatCurrency(deliveryCost)}</p>
+        <h3><strong>Tổng thanh toán:</strong> {formatCurrency(finalTotalAmount)}</h3>
       </div>
 
       <a href="/account" className="back-link">Quay lại Chi tiết tài khoản</a>

@@ -19,14 +19,16 @@ const Checkout = () => {
   const user = JSON.parse(localStorage.getItem("loggedInUser")); // Dữ liệu người dùng đang đăng nhập
   console.log(user);
 
-  const generateOrderID = () => {
-    const timestamp = Date.now().toString().slice(-6); // 6 chữ số cuối từ timestamp
-    const randomString = Math.random()
-      .toString(36)
-      .substring(2, 6)
-      .toUpperCase(); // 4 ký tự ngẫu nhiên
-    return `P${timestamp}${randomString}`;
-  };
+  function generateOrderID() {
+    const now = new Date(); // Lấy thời gian hiện tại
+    const year = now.getFullYear(); // Lấy năm (4 chữ số)
+    const month = (now.getMonth() + 1).toString().padStart(2, "0"); // Lấy tháng (2 chữ số, từ 01 - 12)
+    const day = now.getDate().toString().padStart(2, "0"); // Lấy ngày (2 chữ số)
+
+    const randomNumber = Math.floor(1000 + Math.random() * 9000); // Tạo số ngẫu nhiên 4 chữ số (từ 1000 đến 9999)
+
+    return `OD${year}${month}${day}${randomNumber}`; // Ghép thành mã đơn hàng
+  }
 
   // Sử dụng khi lưu đơn hàng
   const handleConfirm = () => {

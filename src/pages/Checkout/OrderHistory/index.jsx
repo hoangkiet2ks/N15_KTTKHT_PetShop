@@ -1,6 +1,7 @@
-import { useEffect, useState } from "react";
+import { useContext, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import "./OrderHistory.css"; // CSS tùy chọn
+import AppContext from "../../../Context/AppContext/AppContext";
 
 const getDeliveryMethodLabel = (deliveryMethod) => {
   switch (deliveryMethod) {
@@ -18,6 +19,7 @@ const getDeliveryMethodLabel = (deliveryMethod) => {
 const OrderHistory = () => {
   const [orders, setOrders] = useState([]);
   const user = JSON.parse(localStorage.getItem("loggedInUser"));
+  const { formatCurrency } = useContext(AppContext);
 
   useEffect(() => {
     // Lấy dữ liệu đơn hàng từ localStorage
@@ -45,7 +47,7 @@ const OrderHistory = () => {
                 <strong>Phương thức vận chuyển:</strong> {getDeliveryMethodLabel(order.deliveryMethod)}
               </p>
               <p>
-                <strong>Tổng tiền:</strong> {order.totalAmount.toLocaleString()} VND
+                <strong>Tổng tiền:</strong> {formatCurrency(order.totalAmount)}
               </p>
               <Link
                 to={`/orders/${order.orderID}`}
