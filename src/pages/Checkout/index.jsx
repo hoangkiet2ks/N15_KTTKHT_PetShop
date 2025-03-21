@@ -120,17 +120,22 @@ const Checkout = () => {
   }
 
   const handleConfirm = () => {
-    // Kiểm tra tính hợp lệ của formData
+    // Kiểm tra tính hợp lệ của giỏ hàng, formData, delivery và payment
+    if (cart.length === 0) {
+      Swal.fire({
+        icon: "error",
+        title: "Giỏ hàng rỗng",
+        text: "Vui lòng thêm sản phẩm vào giỏ hàng để hoàn tất đơn hàng.",
+      });
+      return;
+    }
+
     if (!formData || !selectedDelivery || !selectedPayment) {
       Swal.fire({
         icon: "error",
         title: "Vui lòng điền đầy đủ thông tin.",
         text: "Thông tin người nhận, phương thức vận chuyển và phương thức thanh toán đều cần được điền.",
       });
-
-      console.log("Form Data:", formData);
-      console.log("Selected Delivery:", selectedDelivery);
-      console.log("Selected Payment:", selectedPayment);
       return;
     }
 
@@ -138,7 +143,7 @@ const Checkout = () => {
 
     const order = {
       orderID: orderID,
-      userId: user ? user.id : null, // Gắn userId từ tài khoản đăng nhập
+      userId: user ? user.id : null, // Gắn userId từ tài khoản đang đăng nhập
       items: cart,
       deliveryMethod: selectedDelivery,
       paymentMethod: selectedPayment, // Thêm phương thức thanh toán vào đơn hàng
