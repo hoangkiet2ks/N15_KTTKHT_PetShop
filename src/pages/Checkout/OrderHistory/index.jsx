@@ -1,6 +1,6 @@
 import { useContext, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import "./OrderHistory.css"; // CSS tùy chọn
+import "./OrderHistory.css"; // CSS cho bảng
 import AppContext from "../../../Context/AppContext/AppContext";
 
 const getDeliveryMethodLabel = (deliveryMethod) => {
@@ -18,46 +18,45 @@ const getDeliveryMethodLabel = (deliveryMethod) => {
 
 const OrderHistory = () => {
   const [orders, setOrders] = useState([]);
-  const user = JSON.parse(localStorage.getItem("loggedInUser"));
+  const user = JSON.parse(localStorage.getItem("loggedInUser")) || {};
   const { formatCurrency } = useContext(AppContext);
 
   useEffect(() => {
-    // Lấy dữ liệu đơn hàng từ localStorage
     const allOrders = JSON.parse(localStorage.getItem("orders")) || [];
-    const filteredOrders = allOrders.filter(order => order.userId === user.id);
+    const filteredOrders = allOrders.filter(
+      (order) => order.userId === user?.id
+    );
     setOrders(filteredOrders);
   }, []);
 
   return (
     <div className="container order-history-container mt-5">
-      <h2>Lịch Sử Đơn Hàng</h2>
+      <h2>Lịch sử Đặt Hàng</h2>
       {orders.length === 0 ? (
-        <p>Không có đơn hàng nào được lưu.</p>
+        <p className="no-orders">Không có đơn hàng nào được lưu.</p>
       ) : (
-        <div className="order-history-list">
-          {orders.map((order) => (
-            <div key={order.orderID} className="order-card border p-3 mb-4">
-              <p>
-                <strong>Mã đơn hàng:</strong> {order.orderID}
-              </p>
-              <p>
-                <strong>Ngày tạo:</strong> {order.date}
-              </p>
-              <p>
-                <strong>Phương thức vận chuyển:</strong> {getDeliveryMethodLabel(order.deliveryMethod)}
-              </p>
-              <p>
-                <strong>Tổng tiền:</strong> {formatCurrency(order.totalAmount)}
-              </p>
-              <Link
-                to={`/orders/${order.orderID}`}
-                className="btn btn-primary"
-              >
-                Xem chi tiết đơn hàng
-              </Link>
-            </div>
-          ))}
-        </div>
+        <table className="order-history-table">
+          <thead>
+            <tr>
+              <th>Mã Đơn Hàng</th>
+              <th>Ngày Tạo</th>
+              <th>Phương Thức Vận Chuyển</th>
+              <th>Tổng Tiền</th>
+            </tr>
+          </thead>
+          <tbody>
+            {orders.map((order) => (
+              <tr key={order.orderID}>
+                <td>
+                  <Link to={`/orders/${order.orderID}`}>{order.orderID}</Link>
+                </td>
+                <td>{order.date}</td>
+                <td>{getDeliveryMethodLabel(order.deliveryMethod)}</td>
+                <td>{formatCurrency(order.totalAmount)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
       )}
     </div>
   );

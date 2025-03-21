@@ -1,5 +1,5 @@
 import { useContext, useEffect, useState } from "react";
-import { useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import "./OrderDetail.css";
 import AppContext from "../../../Context/AppContext/AppContext";
 
@@ -65,7 +65,7 @@ const OrderDetail = () => {
         <h3><strong>Tổng thanh toán:</strong> {formatCurrency(finalTotalAmount)}</h3>
       </div>
 
-      <a href="/account" className="back-link">Quay lại Chi tiết tài khoản</a>
+      <Link to='/orders' className="back-link">Quay lại lịch sử đặt hàng</Link>
     </div>
   );
 };

@@ -207,7 +207,7 @@ const HeaderTop = () => {
                     }}
                     className="dropdown-menu"
                   >
-                    <Link to="/orders" className="dropdown-item">
+                    <Link to="/orders" className="dropdown-item" onClick={() => setDropdownOpen(false)}>
                       Account Information
                     </Link>
                     <span

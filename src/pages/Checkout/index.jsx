@@ -91,7 +91,8 @@
 // export default Checkout;
 
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { useNavigate } from "react-router-dom";
 import DeliveryMethod from "./DeliveryMethod";
 import PaymentMethod from "./PaymentMethod";
 import OrderSummary from "./OrderSummary";
@@ -109,6 +110,26 @@ const Checkout = () => {
   const { cart, dispatch } = useCart();
 
   const user = JSON.parse(localStorage.getItem("loggedInUser")); // Dữ liệu người dùng đang đăng nhập
+  const navigate = useNavigate();
+  const [users, setUser] = useState(null);
+
+  useEffect(() => {
+    const loggedInUser = JSON.parse(localStorage.getItem("loggedInUser"));
+    if (!loggedInUser) {
+      Swal.fire({
+        title: "Bạn chưa đăng nhập!",
+        text: "Vui lòng đăng nhập.",
+        icon: "warning",
+        confirmButtonText: "Đăng nhập",
+      }).then(() => {
+        navigate("/login"); // Điều hướng đến trang đăng nhập
+      });
+    } else {
+      setUser(loggedInUser); // Lưu thông tin người dùng vào state
+    }
+  }, [navigate]);
+
+  if (!users) return null;
 
   function generateOrderID() {
     const now = new Date(); // Thời gian hiện tại
@@ -163,9 +184,11 @@ const Checkout = () => {
       title: `Hoàn tất đơn hàng! Mã đơn: ${orderID}`,
       showConfirmButton: false,
       timer: 2000,
+    }).then(() => {
+      dispatch({ type: "DELETE_ALL" }); // Xóa giỏ hàng sau khi thanh toán
+      navigate("/"); // Chuyển hướng về trang chủ sau khi đơn hàng hoàn tất
+      window.scrollTo(0, 0);
     });
-
-    dispatch({ type: "DELETE_ALL" }); // Xóa giỏ hàng sau khi thanh toán
   };
 
   // Hàm xử lý dữ liệu biểu mẫu khi được gửi từ CheckoutForm

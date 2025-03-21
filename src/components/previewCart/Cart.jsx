@@ -1,7 +1,7 @@
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import "../../css/previewCart/Cart.css";
 import { useCart } from "../../Context/PreviewCartContext/CartContext";
-import { useContext } from "react";
+import { useContext, useEffect, useState } from "react";
 import AppContext from "../../Context/AppContext/AppContext";
 import EmptyCart from "./EmptyCart";
 import Swal from "sweetalert2/dist/sweetalert2.js";
@@ -10,6 +10,26 @@ import "sweetalert2/src/sweetalert2.scss";
 const Cart = () => {
   const { cart, dispatch } = useCart();
   const { formatCurrency } = useContext(AppContext);
+  const [user, setUser] = useState(null);
+  const navigate = useNavigate();
+
+  useEffect(() => {
+    const loggedInUser = JSON.parse(localStorage.getItem("loggedInUser"));
+    if (!loggedInUser) {
+      Swal.fire({
+        title: "Bạn chưa đăng nhập!",
+        text: "Vui lòng đăng nhập để xem giỏ hàng.",
+        icon: "warning",
+        confirmButtonText: "Đăng nhập",
+      }).then(() => {
+        navigate("/login"); // Điều hướng đến trang đăng nhập
+      });
+    } else {
+      setUser(loggedInUser); // Lưu thông tin người dùng vào state
+    }
+  }, [navigate]);
+
+  if (!user) return null;
 
   const total = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
 
@@ -62,7 +82,6 @@ const Cart = () => {
       }
     });
   };
-
 
   // const handleDelete = (id) => {
   //   dispatch({ type: "REMOVE_FROM_CART", payload: id });
