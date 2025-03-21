@@ -11,9 +11,11 @@ import NewsEvent1 from "./components/news/NewsEvent1";
 import NotFound from "./pages/NotFound/NotFound";
 import Cart from "./components/previewCart/Cart";
 import Login from "./components/login/Login";
-import { ToastContainer, toast } from 'react-toastify';
+import { ToastContainer } from "react-toastify";
 
 import ProductListPage from "./components/productListPage/ProductListPage";
+import OrderHistory from "./pages/Checkout/OrderHistory";
+import OrderDetail from "./pages/Checkout/OrderDetail";
 
 const App = () => {
   console.log("App loaded");
@@ -28,6 +30,8 @@ const App = () => {
           <Route path="/news-event-1" element={<NewsEvent1 />} />
           <Route path="/product/:id" element={<ProductDetail />} />
           <Route path="/checkout" element={<Checkout />} />
+          <Route path="/orders" element={<OrderHistory />} />
+          <Route path="/orders/:orderID" element={<OrderDetail />} />
           <Route path="/cart" element={<Cart />} />
           <Route path="/products/:slug" element={<ProductListPage />} />
           <Route path="*" element={<NotFound />} />

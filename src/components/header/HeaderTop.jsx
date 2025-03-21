@@ -207,7 +207,7 @@ const HeaderTop = () => {
                     }}
                     className="dropdown-menu"
                   >
-                    <Link to="/profile" className="dropdown-item">
+                    <Link to="/orders" className="dropdown-item">
                       Account Information
                     </Link>
                     <span

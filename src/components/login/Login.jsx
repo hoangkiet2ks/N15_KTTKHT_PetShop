@@ -52,36 +52,52 @@ const Login = () => {
 
   const handleSignUp = (e) => {
     e.preventDefault();
+
     if (validateInputs()) {
-      let users = JSON.parse(localStorage.getItem("users")) || [];
-      users.push({ name, email, password });
+      let users = JSON.parse(localStorage.getItem("users")) || []; // Lấy danh sách users hiện có
+
+      // Tìm ID lớn nhất hiện tại và tăng lên 1 cho user mới
+      const newId =
+        users.length > 0 ? Math.max(...users.map((user) => user.id)) + 1 : 1;
+
+      // Thêm tài khoản mới với ID mới tạo
+      users.push({ id: newId, name, email, password });
+
+      // Lưu lại danh sách users vào localStorage
       localStorage.setItem("users", JSON.stringify(users));
+
+      // Lưu thông tin user đã đăng ký vào localStorage ngay sau khi sign up
+      localStorage.setItem(
+        "loggedInUser",
+        JSON.stringify({ id: newId, name, email })
+      );
       alert("Sign Up Successful!");
-      setIsSignUp(false);
+      setIsSignUp(false); // Chuyển về màn hình đăng nhập sau khi đăng ký thành công
     }
   };
 
-  const navigate = useNavigate();
-
   const handleSignIn = (e) => {
     e.preventDefault();
-    let users = JSON.parse(localStorage.getItem("users")) || [];
+    let users = JSON.parse(localStorage.getItem("users")) || []; // Lấy mảng users từ localStorage
     let user = users.find(
       (user) => user.email === emailSignIn && user.password === passwordSignIn
     );
 
     if (user) {
+      // Nếu đăng nhập thành công, lưu thông tin user vào localStorage
       localStorage.setItem(
         "loggedInUser",
-        JSON.stringify({ email: user.email })
+        JSON.stringify({id: user.id, name: user.name, email: user.email })
       );
       alert("Sign In Successful!");
-      navigate("/");
-      window.location.reload(); // Cập nhật lại HeaderTop ngay sau khi đăng nhập
+      navigate("/"); // Điều hướng về trang chủ
+      window.location.reload(); // Tải lại trang để cập nhật trạng thái
     } else {
       alert("Email hoặc mật khẩu không đúng!");
     }
   };
+
+  const navigate = useNavigate();
 
   return (
     <Container>
