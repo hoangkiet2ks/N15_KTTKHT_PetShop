@@ -4,6 +4,9 @@ import { useContext, useState } from "react";
 import AppContext from "../../../Context/AppContext/AppContext";
 import PropTypes from "prop-types";
 import { useCart } from "../../../Context/PreviewCartContext/CartContext";
+import { toast, Bounce } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
+
 
 const Product = ({ item }) => {
   const { formatCurrency } = useContext(AppContext);
@@ -17,6 +20,20 @@ const Product = ({ item }) => {
   const [selectedSize, setSelectedSize] = useState("");
   const [selectedType, setSelectedType] = useState(null);
   const [quantity, setQuantity] = useState(1);
+
+  const notify = () => {
+    toast.success('Thêm vào giỏ hàng thành công!', {
+      position: "bottom-right",
+      autoClose: 5000,
+      hideProgressBar: false,
+      closeOnClick: false,
+      pauseOnHover: true,
+      draggable: true,
+      progress: undefined,
+      theme: "colored",
+      transition: Bounce,
+    });
+  }
 
   const availableSize = hasFlavors
     ? selectedFlavor?.size || [] // Giữ nguyên tất cả kích thước, không lọc
@@ -126,9 +143,8 @@ const Product = ({ item }) => {
                   {item.flavors.map((flavor, index) => (
                     <button
                       key={index}
-                      className={`flavor-btn ${
-                        selectedFlavor?.label === flavor.label ? "selected" : ""
-                      } ${!flavor.available ? "disabled" : ""}`}
+                      className={`flavor-btn ${selectedFlavor?.label === flavor.label ? "selected" : ""
+                        } ${!flavor.available ? "disabled" : ""}`}
                       onClick={() => {
                         if (flavor.available) {
                           setSelectedFlavor(flavor);
@@ -153,9 +169,8 @@ const Product = ({ item }) => {
                   {availableSizes.map((size, index) => (
                     <button
                       key={index}
-                      className={`size-btn ${
-                        selectedSize === size.label ? "selected" : ""
-                      } ${!size.available ? "disabled" : ""}`}
+                      className={`size-btn ${selectedSize === size.label ? "selected" : ""
+                        } ${!size.available ? "disabled" : ""}`}
                       onClick={() =>
                         size.available && setSelectedSize(size.label)
                       }
@@ -177,9 +192,8 @@ const Product = ({ item }) => {
                   {item.type.map((type, index) => (
                     <button
                       key={index}
-                      className={`type-btn ${
-                        selectedType?.label === type.label ? "selected" : ""
-                      } ${!type.available ? "disabled" : ""}`}
+                      className={`type-btn ${selectedType?.label === type.label ? "selected" : ""
+                        } ${!type.available ? "disabled" : ""}`}
                       onClick={() => type.available && setSelectedType(type)}
                       disabled={!type.available}
                     >
@@ -202,10 +216,13 @@ const Product = ({ item }) => {
             <div className="button_group">
               <button
                 className="confirm-btn"
-                onClick={handleConfirmAddToCart}
+                onClick={() => {
+                  handleConfirmAddToCart();
+                  notify();
+                }}
                 disabled={
-                  (hasFlavors && !selectedFlavor) || 
-                  (availableSizes.length > 0 && !selectedSize) || 
+                  (hasFlavors && !selectedFlavor) ||
+                  (availableSizes.length > 0 && !selectedSize) ||
                   (hasTypes && !selectedType && !hasFlavors) // Chỉ bắt buộc chọn type nếu không có flavor
                 }
               >

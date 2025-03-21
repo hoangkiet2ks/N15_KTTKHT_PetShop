@@ -11,6 +11,7 @@ import NewsEvent1 from "./components/news/NewsEvent1";
 import NotFound from "./pages/NotFound/NotFound";
 import Cart from "./components/previewCart/Cart";
 import Login from "./components/login/Login";
+import { ToastContainer, toast } from 'react-toastify';
 
 import ProductListPage from "./components/productListPage/ProductListPage";
 
@@ -32,6 +33,7 @@ const App = () => {
           <Route path="*" element={<NotFound />} />
         </Routes>
         <Footer />
+        <ToastContainer />
       </div>
     </Router>
   );

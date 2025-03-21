@@ -62,7 +62,7 @@ const Cart = () => {
       }
     });
   };
-  
+
 
   // const handleDelete = (id) => {
   //   dispatch({ type: "REMOVE_FROM_CART", payload: id });

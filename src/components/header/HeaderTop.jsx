@@ -4,6 +4,7 @@ import AppContext from "../../Context/AppContext/AppContext";
 import { useCart } from "../../Context/PreviewCartContext/CartContext";
 import { useProducts } from "../../Context/PreviewCartContext/ProductProvider";
 import { Link, useNavigate } from "react-router-dom";
+import logo from "../../assets/img/logo_paddy_desktop_155x.avif";
 
 const HeaderTop = () => {
   const { setIsCartOpen } = useContext(AppContext);
@@ -100,7 +101,7 @@ const HeaderTop = () => {
       <div className="header-top-container">
         <div className="header-top-container-wrapper">
           <div className="image-logo">
-            <img src="" alt="" className="logo" />
+            <Link to="/" ><img src={logo} alt="" className="logo" /></Link>
           </div>
 
           <div className="search-box" ref={searchBoxRef}>
