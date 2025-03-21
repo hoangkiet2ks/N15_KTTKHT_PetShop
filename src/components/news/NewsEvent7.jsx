@@ -5,11 +5,14 @@ import vongquay from "../../assets/img/news/vongquay.png";
 
 const NewsEvent7 = () => {
     return (
-        <div className="card-container">
-            <div className="card">
-                <h2 style={{color:"blue", fontSize:40}}>🐾 Ngày Hội Chăm Sóc Thú Cưng Paddy 20/7/2024 🎉</h2>
+        <div className="background-container">
+            <div className="card" style={{paddingTop:20}}>
+                <h2 style={{ color: "blue", fontSize: 40 }}>🐾 Ngày Hội Chăm Sóc Thú Cưng Paddy 20/7/2024 🎉</h2>
 
-                <img src={vongquay} alt="Paddy Pet Weekend" className="rounded-lg mx-auto mb-4" />
+            </div>
+            <div className="card">
+
+                <img src={vongquay} style={{ width: "50%" }}   alt="Paddy Pet Weekend" className="rounded-lg mx-auto mb-4" />
 
             </div>
             <div className="card">

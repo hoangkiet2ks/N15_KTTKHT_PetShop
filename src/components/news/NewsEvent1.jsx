@@ -3,7 +3,7 @@ import "../../css/news/NewsEvent1.css";
 
 function NewsEvent1() {
   return (
-    <div className="container mx-auto p-4">
+    <div className="background-container">
       {/* Hiệu ứng bóng bay 🎈 */}
       <div className="balloons">
         {[...Array(7)].map((_, i) => (

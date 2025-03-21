@@ -71,4 +71,8 @@
       transform: translateY(10px);
     }
   }
+
+  .background-container {
+    background-color: rgb(249, 196, 158);
+}
   

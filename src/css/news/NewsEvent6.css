@@ -1,26 +1,19 @@
 /* Định dạng chung */
+.background-container {
+    background-color: rgb(249, 196, 158);
+}
+
 .news-event-container {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 20px;
     padding: 20px;
-    background-color: #f9f9f9;
+    background-color: #fcc9aa;
     position: relative;
     overflow: hidden;
 }
 
-/* Card chung */
-.news-card {
-    background: white;
-    padding: 15px;
-    border-radius: 10px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-    width: 90%;
-    max-width: 600px;
-    text-align: center;
-    transition: transform 0.3s ease;
-}
 
 .news-card:hover {
     transform: translateY(-5px);

@@ -5,7 +5,7 @@ import eventImage2 from "../../assets/img/news/pate_promo2.png";
 
 function NewsEvent4() {
     return (
-        <div className="container mx-auto p-4">
+        <div className="background-container">
             <div className="card text-center">
                 <h1 className="event-title" style={{color:"orange", fontSize:40}}>🎉 BẬT NẮP PATE - TRÚNG QUÀ THÍCH MÊ 🎁</h1>
                 <img src={eventImage} alt="Bật Nắp Pate" className="rounded-lg mx-auto mb-4" />

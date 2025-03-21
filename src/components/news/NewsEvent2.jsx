@@ -23,7 +23,7 @@ function NewsEvent2() {
     
 
     return (
-        <div className="container mx-auto p-4">
+        <div className="background-container">
              <div className="card text-center">
                 {/* Cây thông Noel và ông già Noel */}
                 <div className="christmas-decorations">

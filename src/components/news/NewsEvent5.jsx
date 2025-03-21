@@ -6,7 +6,7 @@ import bingobingo from "../../assets/img/news/bingo.png";
 
 function NewsEvent5() {
     return (
-        <div className="container mx-auto p-4">
+        <div className="background-container">
             <div className="card text-center">
                 <h1 className="text-2xl font-bold text-green-600 my-4">✈️ Chiến Dịch “Cất Cánh” Cùng Bé Cưng 🐶🐱</h1>
                 <img src={eventImage} alt="Natural Core Event" className="rounded-lg mx-auto mb-4" />

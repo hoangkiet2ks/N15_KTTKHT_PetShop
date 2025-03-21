@@ -4,7 +4,7 @@ import eventImage from "../../assets/img/news/paddy_pet_weekend.png";
 
 function NewsEvent3() {
     return (
-        <div className="container mx-auto p-4">
+        <div className="background-container">
             <div className="card text-center">
                 <h1 className="text-2xl font-bold text-orange-600" style={{ margin: 20, color: "orange" }}>
                     🎉 Sự Kiện "Paddy Pet Weekend 24/11/2024" 🐾

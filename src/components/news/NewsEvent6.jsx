@@ -13,7 +13,7 @@ const NewsEvent6 = () => {
         const container = document.querySelector(".balloon-container");
         if (!container) return;
 
-        for (let i = 0; i < 5; i++) {
+        for (let i = 0; i < 10; i++) {
             const balloon = document.createElement("div");
             balloon.className = "balloon";
             balloon.style.left = `${Math.random() * 100}%`;
@@ -27,7 +27,7 @@ const NewsEvent6 = () => {
     };
 
     return (
-        <div className="news-event">
+        <div className="background-container">
             <div className="balloon-container"></div>
 
             <div className="card-container">
