@@ -1,19 +1,61 @@
 
 import "../../css/footer/FooterTop.css"
+import { useState } from "react";
+import { toast, Bounce } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
 
 const FooterTop = () => {
+
+    const [email, setEmail] = useState("");
+
+    const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+
+    const notify = () => {
+        if (emailRegex.test(email)) {
+            toast.info('Bạn sẽ sớm nhận được thông tin mới nhất từ chúng tôi', {
+                position: "bottom-right",
+                autoClose: 5000,
+                hideProgressBar: false,
+                closeOnClick: false,
+                pauseOnHover: true,
+                draggable: true,
+                progress: undefined,
+                theme: "light",
+                transition: Bounce,
+            });
+        } else {
+            toast.warn('Email không hợp lệ!', {
+                position: "bottom-right",
+                autoClose: 5000,
+                hideProgressBar: false,
+                closeOnClick: false,
+                pauseOnHover: true,
+                draggable: true,
+                progress: undefined,
+                theme: "light",
+                transition: Bounce,
+            });
+        }
+    };
+
+
     return (
         <div className="footer-top-content">
             <div className="container">
                 <div className="footer-top-content-dangkyTV">
                     <h2 className="footer-block-heading">Thành viên Nhóm 13</h2>
                     <div className="footer-block-subheading">
-                        <p>Đăng ký thành viên ngay hôm nay để nhận email về sản phẩm mới và chương trình khuyến mãi của Nhóm 13</p>
+                        <p>Nhập email của bạn để nhận thông tin về những sản phẩm và chương trình khuyến mãi mới nhất của chúng tôi!</p>
                     </div>
                     <div className="form-dangkyEmail">
-                        <input type="text" placeholder="Email của bạn..." />
+                        <input
+                            type="text"
+                            placeholder="Email của bạn..."
+                            value={email}
+                            onChange={(e) => { setEmail(e.target.value) }}
+                        />
                         <div className="button-dangkyTV">
-                            <a href="#">Đăng ký</a>
+                            <a style={{ cursor: "pointer" }} onClick={notify}>Nhận Mail</a>
                         </div>
                     </div>
                 </div>

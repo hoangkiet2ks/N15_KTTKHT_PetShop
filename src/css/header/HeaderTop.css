@@ -90,9 +90,10 @@
 
 /* Khung kết quả tìm kiếm */
 .search-results {
-  width: 600px;
+  width: 550px;
+  padding: 25px;
   position: absolute;
-  top: 80px;
+  top: 70px;
   left: 0;
   right: 0;
   background: white;
@@ -106,8 +107,10 @@
 
 .product-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);  /* 3 sản phẩm trên 1 hàng */
-  gap: 10px;  /* Khoảng cách giữa các sản phẩm */
+  grid-template-columns: repeat(3, 1fr);
+  /* 3 sản phẩm trên 1 hàng */
+  gap: 10px;
+  /* Khoảng cách giữa các sản phẩm */
 }
 
 
