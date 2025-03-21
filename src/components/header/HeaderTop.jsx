@@ -84,6 +84,15 @@ const HeaderTop = () => {
     setSearchTerm(e.target.value);
   };
 
+  const handleSearchSubmit = (e) => {
+    if (e.key === 'Enter') {
+      // Khi nhấn Enter, điều hướng đến FilterPage với từ khóa tìm kiếm
+      navigate(`/filter?search=${encodeURIComponent(searchTerm)}`);
+      setSearchTerm(""); // Xóa từ khóa tìm kiếm sau khi đã điều hướng
+      setIsSearchOpen(false); // Đóng khung tìm kiếm
+    }
+  };
+
   const onCartClick = () => {
     setIsCartOpen(true);
   };
@@ -101,7 +110,7 @@ const HeaderTop = () => {
       <div className="header-top-container">
         <div className="header-top-container-wrapper">
           <div className="image-logo">
-            <Link to="/" ><img src={logo} alt="" className="logo" /></Link>
+            <Link to="/"><img src={logo} alt="" className="logo" /></Link>
           </div>
 
           <div className="search-box" ref={searchBoxRef}>
@@ -111,11 +120,11 @@ const HeaderTop = () => {
               placeholder="Nhập sản phẩm cần tìm..."
               value={searchTerm}
               onChange={handleInputChange}
+              onKeyDown={handleSearchSubmit} // Gọi hàm khi nhấn phím
             />
             {isSearchOpen && searchTerm && (
               <div className="search-results">
-                {isLoading ? (
-                  <p>Đang tải...</p>
+                {isLoading ? (<p>Đang tải...</p>
                 ) : searchResults.length > 0 ? (
                   <div className="product-grid">
                     {searchResults.map((product) => (
@@ -144,7 +153,7 @@ const HeaderTop = () => {
                               <span className="discounted-price">
                                 {formatCurrency(
                                   product.price[0] *
-                                    (1 - product.discountPercentage / 100)
+                                  (1 - product.discountPercentage / 100)
                                 )}
                               </span>
                             </div>
@@ -154,7 +163,14 @@ const HeaderTop = () => {
                     ))}
                   </div>
                 ) : (
-                  <p>Không tìm thấy sản phẩm phù hợp</p>
+                  <p style={{
+                    fontSize: '18px',       // Kích thước chữ lớn hơn
+                    textAlign: 'center',     // Căn giữa dòng
+                    marginTop: '10px',       // Thêm khoảng cách phía trên
+                    fontWeight: 'bold'       // Chữ đậm
+                  }}>
+                    "Không tìm thấy sản phẩm phù hợp với mô tả của bạn"
+                  </p>
                 )}
               </div>
             )}

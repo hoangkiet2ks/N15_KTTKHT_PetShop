@@ -16,6 +16,8 @@ import { ToastContainer } from "react-toastify";
 import ProductListPage from "./components/productListPage/ProductListPage";
 import OrderHistory from "./pages/Checkout/OrderHistory";
 import OrderDetail from "./pages/Checkout/OrderDetail";
+import BrandPage from "./pages/BrandPage";
+import FilterPage from "./pages/FilterPage";
 
 const App = () => {
   console.log("App loaded");
@@ -34,6 +36,8 @@ const App = () => {
           <Route path="/orders/:orderID" element={<OrderDetail />} />
           <Route path="/cart" element={<Cart />} />
           <Route path="/products/:slug" element={<ProductListPage />} />
+          <Route path="/brands" element={<BrandPage />} />
+          <Route path="/all" element={<FilterPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
         <Footer />

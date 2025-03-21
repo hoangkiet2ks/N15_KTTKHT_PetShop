@@ -226,7 +226,7 @@ const Product = ({ item }) => {
                   (hasTypes && !selectedType && !hasFlavors) // Chỉ bắt buộc chọn type nếu không có flavor
                 }
               >
-                Gửi
+                Thêm
               </button>
 
               <button

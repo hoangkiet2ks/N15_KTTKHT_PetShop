@@ -191,7 +191,7 @@ const HeaderBottom = () => {
                 <Link to="/">Hàng mới về</Link>
               </li>
               <li>
-                <Link to="/">Thương hiệu</Link>
+                <Link to="/brands">Thương hiệu</Link>
               </li>
               <li>
                 <Link to="/">Pagazine chăm Boss</Link>
@@ -200,7 +200,7 @@ const HeaderBottom = () => {
                 <Link to="/news">News</Link>
               </li>
               <li>
-                <Link to="/">Today's Sale</Link>
+                <Link to="/all">Tất cả</Link>
               </li>
             </ul>
           </div>
