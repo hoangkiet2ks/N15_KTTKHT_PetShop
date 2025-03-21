@@ -223,34 +223,36 @@ const CheckoutForm = () => {
     let error = "";
 
     switch (name) {
-      case "fullName":
+      case "fullName": {
         const fullNameRegex = /^[A-ZÀ-Ỹ][a-zà-ỹ]+(\s[A-ZÀ-Ỹ][a-zà-ỹ]+)*$/;
         if (!fullNameRegex.test(value)) {
           error = "Họ và tên không hợp lệ.";
         }
         break;
+      }
 
-      case "phoneNumber":
+      case "phoneNumber": {
         const phoneRegex = /^(0[2-9][0-9]{8}|84[2-9][0-9]{8})$/;
         if (!phoneRegex.test(value)) {
           error = "Số điện thoại không hợp lệ.";
         }
         break;
+      }
 
-      case "email":
+      case "email": {
         const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
         if (!emailRegex.test(value)) {
           error = "Email không hợp lệ.";
         }
         break;
-
-      case "address":
+      }
+      case "address": {
         const addressRegex = /^[A-Za-z0-9À-ỹ\s,.-]{5,100}$/;
         if (!addressRegex.test(value)) {
           error = "Địa chỉ phải từ 5 đến 100 ký tự.";
         }
         break;
-
+      }
       default:
         break;
     }
@@ -275,7 +277,9 @@ const CheckoutForm = () => {
           value={formData.phoneNumber}
           onChange={handleChange}
         />
-        {errors.phoneNumber && <span className="error">{errors.phoneNumber}</span>}
+        {errors.phoneNumber && (
+          <span className="error">{errors.phoneNumber}</span>
+        )}
       </div>
       <div className="checkbox-option">
         <input type="checkbox" id="email-checkbox" />
@@ -289,7 +293,10 @@ const CheckoutForm = () => {
         <div className="checkout-delivery-method">
           <div className="checkout-delivery-item">
             <div className="checkout-delivery-title">
-              <label htmlFor="delivery-home" className={selectedDelivery === "home" ? "selected" : ""}>
+              <label
+                htmlFor="delivery-home"
+                className={selectedDelivery === "home" ? "selected" : ""}
+              >
                 <input
                   type="radio"
                   name="delivery-method"
@@ -310,7 +317,9 @@ const CheckoutForm = () => {
                   value={formData.fullName}
                   onChange={handleChange}
                 />
-                {errors.fullName && <span className="error">{errors.fullName}</span>}
+                {errors.fullName && (
+                  <span className="error">{errors.fullName}</span>
+                )}
 
                 <div className="checkout-contact">
                   <div className="checkout-email">
@@ -322,7 +331,9 @@ const CheckoutForm = () => {
                       value={formData.email}
                       onChange={handleChange}
                     />
-                    {errors.email && <span className="error">{errors.email}</span>}
+                    {errors.email && (
+                      <span className="error">{errors.email}</span>
+                    )}
                   </div>
                   <div className="checkout-phone">
                     <input
@@ -333,7 +344,9 @@ const CheckoutForm = () => {
                       value={formData.phoneNumber}
                       onChange={handleChange}
                     />
-                    {errors.phoneNumber && <span className="error">{errors.phoneNumber}</span>}
+                    {errors.phoneNumber && (
+                      <span className="error">{errors.phoneNumber}</span>
+                    )}
                   </div>
                 </div>
                 <input
@@ -344,7 +357,9 @@ const CheckoutForm = () => {
                   value={formData.address}
                   onChange={handleChange}
                 />
-                {errors.address && <span className="error">{errors.address}</span>}
+                {errors.address && (
+                  <span className="error">{errors.address}</span>
+                )}
 
                 <div className="checkout-location">
                   <select name="city" id="city" onChange={handleCityChange}>
@@ -383,7 +398,10 @@ const CheckoutForm = () => {
 
           <div className="checkout-delivery-item">
             <div className="checkout-delivery-title">
-              <label htmlFor="delivery-shop" className={selectedDelivery === "shop" ? "selected" : ""}>
+              <label
+                htmlFor="delivery-shop"
+                className={selectedDelivery === "shop" ? "selected" : ""}
+              >
                 <input
                   type="radio"
                   name="delivery-method"

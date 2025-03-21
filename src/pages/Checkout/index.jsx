@@ -8,7 +8,6 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import Swal from "sweetalert2/dist/sweetalert2.js";
 import "sweetalert2/src/sweetalert2.scss";
 import { useCart } from "../../Context/PreviewCartContext/CartContext";
-import { Link } from "react-router-dom";
 
 const Checkout = () => {
   const [selectedDelivery, setSelectedDelivery] = useState(null);
