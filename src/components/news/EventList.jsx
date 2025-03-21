@@ -23,43 +23,44 @@ const events = [
         title: "Sự Kiện 'Paddy Xmas Pawty 21/12'",
         date: "Dec 05, 2024", category: "Marketing Paddy",
         description: "Chương trình 'Paddy Xmas Pawty 21/12/2024' do Hana Pet, Nutri Plan...",
-        image: n2, link: "#"
+        image: n2, 
+        link: "/news-event-2" 
     },
     {
-        title: "Sự Kiện 'Paddy Xmas Pawty 21/12'",
+        title: "Sự Kiện 'Paddy Pet Weekend 24/11/2024' Tại Paddy 91B Trần Não",
         date: "Nov 14, 2024", category: "Marketing Paddy",
-        description: "Chương trình Paddy Pet Weekend 24/11/2024 do Bossen và Moochie phối hợp ...",
-        image: n3, link: "#"
+        description: "Chương trình Paddy Pet Weekend 24/11/2024 do Bossen và Moochie...",
+        image: n3, link: "/news-event-3"
     },
     {
-        title: "Sự Kiện Paddy Pet Weekend 24/11/2024",
+        title: "Bật Nắp Pate - Trúng Quà Thích Mê",
         date: "Oct 23, 2024", category: "Marketing Paddy",
         description: "Đỉnh Nóc - Kịch Trần - Bay Phấp Phới, cơ hội sở hữu Iphone 16 mới nhất...",
-        image: n4, link: "#"
+        image: n4, link: "/news-event-4"
     },
     {
         title: "Chiến Dịch “Cất Cánh” Cùng Bé Cưng",
         date: "Oct 07, 2024", category: "Marketing Paddy",
         description: "Với thông điệp “Embrace pethood happiness – Cho bé cưng hạnh phúc suốt tuổi thơ dài”...",
-        image: n5, link: "#"
+        image: n5, link: "/news-event-5"
     },
     {
         title: "KHAI TRƯƠNG CHI NHÁNH 3",
         date: "Aug 10, 2024", category: "Marketing Paddy",
         description: "Tưng bừng Khai trương chi nhánh thứ 3 của Paddy...",
-        image: n6, link: "#"
+        image: n6, link: "/news-event-6"
     },
     {
         title: "Ngày Hội Chăm Sóc Thú Cưng Paddy",
         date: "Jul 08, 2024", category: "Marketing Paddy",
         description: "Chương trình Ngày Hội Chăm Sóc Thú Cưng Paddy 20/7/2024 do ADM phối...",
-        image: n7, link: "#"
+        image: n7, link: "/news-event-7"
     },
     {
-        title: "Ngày Hội Thú Cưng - Tưng Bừng Chăm Boss",
-        date: "May 20, 2024", category: "Marketing Paddy",
-        description: "Chương trình ‘Ngày hội sức khỏe thú cưng Paddy’ do Samyang Animal Clinic phối hợp cùng Paddy tổ chức...",
-        image: n8, link: "#"
+        title: "Bật Nắp Pate - Trúng Quà Thích Mê",
+        date: "Oct 23, 2024 ", category: "Marketing Paddy",
+        description: "Đỉnh Nóc - Kịch Trần - Bay Phấp Phới, cơ hội sở hữu Iphone 16 mới nhất. Chưa bao giờ Iphone 16, 10 chỉ vàng và hàng...",
+        image: n8, link: "/news-event-8"
     },
 ];
 
