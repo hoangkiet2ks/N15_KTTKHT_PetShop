@@ -13,6 +13,10 @@
   align-items: center;
 }
 
+.image-logo {
+  margin-right: 135px;
+}
+
 .search-box {
   align-items: center;
   display: flex;
