@@ -9,7 +9,7 @@ h1 {
 }
 
 /* Card UI */
-.card {
+.news-event-list {
     background: white;
     padding: 20px;
     margin: 20px auto;
@@ -21,7 +21,7 @@ h1 {
     font-size: 20px;
   }
   
-  .card:hover {
+  .news-event-list:hover {
     transform: translateY(-5px);
   }
   

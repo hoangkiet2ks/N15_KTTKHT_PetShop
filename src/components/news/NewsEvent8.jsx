@@ -28,14 +28,14 @@ const NewsEvent8 = () => {
     return (
         <div className="background-container">
             <div className="balloon-container"></div>
-            <div className="card">
+            <div className="news-event-list">
                 <h2 style={{ color: "green", fontSize: 40 }}> 📅 Ngày Hội Sức Khỏe Thú Cưng Paddy</h2>
             </div>
-            <div className="card">    
+            <div className="news-event-list">    
             <img src={sticker1} style={{ width: "50%", display: "block", margin: "0 auto" }} alt="Sticker" className="sticker sticker-left" />
             </div>
             <div className="event-details">
-                <div className="card">
+                <div className="news-event-list">
                     <h3 style={{color:"green"}}>📅 Thời gian:</h3>
                     <p>10h-17h ngày Thứ 7 (1/6/2024)</p>
 
@@ -48,12 +48,12 @@ const NewsEvent8 = () => {
             </div>
 
             <div className="program-details">
-                <div className="card">
+                <div className="news-event-list">
                     <h3 style={{color:"green"}}>1️⃣ Miễn phí chăm sóc sức khỏe cho Boss</h3>
                     <p>Miễn phí thăm khám, tẩy giun, vệ sinh tai từ Samyang Animal Clinic.</p>
                     <p>*Ưu tiên khách hàng đăng ký trước, Paddy sẽ liên hệ xác nhận đặt lịch.</p>
                 </div>
-                <div className="card">
+                <div className="news-event-list">
                     <h3 style={{color:"red"}}>🎡 Vòng quay may mắn 100% trúng thưởng</h3>
                     <p>Danh sách quà tặng:</p>
                     <ul>
@@ -63,12 +63,12 @@ const NewsEvent8 = () => {
                     </ul>
                     <p>Điều kiện: Hóa đơn tối thiểu 50.000 vnđ từ Nutri Plan hoặc Samyang.</p>
                 </div>
-                <div className="card">
+                <div className="news-event-list">
                     <h3 style={{color:"blue"}}>🎁 Quà tặng check-in vào cửa</h3>
                     <p>Đánh giá 5 sao hoặc follow TikTok để nhận quà hấp dẫn.</p>
                     <p>Cách thức: Quét mã QR - Đánh giá/Folllow - Đưa nhân viên kiểm tra - Nhận quà.</p>
                 </div>
-                <div className="card">
+                <div className="news-event-list">
                     <h3 style={{color:"orange"}}>🔥 Nhiều quà tặng và ưu đãi hấp dẫn</h3>
                     <ul>
                         <li>Giảm giá 10% tất cả sản phẩm của Samyang (Nutri Plan, Holic, Zero Lab).</li>
@@ -77,7 +77,7 @@ const NewsEvent8 = () => {
                     </ul>
                 </div>
             </div>
-            <div className="card">
+            <div className="news-event-list">
                 <p className="contact">📞 Mọi thắc mắc vui lòng liên hệ Hotline 0867677891 hoặc Fanpage Paddy.</p>
             </div>
         </div>

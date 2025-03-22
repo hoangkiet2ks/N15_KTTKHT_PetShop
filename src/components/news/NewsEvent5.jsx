@@ -7,17 +7,17 @@ import bingobingo from "../../assets/img/news/bingo.png";
 function NewsEvent5() {
     return (
         <div className="background-container">
-            <div className="card text-center">
+            <div className="news-event-list text-center">
                 <h1 className="text-2xl font-bold text-green-600 my-4">✈️ Chiến Dịch “Cất Cánh” Cùng Bé Cưng 🐶🐱</h1>
                 <img src={eventImage} alt="Natural Core Event" className="rounded-lg mx-auto mb-4" />
             </div>
-            <div className="card">
+            <div className="news-event-list">
                 <h2 className="text-lg font-semibold text-green-500">📅 Thời gian:</h2>
                 <p>23/10/2024 - 26/10/2024</p>
                 <h2 className="text-lg font-semibold text-green-500 mt-4">📍 Địa điểm:</h2>
                 <p>Paddy Pet Shop - 91B Trần Não, P. An Khánh, Tp. Thủ Đức</p>
             </div>
-            <div className="card">
+            <div className="news-event-list">
                 <h2 className="text-xl font-bold text-red-500">🎟️ Thể lệ chương trình “Săn Natural Core – Rinh vé vàng – Đi Hàn Quốc”</h2>
                 <ul className="list-disc ml-6">
                     <li>Mua hạt Natural Core C1 Bene Kitten hoặc Natural Core C3 Bene 3012 Multi-Protein tại Paddy Pet Shop.</li>
@@ -25,7 +25,7 @@ function NewsEvent5() {
                     <li>Liên hệ Fanpage Natural Core hoặc tổng đài 028 38 327 328 (Nhấn phím 201) để nhận thưởng.</li>
                 </ul>
             </div>
-            <div className="card">
+            <div className="news-event-list">
                 <h2 className="text-xl font-bold text-blue-500">🎉 Hoạt động đặc sắc trong sự kiện:</h2>
                 <ul className="list-disc ml-6">
                     <li>Giảm giá 10% tất cả sản phẩm Natural Core.</li>
@@ -34,8 +34,8 @@ function NewsEvent5() {
                     <li>Mua sắm nhận quà từ Natural Core Vietnam.</li>
                 </ul>
             </div>
-            <div className="card">
-                <h2 className="text-xl font-bold text-purple-500">🎁 Lucky Draw – Quay số trúng thưởng:</h2>
+            <div className="news-event-list">
+                <h2 >🎁 Lucky Draw – Quay số trúng thưởng:</h2>
                 <ul className="list-disc ml-6">
                     <li>03 giải cho cún yêu: Gói Natural Core Bene M50 10kg.</li>
                     <li>03 giải cho mèo cưng: Gói Natural Core Bene 3012 10kg.</li>
@@ -43,7 +43,7 @@ function NewsEvent5() {
 
                 </ul>
             </div>
-            <div className="card text-center mt-4">
+            <div className=" text-center mt-4">
                 <p className="text-lg font-semibold">📞 Mọi thắc mắc vui lòng liên hệ:</p>
                 <p>Hotline: <strong>0867677891</strong> hoặc Fanpage Paddy</p>
             </div>

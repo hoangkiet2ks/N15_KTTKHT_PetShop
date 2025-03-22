@@ -11,14 +11,14 @@ function NewsEvent4() {
                 <img src={eventImage} alt="Bật Nắp Pate" className="rounded-lg mx-auto mb-4" />
             </div>
 
-            <div className="card">
+            <div className="news-event-list">
                 <h2 className="text-red-500 font-bold">📅 Thời gian:</h2>
                 <p>Từ nay đến hết 31/01/2025</p>
                 <h2 className="text-red-500 font-bold mt-4">📍 Địa điểm đổi quà:</h2>
                 <p>Hệ thống cửa hàng Paddy tại Tp.HCM</p>
             </div>
 
-            <div className="card">
+            <div className="news-event-list">
                 <h2 className="text-xl font-bold text-yellow-500">🏆 Danh sách giải thưởng</h2>
                 <p><strong>Tổng giá trị giải thưởng lên đến 1 tỷ đồng:</strong></p>
                 <ul className="prize-list">
@@ -28,7 +28,7 @@ function NewsEvent4() {
                 </ul>
             </div>
 
-            <div className="card">
+            <div className="news-event-list">
             <img src={eventImage2} alt="Bật Nắp Pate" className="rounded-lg mx-auto mb-4" />
                 <h2 className="text-xl font-bold text-green-500">📜 Cách tham gia</h2>
                 <ul className="steps-list">
@@ -39,13 +39,13 @@ function NewsEvent4() {
                 <p className="note">⚠️ Paddy hỗ trợ thu đổi nắp trúng thưởng mà không cần hóa đơn mua hàng.</p>
             </div>
 
-            <div className="card">
+            <div className="news-event-list">
                 <h2 className="text-lg font-bold text-blue-500">📌 Thông tin sản phẩm</h2>
                 <p><strong>🛡️ Đạt chuẩn an toàn thực phẩm:</strong> Mực in an toàn, không ảnh hưởng sức khỏe thú cưng.</p>
                 <p>💰 <strong>Ưu đãi:</strong> Giảm giá 5% khi mua trực tiếp tại Paddy.</p>
             </div>
 
-            <div className="text-center mt-4">
+            <div className=" text-center mt-4">
                 <a href="https://www.facebook.com/PaddyPetShop" className="button">Tham gia ngay!</a>
             </div>
         </div>

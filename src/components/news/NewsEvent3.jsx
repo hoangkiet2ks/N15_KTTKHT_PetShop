@@ -11,20 +11,20 @@ function NewsEvent3() {
                 </h1>
                 <img src={eventImage} alt="Paddy Pet Weekend" className="rounded-lg mx-auto mb-4" />
             </div>
-            <div className="card">
+            <div className="news-event-list">
                 <h2 className="text-lg font-semibold" style={{ color: "orange" }}>📅 Thời gian:</h2>
                 <p>Chủ Nhật ngày 24/11/2024</p>
                 <h2 className="text-lg font-semibold mt-4" style={{ color: "orange" }}>📍 Địa điểm:</h2>
                 <p>Paddy Pet Shop - 91B Trần Não, P. An Khánh, Tp. Thủ Đức</p>
             </div>
-            <div className="card">
+            <div className="news-event-list">
                 <h2 className="text-xl font-bold text-red-500" style={{ color: "orange" }}>1️⃣ Miễn phí xổ giun cho Boss</h2>
                 <p><strong>⏰ Thời gian:</strong> 10h00 - 17h00</p>
                 <p><strong>Đăng ký miễn phí:</strong> <a href="#">tại đây</a></p>
                 <p>Xổ giun miễn phí từ thương hiệu chăm sóc sức khỏe thú cưng Bossen.</p>
                 <p><strong>*Ưu tiên khách hàng đăng ký trước.</strong></p>
             </div>
-            <div className="card">
+            <div className="news-event-list">
                 <h2 className="text-xl font-bold text-green-500" style={{ color: "orange" }}>2️⃣ Thử tài ném đúng trúng quà</h2>
                 <p><strong>⏰ Thời gian:</strong> 9h00 - 22h00</p>
                 <p>Khách hàng sẽ nhận được phiếu chơi game trúng quà khi mua sắm từ ngày 15 - 24/11/2024.</p>
@@ -42,14 +42,14 @@ function NewsEvent3() {
                 </ul>
 
             </div>
-            <div className="card">
+            <div className="news-event-list">
                 <h2 className="text-xl font-bold text-blue-500" style={{ color: "orange" }}>3️⃣ Ưu đãi hấp dẫn</h2>
                 <ul className="list-disc ml-6">
                     <li>Giảm giá 15% các sản phẩm từ Bossen và Moochie.</li>
                     <li>Tặng áo bông cho cún khi mua hạt LuvCare từ 500g (số lượng có hạn).</li>
                 </ul>
             </div>
-            <div className="card">
+            <div className="news-event-list">
                 <p className="text-lg font-semibold">📞 Mọi thắc mắc vui lòng liên hệ:</p>
                 <p>Hotline: <strong>0867677891</strong> hoặc Fanpage Paddy</p>
             </div>

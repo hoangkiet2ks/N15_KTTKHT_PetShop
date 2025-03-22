@@ -40,13 +40,13 @@ function NewsEvent2() {
                 <h1 className="text-2xl font-bold text-red-600" style={{margin:20,color:"red"}}>🎄 PADDY XMAS PAWTY 21/12 - MERRY CHRISTMAS 🎁</h1>
                 <img src={eventImage} alt="Paddy Xmas Pawty" className="rounded-lg mx-auto mb-4" />
             </div>
-            <div className="card">
+            <div className="news-event-list">
                 <h2 className="text-lg font-semibold" style={{color:"red"}}>📅 Thời gian:</h2>
                 <p>Thứ bảy ngày 21/12/2024</p>
                 <h2 className="text-lg font-semibold mt-4" style={{color:"red"}}>📍 Địa điểm:</h2>
                 <p>Paddy Pet Shop - 168 Trường Sa, Phường 1, Q. Bình Thạnh, Tp Hồ Chí Minh</p>
             </div>
-            <div className="card">
+            <div className="news-event-list">
                 <h2 className="text-xl font-bold text-green-500" style={{color:"red"}}>1️⃣ Miễn phí chăm sóc sức khỏe cho Boss</h2>
                 <p><strong>⏰ Thời gian:</strong> 10h00 - 17h00</p>
                 <ul className="list-disc ml-6">
@@ -56,12 +56,12 @@ function NewsEvent2() {
                     <li>Miễn phí xổ giun và tư vấn sức khỏe</li>
                 </ul>
             </div>
-            <div className="card">
+            <div className="news-event-list">
                 <h2 className="text-xl font-bold text-red-500" style={{color:"red"}}>2️⃣ Vòng quay may mắn - 100% trúng thưởng</h2>
                 <p><strong>⏰ Thời gian:</strong> 9h00 - 22h00</p>
                 <p>Nhận phiếu quay trúng thưởng khi mua hàng từ 09 - 21/12/2024.</p>
             </div>
-            <div className="card">
+            <div className="news-event-list">
                 
                 <h2 className="text-xl font-bold text-blue-500" style={{color:"red"}}>3️⃣ Ưu đãi hấp dẫn</h2>
                 <ul className="list-disc ml-6">
@@ -71,7 +71,7 @@ function NewsEvent2() {
                 </ul>
             </div>
            
-            <div className="card">
+            <div className="news-event-list">
                 <p className="text-lg font-semibold">📞 Mọi thắc mắc vui lòng liên hệ:</p>
                 <p>Hotline: <strong>0867677891</strong> hoặc Fanpage Paddy</p>
             </div>

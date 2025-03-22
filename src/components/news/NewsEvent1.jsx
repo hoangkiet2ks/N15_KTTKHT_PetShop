@@ -10,7 +10,7 @@ function NewsEvent1() {
           <div key={i} className="balloon"></div>
         ))}
       </div>
-      <div className="card">
+      <div className="news-event-list">
         <h1 className="text-2xl font-bold text-orange-600" style={{color:"orange"}}>
           PADDY LÊN 4 - RỘN RÀNG QUÀ TẶNG 🎉
         </h1>
@@ -20,7 +20,7 @@ function NewsEvent1() {
         </p>
       </div>
       {/* Tiêu đề */}
-      <div className="card text-center">
+      <div className="news-event-list text-center">
         <img
           src="https://cdn.shopify.com/s/files/1/0624/1746/9697/files/z6212291664989_2676c26c748abc3e3ceceb5858dd0939_1024x1024.jpg?v=1736416164"
           alt="Sự kiện Paddy"
@@ -30,7 +30,7 @@ function NewsEvent1() {
       </div>
 
       {/* Thời gian & Địa điểm */}
-      <div className="card">
+      <div className="news-event-list">
 
         <h2 className="text-lg font-semibold" style={{color:"orange"}}>📅 Thời gian:</h2>
         <p className="text-gray-600">Thứ bảy, chủ nhật ngày 18-19/01/2025</p>
@@ -40,7 +40,7 @@ function NewsEvent1() {
       </div>
 
       {/* Phần quà 1 */}
-      <div className="card">
+      <div className="news-event-list">
 
         <h2 className="text-xl font-bold text-orange-500" style={{color:"orange"}}>1️⃣ Miễn phí chăm sóc sức khỏe cho Boss</h2>
         <p><strong>⏰ Thời gian:</strong> 10h - 17h Thứ bảy 18/01</p>
@@ -53,7 +53,7 @@ function NewsEvent1() {
       </div>
 
       {/* Phần quà 2 */}
-      <div className="card">
+      <div className="news-event-list">
 
         <h2 className="text-xl font-bold text-orange-500" style={{color:"orange"}}>2️⃣ Rút thăm trúng thưởng 100%</h2>
         <p><strong>⏰ Thời gian:</strong> 9h - 22h ngày 18-19/01</p>
@@ -61,7 +61,7 @@ function NewsEvent1() {
       </div>
 
       {/* Phần quà 3 */}
-      <div className="card">
+      <div className="news-event-list">
 
         <h2 className="text-xl font-bold text-orange-500" style={{color:"orange"}}>3️⃣ Ưu đãi hấp dẫn khác</h2>
         <p><strong>⏰ Thời gian:</strong> 9h - 22h ngày 18-19/01</p>
@@ -71,7 +71,7 @@ function NewsEvent1() {
           <li>Giảm giá lên đến 40% và mua 1 tặng 1 nhiều sản phẩm</li>
         </ul>
       </div>
-      <div className="card">
+      <div className="news-event-list">
         <img
           src="https://cdn.shopify.com/s/files/1/0624/1746/9697/files/z6212291776850_c83ac531113595a4d1472760849efa89_1024x1024.jpg?v=1736416164"
           alt="Chăm sóc thú cưng miễn phí"
@@ -80,7 +80,7 @@ function NewsEvent1() {
       </div>
 
       {/* Liên hệ */}
-      <div className="card">
+      <div className="news-event-list">
 
         <p className="text-lg font-semibold">📞 Mọi thắc mắc vui lòng liên hệ:</p>
         <p>Hotline: <strong>0867677891</strong> hoặc Fanpage Paddy</p>
