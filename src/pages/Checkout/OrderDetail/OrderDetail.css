@@ -36,6 +36,11 @@
   font-weight: bold;
 }
 
+.order-info {
+  margin-top: 20px;
+  padding: 15px;
+}
+
 .order-summary {
   margin-top: 20px;
   padding: 15px;

@@ -9,7 +9,7 @@ import "react-toastify/dist/ReactToastify.css";
 
 
 const Product = ({ item }) => {
-  const { formatCurrency } = useContext(AppContext);
+  const { setIsCartOpen, formatCurrency } = useContext(AppContext);
   const { dispatch } = useCart();
   const navigate = useNavigate();
   const hasFlavors = item?.flavors?.length > 0;
@@ -84,6 +84,7 @@ const Product = ({ item }) => {
     });
 
     setShowModal(false);
+    setIsCartOpen(true);
   };
 
   // Cập nhật danh sách size theo flavor

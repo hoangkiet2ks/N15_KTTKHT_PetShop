@@ -34,8 +34,14 @@ const OrderDetail = () => {
   return (
     <div className="container order-detail-container">
       <h2>Chi Tiết Đơn Hàng</h2>
-      <p><strong>Mã đơn hàng:</strong> {order.orderID}</p>
-      <p><strong>Ngày tạo:</strong> {order.date}</p>
+      <div className="order-info">
+        <p>
+          <strong>Mã đơn hàng:</strong> {order.orderID}
+        </p>
+        <p>
+          <strong>Ngày tạo:</strong> {order.date}
+        </p>
+      </div>
 
       <h3>Danh sách sản phẩm:</h3>
       <table className="order-table">
@@ -60,12 +66,20 @@ const OrderDetail = () => {
       </table>
 
       <div className="order-summary">
-        <p><strong>Tổng tiền:</strong> {formatCurrency(order.totalAmount)}</p>
-        <p><strong>Vận chuyển:</strong> {formatCurrency(deliveryCost)}</p>
-        <h3><strong>Tổng thanh toán:</strong> {formatCurrency(finalTotalAmount)}</h3>
+        <p>
+          <strong>Tổng tiền:</strong> {formatCurrency(order.totalAmount)}
+        </p>
+        <p>
+          <strong>Vận chuyển:</strong> {formatCurrency(deliveryCost)}
+        </p>
+        <p>
+          <strong>Tổng thanh toán:</strong> {formatCurrency(finalTotalAmount)}
+        </p>
       </div>
 
-      <Link to='/orders' className="back-link">Quay lại lịch sử đặt hàng</Link>
+      <Link to="/orders" className="back-link">
+        Quay lại lịch sử đặt hàng
+      </Link>
     </div>
   );
 };

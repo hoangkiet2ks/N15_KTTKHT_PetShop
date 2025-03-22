@@ -31,14 +31,14 @@ const OrderHistory = () => {
 
   return (
     <div className="container order-history-container mt-5">
-      <h2>Lịch sử Đặt Hàng</h2>
+      <h2>Lịch sử đặt hàng</h2>
       {orders.length === 0 ? (
         <p className="no-orders">Không có đơn hàng nào được lưu.</p>
       ) : (
         <table className="order-history-table">
           <thead>
             <tr>
-              <th>Mã Đơn Hàng</th>
+              <th>Đơn Hàng</th>
               <th>Ngày Tạo</th>
               <th>Phương Thức Vận Chuyển</th>
               <th>Tổng Tiền</th>

@@ -29,6 +29,10 @@
   text-align: left;
 }
 
+.product__heading {
+  font-size: 24px;
+}
+
 .cart-product-img {
   width: 80px;
   height: 80px;
@@ -67,7 +71,6 @@
 }
 
 .cart-summary {
-  background: #f8f9fa;
   padding: 20px;
   border-radius: 10px;
   border: 1px solid #ddd;

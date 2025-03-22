@@ -93,9 +93,9 @@ const Cart = () => {
         <EmptyCart />
       ) : (
         <>
-          <h4 className="product__heading mb-3 text-center">
+          <h2 className="product__heading mb-3 text-center">
             GIỎ HÀNG CỦA BẠN
-          </h4>
+          </h2>
           <div className="row align-items-start">
             <div className="col-12 col-md-8 product">
               <table className="table cart__list">
