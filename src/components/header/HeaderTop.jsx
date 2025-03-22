@@ -100,7 +100,9 @@ const HeaderTop = () => {
       <div className="header-top-container">
         <div className="header-top-container-wrapper">
           <div className="image-logo">
-            <Link to="/" ><img src={logo} alt="" className="logo" /></Link>
+            <Link to="/">
+              <img src={logo} alt="" className="logo" />
+            </Link>
           </div>
 
           <div className="search-box" ref={searchBoxRef}>

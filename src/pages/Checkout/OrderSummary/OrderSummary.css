@@ -5,9 +5,8 @@
   padding: 15px; /* Điều chỉnh padding nếu cần */
 }
 
-
 .order-summary__list {
-  max-height: 250px; /* Giới hạn chiều cao và tạo thanh cuộn */
+  max-height: 680px; /* Giới hạn chiều cao và tạo thanh cuộn */
   overflow-y: auto;
   border-bottom: 1px solid #ddd;
   padding-bottom: 10px;
@@ -32,7 +31,7 @@
 }
 
 .order-summary__title {
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 500;
   color: #333;
 }
