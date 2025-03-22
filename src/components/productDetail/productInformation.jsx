@@ -143,7 +143,7 @@ const ProductInformation = () => {
         <span className="old-price">
           {formatCurrency(product.price[validIndex])}
         </span>
-        <span>|</span>
+        <span> | </span>
         <span className="new-price">{formatCurrency(pricePerUnit)}</span>
       </div>
 
