@@ -27,7 +27,15 @@ const Login = () => {
   const [showPasswordSignIn, setShowPasswordSignIn] = useState(false);
 
   useEffect(() => {
+    // Xóa lỗi khi người dùng nhập lại
     setError({ name: "", email: "", password: "", confirmPassword: "" });
+
+    // Tự động điền thông tin đăng nhập nếu có trong localStorage
+    const savedUser = JSON.parse(localStorage.getItem("loggedInUser"));
+    if (savedUser) {
+      setEmailSignIn(savedUser.email || "");
+      setPasswordSignIn(savedUser.password || ""); // Chỉ dùng nếu bạn lưu mật khẩu, nhưng không khuyến khích
+    }
   }, [name, email, password, confirmPassword]);
 
   const validateInputs = () => {
@@ -90,7 +98,6 @@ const Login = () => {
         "loggedInUser",
         JSON.stringify({ id: newId, name, email })
       );
-      alert("Sign Up Successful!");
       setIsSignUp(false); // Chuyển về màn hình đăng nhập sau khi đăng ký thành công
     }
   };

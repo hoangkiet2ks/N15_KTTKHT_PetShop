@@ -6,6 +6,9 @@ import { Container } from "react-bootstrap";
 import "../../css/productDetail/productInformation.css";
 import AppContext from "../../Context/AppContext/AppContext";
 import { useCart } from "../../Context/PreviewCartContext/CartContext";
+import { toast } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
+import { Bounce } from "react-toastify";
 
 const ProductInformation = () => {
   const { id } = useParams();
@@ -77,6 +80,21 @@ const ProductInformation = () => {
     (product.price?.[validIndex] || 0) * (1 - product.discountPercentage / 100);
   const totalPrice = quantity * pricePerUnit;
 
+  // Hàm hiển thị thông báo
+  const notify = () => {
+    toast.success("Thêm vào giỏ hàng thành công!", {
+      position: "bottom-right",
+      autoClose: 5000,
+      hideProgressBar: false,
+      closeOnClick: false,
+      pauseOnHover: true,
+      draggable: true,
+      progress: undefined,
+      theme: "colored",
+      transition: Bounce,
+    });
+  };
+
   const handleAddToCart = () => {
     if (!selectedSize && availableSizes.length > 0) {
       console.log("Chưa chọn size, không thêm vào giỏ hàng!");
@@ -94,6 +112,9 @@ const ProductInformation = () => {
         quantity: quantity,
       },
     });
+
+    // Gọi notify() sau khi thêm vào giỏ hàng
+    notify();
   };
 
   return (
@@ -221,7 +242,9 @@ const ProductInformation = () => {
         </p>
       </div>
 
-      <button className="add-to-cart-btn" onClick={handleAddToCart}>Thêm Vào Giỏ Hàng</button>
+      <button className="add-to-cart-btn" onClick={handleAddToCart}>
+        Thêm Vào Giỏ Hàng
+      </button>
     </Container>
   );
 };

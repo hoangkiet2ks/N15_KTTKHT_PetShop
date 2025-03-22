@@ -113,10 +113,6 @@ const HeaderTop = () => {
             <Link to="/">
               <img src={logo} alt="" className="logo" />
             </Link>
-
-            <Link to="/">
-              <img src={logo} alt="" className="logo" />
-            </Link>
           </div>
 
           <div className="search-box" ref={searchBoxRef}>
@@ -237,14 +233,16 @@ const HeaderTop = () => {
                       className="dropdown-item"
                       onClick={() => setDropdownOpen(false)}
                     >
-                      Account Information
+                      Lịch sử đặt hàng
                     </Link>
-                    <span
+                    <Link
+                      to=""
                       onClick={handleLogout}
                       className="dropdown-item logout"
+                      style={{ color: "red" }}
                     >
-                      Log out
-                    </span>
+                      Đăng xuất
+                    </Link>
                   </div>
                 )}
               </div>
