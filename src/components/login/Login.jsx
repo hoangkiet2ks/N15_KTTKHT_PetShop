@@ -118,9 +118,6 @@ const Login = () => {
       alert("Đăng nhập thành công!");
       navigate("/");
       setTimeout(() => window.location.reload(), 200); // Tránh lag UI
-
-      alert("Sign In Successful!");
-      navigate("/"); // Điều hướng về trang chủ
       window.location.reload(); // Tải lại trang để cập nhật trạng thái
     } else {
       alert("Email hoặc mật khẩu không đúng!");
