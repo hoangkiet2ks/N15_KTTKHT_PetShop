@@ -25,6 +25,9 @@ const HeaderBottom = () => {
         <div className="header-bottom-container-wrapper">
           <div className="nav-menu">
             <ul>
+              <li>
+                <Link to="/all">Tất cả</Link>
+              </li>
               <li
                 className="nav-item"
                 onMouseEnter={() => setShowDogDropdown(true)}
@@ -198,9 +201,6 @@ const HeaderBottom = () => {
               </li>
               <li>
                 <Link to="/news">News</Link>
-              </li>
-              <li>
-                <Link to="/all">Tất cả</Link>
               </li>
             </ul>
           </div>
