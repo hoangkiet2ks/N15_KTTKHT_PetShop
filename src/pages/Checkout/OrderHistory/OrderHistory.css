@@ -1,0 +1,60 @@
+.order-history-container {
+  margin: 80px auto;
+}
+
+.order-history-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.order-history-table th,
+.order-history-table td {
+  padding: 12px;
+  text-align: left;
+}
+
+.order-history-table td {
+  font-size: 14px;
+}
+
+/* Chỉ thêm viền trái và phải cho toàn bộ bảng */
+.order-history-table th:first-child,
+.order-history-table td:first-child {
+  border-left: 1px solid #ddd;
+}
+
+.order-history-table th:last-child,
+.order-history-table td:last-child {
+  border-right: 1px solid #ddd;
+}
+
+/* Thêm đường kẻ ngang giữa các hàng */
+.order-history-table tr {
+  border-bottom: 1px solid #ddd;
+}
+
+/* Nền tiêu đề */
+.order-history-table th {
+  background-color: #f5f5f5;
+  font-weight: bold;
+  color: #333;
+  font-size: 18px;
+}
+
+
+/* Định dạng cột đầu tiên và cột cuối */
+.order-history-table td:first-child {
+  font-weight: bold;
+}
+
+/* Link trong bảng */
+.order-history-table a {
+  text-decoration: none;
+  color: #111;
+  font-weight: bold;
+}
+
+.order-history-container h2 {
+  font-size: 24px;
+}

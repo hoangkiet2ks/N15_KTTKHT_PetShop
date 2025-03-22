@@ -1,44 +1,3 @@
-// function DeliveryMethod() {
-//   return (
-//     <>
-//       <div className="block2">
-//         <h2>Phương thức vận chuyển</h2>
-//         <div className="block2-wrapper-inner">
-//           <div className="block2-inner">
-//             <div className="block2-title">
-//               <input type="radio" name="delivery-method" id="delivery-normal" />
-//               <label htmlFor="delivery-normal">
-//                 Giao hàng thường (3-4 ngày)
-//               </label>
-//             </div>
-//             <div className="block2-price">20.000đ</div>
-//           </div>
-//           <div className="block2-inner">
-//             <div className="block2-title">
-//               <input type="radio" name="delivery-method" id="delivery-fast" />
-//               <label htmlFor="delivery-fast">Giao hàng nhanh (1-2 ngày)</label>
-//             </div>
-//             <div className="block2-price">31.000đ</div>
-//           </div>
-//           <div className="block2-inner no-border-bottom">
-//             <div className="block2-title">
-//               <input
-//                 type="radio"
-//                 name="delivery-method"
-//                 id="delivery-very-fast"
-//               />
-//               <label htmlFor="delivery-very-fast">Giao hoả tốc</label>
-//             </div>
-//             <div className="block2-price">40.000đ</div>
-//           </div>
-//         </div>
-//       </div>
-//     </>
-//   );
-// }
-
-// export default DeliveryMethod;
-
 import PropTypes from "prop-types";
 const DeliveryMethod = ({ selectedDelivery, setSelectedDelivery }) => {
   return (
@@ -79,10 +38,9 @@ const DeliveryMethod = ({ selectedDelivery, setSelectedDelivery }) => {
   );
 };
 
-// ✅ Khai báo kiểu dữ liệu của props
 DeliveryMethod.propTypes = {
-  selectedDelivery: PropTypes.string.isRequired, // selectedDelivery là string và bắt buộc
-  setSelectedDelivery: PropTypes.func.isRequired, // setSelectedDelivery là function và bắt buộc
+  selectedDelivery: PropTypes.string.isRequired, 
+  setSelectedDelivery: PropTypes.func.isRequired, 
 };
 
 export default DeliveryMethod;

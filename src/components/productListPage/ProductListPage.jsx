@@ -263,13 +263,12 @@ export default function ProductListPage() {
                 className="progress-bar bg-primary"
                 role="progressbar"
                 style={{
-                  width: `${
-                    filteredProducts.length > 0
+                  width: `${filteredProducts.length > 0
                       ? (Math.min(visibleCount, filteredProducts.length) /
-                          filteredProducts.length) *
-                        100
+                        filteredProducts.length) *
+                      100
                       : 0
-                  }%`,
+                    }%`,
                 }}
               ></div>
             </div>

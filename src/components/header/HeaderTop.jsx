@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useContext, useRef } from "react";
+import { useState, useEffect, useContext, useRef } from "react";
 import "../../css/header/HeaderTop.css";
 import AppContext from "../../Context/AppContext/AppContext";
 import { useCart } from "../../Context/PreviewCartContext/CartContext";
@@ -19,6 +19,7 @@ const HeaderTop = () => {
   const [searchResults, setSearchResults] = useState([]);
   const [isLoading, setIsLoading] = useState(false);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
+  const { formatCurrency } = useContext(AppContext);
 
   // Ref để tham chiếu đến search-box
   const searchBoxRef = useRef(null);
@@ -83,6 +84,15 @@ const HeaderTop = () => {
     setSearchTerm(e.target.value);
   };
 
+  const handleSearchSubmit = (e) => {
+    if (e.key === "Enter") {
+      // Khi nhấn Enter, điều hướng đến FilterPage với từ khóa tìm kiếm
+      navigate(`/filter?search=${encodeURIComponent(searchTerm)}`);
+      setSearchTerm(""); // Xóa từ khóa tìm kiếm sau khi đã điều hướng
+      setIsSearchOpen(false); // Đóng khung tìm kiếm
+    }
+  };
+
   const onCartClick = () => {
     setIsCartOpen(true);
   };
@@ -103,6 +113,10 @@ const HeaderTop = () => {
             <Link to="/">
               <img src={logo} alt="" className="logo" />
             </Link>
+
+            <Link to="/">
+              <img src={logo} alt="" className="logo" />
+            </Link>
           </div>
 
           <div className="search-box" ref={searchBoxRef}>
@@ -112,6 +126,7 @@ const HeaderTop = () => {
               placeholder="Nhập sản phẩm cần tìm..."
               value={searchTerm}
               onChange={handleInputChange}
+              onKeyDown={handleSearchSubmit} // Gọi hàm khi nhấn phím
             />
             {isSearchOpen && searchTerm && (
               <div className="search-results">
@@ -120,42 +135,51 @@ const HeaderTop = () => {
                 ) : searchResults.length > 0 ? (
                   <div className="product-grid">
                     {searchResults.map((product) => (
-                      <Link to={`/product/${product.id}`} key={product.id}>
-                        <button className="product-item-btn">
-                          <div className="product-item">
-                            <img
-                              src={product.images[0]}
-                              alt={product.productName}
-                              className="product-image"
-                            />
-                            <div className="product-details">
-                              <span className="product-brand">
-                                {product.brandName}
+                      <Link
+                        to={`/product/${product.id}`}
+                        key={product.id}
+                        onClick={() => setIsSearchOpen(false)} // Đóng khung tìm kiếm sau khi click
+                      >
+                        <div className="product-item">
+                          <img
+                            src={product.images[0]}
+                            alt={product.productName}
+                            className="product-image"
+                          />
+                          <div className="product-details">
+                            <span className="product-brand">
+                              {product.brandName}
+                            </span>
+                            <h3 className="product-name">
+                              {product.productName}
+                            </h3>
+                            <div className="product-prices">
+                              <span className="original-price">
+                                {formatCurrency(product.price[0])}
                               </span>
-                              <h3 className="product-name">
-                                {product.productName}
-                              </h3>
-                              <div className="product-prices">
-                                <span className="original-price">
-                                  {product.price[0].toLocaleString("vi-VN")} VNĐ
-                                </span>
-                                <span className="discounted-price">
-                                  {(
-                                    product.price[0] *
+                              <span className="discounted-price">
+                                {formatCurrency(
+                                  product.price[0] *
                                     (1 - product.discountPercentage / 100)
-                                  ).toLocaleString("vi-VN")}{" "}
-                                  VNĐ
-                                </span>
-                              </div>
-                              <button className="favorite-btn">❤️</button>
+                                )}
+                              </span>
                             </div>
                           </div>
-                        </button>
+                        </div>
                       </Link>
                     ))}
                   </div>
                 ) : (
-                  <p>Không tìm thấy sản phẩm phù hợp</p>
+                  <p
+                    style={{
+                      fontSize: "18px", // Kích thước chữ lớn hơn
+                      textAlign: "center", // Căn giữa dòng
+                      marginTop: "10px", // Thêm khoảng cách phía trên
+                      fontWeight: "bold", // Chữ đậm
+                    }}
+                  >
+                    "Không tìm thấy sản phẩm phù hợp với mô tả của bạn"
+                  </p>
                 )}
               </div>
             )}
@@ -208,7 +232,11 @@ const HeaderTop = () => {
                     }}
                     className="dropdown-menu"
                   >
-                    <Link to="/profile" className="dropdown-item">
+                    <Link
+                      to="/orders"
+                      className="dropdown-item"
+                      onClick={() => setDropdownOpen(false)}
+                    >
                       Account Information
                     </Link>
                     <span
