@@ -43,7 +43,7 @@ const App = () => {
           <Route path="/news-event-5" element={<NewsEvent5 />} />
           <Route path="/news-event-6" element={<NewsEvent6 />} />
           <Route path="/news-event-7" element={<NewsEvent7 />} />
-          <Route path="/news-event-8" element={<NewsEvent8 />} /> 
+          <Route path="/news-event-8" element={<NewsEvent8 />} />
           <Route path="/product/:id" element={<ProductDetail />} />
           <Route path="/checkout" element={<Checkout />} />
           <Route path="/orders" element={<OrderHistory />} />
@@ -51,7 +51,7 @@ const App = () => {
           <Route path="/cart" element={<Cart />} />
           <Route path="/products/:slug" element={<ProductListPage />} />
           <Route path="/brands" element={<BrandPage />} />
-          <Route path="/all" element={<FilterPage />} />
+          <Route path="/filter" element={<FilterPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
         <Footer />

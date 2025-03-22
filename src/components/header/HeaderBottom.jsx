@@ -26,7 +26,7 @@ const HeaderBottom = () => {
           <div className="nav-menu">
             <ul>
               <li>
-                <Link to="/all">Tất cả</Link>
+                <Link to="/filter">Tất cả</Link>
               </li>
               <li
                 className="nav-item"

@@ -8,18 +8,26 @@ import "../css/FilterPage/FilterPage.css";
 const FilterPage = () => {
     const { products } = useProducts();
     const [filteredProducts, setFilteredProducts] = useState([]);
-    const [displayCount, setDisplayCount] = useState(20); // Số lượng sản phẩm hiển thị
-    const [visibleCount, setVisibleCount] = useState(20); // Số lượng sản phẩm đã hiển thị
-    const [sortOption, setSortOption] = useState("default"); // Tiêu chí sắp xếp
+    const [displayCount, setDisplayCount] = useState(20);
+    const [visibleCount, setVisibleCount] = useState(20);
+    const [sortOption, setSortOption] = useState("default");
     const location = useLocation();
-    const [loading, setLoading] = useState(false); // Trạng thái tải
+    const [loading, setLoading] = useState(false);
+    const [title, setTitle] = useState("Tất cả sản phẩm"); // Trạng thái cho tiêu đề
 
     useEffect(() => {
         const queryParams = new URLSearchParams(location.search);
         const searchTerm = queryParams.get('search');
+
         let results = searchTerm ? products.filter(product =>
             product.productName.toLowerCase().includes(searchTerm.toLowerCase())
         ) : products;
+
+        if (searchTerm) {
+            setTitle(`Tìm kiếm sản phẩm với từ khóa "${searchTerm}"`); // Cập nhật tiêu đề khi tìm kiếm
+        } else {
+            setTitle("Tất cả sản phẩm"); // Đặt lại tiêu đề khi không tìm kiếm
+        }
 
         if (sortOption === "price_low") {
             results.sort((a, b) => a.price[0] - b.price[0]);
@@ -27,8 +35,8 @@ const FilterPage = () => {
             results.sort((a, b) => b.price[0] - a.price[0]);
         }
 
-        setFilteredProducts(results); // Lưu danh sách sản phẩm đã lọc
-        setVisibleCount(displayCount); // Reset số lượng hiển thị theo displayCount
+        setFilteredProducts(results);
+        setVisibleCount(displayCount);
     }, [location.search, products, displayCount, sortOption]);
 
     const handleLoadMore = () => {
@@ -36,13 +44,13 @@ const FilterPage = () => {
         setTimeout(() => {
             setVisibleCount((prevCount) => Math.min(prevCount + displayCount, filteredProducts.length));
             setLoading(false);
-        }, 1000); // Giả lập thời gian tải
+        }, 1000);
     };
 
     return (
         <div className="filter-page">
             <div className="container">
-                <h1 className="title-filter text-center">Tất cả sản phẩm</h1>
+                <h1 className="title-filter text-center">{title}</h1> {/* Hiển thị tiêu đề động */}
                 <div className="divider"></div>
 
                 <div className="toolbar d-flex justify-content-end">
@@ -113,7 +121,6 @@ const FilterPage = () => {
                             {loading ? <div className="custom-spinner"></div> : "Xem Thêm"}
                         </button>
                     ) : (
-                        // Nút không còn sản phẩm nào nếu đã hiển thị đủ sản phẩm
                         <button
                             className="btn mt-2 px-5 py-2 rounded-pill"
                             style={{

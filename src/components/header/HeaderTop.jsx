@@ -156,7 +156,7 @@ const HeaderTop = () => {
                               <span className="discounted-price">
                                 {formatCurrency(
                                   product.price[0] *
-                                    (1 - product.discountPercentage / 100)
+                                  (1 - product.discountPercentage / 100)
                                 )}
                               </span>
                             </div>
