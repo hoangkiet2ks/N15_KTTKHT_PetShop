@@ -18,13 +18,11 @@ const OrderSummary = ({ selectedDelivery }) => {
       ? 10000
       : 0;
 
-  // Tính tổng tiền đơn hàng
   const subtotal = cart.reduce(
-    (acc, item) =>
-      acc +
-      ((item.price * (100 - item.discountPercentage)) / 100) * item.quantity,
+    (acc, item) => acc + item.price * item.quantity,
     0
   );
+
   const total = formatCurrency(subtotal + deliveryCost);
 
   return (
@@ -34,30 +32,36 @@ const OrderSummary = ({ selectedDelivery }) => {
           <div className="order-summary__list">
             <ul>
               {cart.map((item, index) => (
-                <li key={index} className="order-summary__item">
+                <li
+                  key={`${item.id}-${item.size || ""}-${item.flavor || ""}-${
+                    item.type || index
+                  }`}
+                  className="order-summary__item"
+                >
                   <img
-                    src={item.images[0]}
-                    alt={item.productName}
+                    src={item.images?.[0] || ""}
+                    alt={item.productName || "Sản phẩm"}
                     className="order-summary__image"
                   />
                   <div className="order-summary__details">
-                    <p className="order-summary__title">{item.productName}</p>
+                    <p className="order-summary__title">
+                      {item.productName || "Không có tên"}
+                    </p>
 
-                    {/* Hiển thị thêm thông tin type, size, flavors nếu có */}
-                    {(item.type?.label || item.size || item.flavor) && (
+                    {/* Hiển thị thêm thông tin type, size, flavor nếu có */}
+                    {(item.type || item.size || item.flavor) && (
                       <p className="order-summary__meta">
-                        {item.type ? `Loại: ${item.type.label}` : ""}
-                        {item.size ? `  Kích cỡ: ${item.size}` : ""}
-                        {item.flavor ? `  Hương vị: ${item.flavor}` : ""}
+                        {item.type ? `Loại: ${item.type}` : ""}
+                        {item.size ? ` Kích cỡ: ${item.size}` : ""}
+                        {item.flavor ? ` Hương vị: ${item.flavor}` : ""}
                       </p>
                     )}
 
-                    <p className="order-summary__quantity">x{item.quantity}</p>
+                    <p className="order-summary__quantity">
+                      x{item.quantity || 1}
+                    </p>
                     <p className="order-summary__subtotal">
-                      {formatCurrency(
-                        ((item.price * (100 - item.discountPercentage)) / 100) *
-                          item.quantity
-                      )}
+                      {formatCurrency(item.price * item.quantity)}
                     </p>
                   </div>
                 </li>
@@ -95,7 +99,7 @@ const OrderSummary = ({ selectedDelivery }) => {
 
 // Xác thực kiểu dữ liệu props
 OrderSummary.propTypes = {
-  selectedDelivery: PropTypes.string.isRequired,
+  selectedDelivery: PropTypes.string,
 };
 
 export default OrderSummary;

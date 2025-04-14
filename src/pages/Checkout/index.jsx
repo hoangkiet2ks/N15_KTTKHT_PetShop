@@ -1,96 +1,3 @@
-// import { useState } from "react";
-// import DeliveryMethod from "./DeliveryMethod";
-// import PaymentMethod from "./PaymentMethod";
-// import OrderSummary from "./OrderSummary";
-// import "./Checkout.css";
-// import CheckoutForm from "./CheckoutForm";
-// import "bootstrap/dist/css/bootstrap.min.css";
-// import Swal from "sweetalert2/dist/sweetalert2.js";
-// import "sweetalert2/src/sweetalert2.scss";
-// import { useCart } from "../../Context/PreviewCartContext/CartContext";
-
-// const Checkout = () => {
-//   const [selectedDelivery, setSelectedDelivery] = useState(null);
-//   const [selectedPayment, setSelectedPayment] = useState(null);
-
-//   const { cart, dispatch } = useCart();
-
-//   const user = JSON.parse(localStorage.getItem("loggedInUser")); // Dữ liệu người dùng đang đăng nhập
-//   console.log(user);
-
-//   function generateOrderID() {
-//     const now = new Date(); // Lấy thời gian hiện tại
-//     const year = now.getFullYear(); // Lấy năm (4 chữ số)
-//     const month = (now.getMonth() + 1).toString().padStart(2, "0"); // Lấy tháng (2 chữ số, từ 01 - 12)
-//     const day = now.getDate().toString().padStart(2, "0"); // Lấy ngày (2 chữ số)
-
-//     const randomNumber = Math.floor(1000 + Math.random() * 9000); // Tạo số ngẫu nhiên 4 chữ số (từ 1000 đến 9999)
-
-//     return `OD${year}${month}${day}${randomNumber}`; // Ghép thành mã đơn hàng
-//   }
-
-//   // Sử dụng khi lưu đơn hàng
-//   const handleConfirm = () => {
-//     const orderID = generateOrderID();
-
-//     const order = {
-//       orderID: orderID,
-//       userId: user ? user.id : null, // Gắn userId từ tài khoản đăng nhập
-//       items: cart,
-//       deliveryMethod: selectedDelivery,
-//       totalAmount: cart.reduce(
-//         (total, item) => total + item.price * item.quantity,
-//         0
-//       ),
-//       date: new Date().toLocaleString(),
-//     };
-
-//     let orders = JSON.parse(localStorage.getItem("orders")) || [];
-//     orders.push(order); // Thêm đơn hàng vào danh sách
-//     localStorage.setItem("orders", JSON.stringify(orders));
-
-//     Swal.fire({
-//       icon: "success",
-//       title: `Hoàn tất đơn hàng! Mã đơn: ${orderID}`,
-//       showConfirmButton: false,
-//       timer: 2000,
-//     });
-
-//     dispatch({ type: "DELETE_ALL" }); // Xóa giỏ hàng sau khi thanh toán
-//   };
-
-//   return (
-//     <div className="container">
-//       <div className="checkout-container">
-//         <div className="checkout-left">
-//           <CheckoutForm />
-//           <h2>Phương thức vận chuyển</h2>
-//           <DeliveryMethod
-//             selectedDelivery={selectedDelivery}
-//             setSelectedDelivery={setSelectedDelivery}
-//           />
-//           <h2>Thanh toán</h2>
-//           <PaymentMethod
-//             selectedPayment={selectedPayment}
-//             setSelectedPayment={setSelectedPayment}
-//           />
-
-//           <button className="checkout-button" onClick={handleConfirm}>
-//             Hoàn tất đơn hàng
-//           </button>
-//         </div>
-
-//         <div className="checkout-right">
-//           <OrderSummary selectedDelivery={selectedDelivery} />
-//         </div>
-//       </div>
-//     </div>
-//   );
-// };
-
-// export default Checkout;
-
-
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import DeliveryMethod from "./DeliveryMethod";
@@ -102,46 +9,47 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import Swal from "sweetalert2/dist/sweetalert2.js";
 import "sweetalert2/src/sweetalert2.scss";
 import { useCart } from "../../Context/PreviewCartContext/CartContext";
+import { useAuth } from "../../Context/AuthContext";
 
 const Checkout = () => {
   const [selectedDelivery, setSelectedDelivery] = useState(null);
   const [selectedPayment, setSelectedPayment] = useState(null);
-  const [formData, setFormData] = useState(null); // State để lưu dữ liệu biểu mẫu
-  const { cart, dispatch } = useCart();
-
-  const user = JSON.parse(localStorage.getItem("loggedInUser")); // Dữ liệu người dùng đang đăng nhập
+  const [formData, setFormData] = useState(null);
+  const { cart, setCart } = useCart();
+  const { user, token } = useAuth();
   const navigate = useNavigate();
-  const [users, setUser] = useState(null);
 
   useEffect(() => {
-    const loggedInUser = JSON.parse(localStorage.getItem("loggedInUser"));
-    if (!loggedInUser) {
+    if (!user || !token) {
       Swal.fire({
         title: "Bạn chưa đăng nhập!",
-        text: "Vui lòng đăng nhập.",
+        text: "Vui lòng đăng nhập để tiếp tục thanh toán.",
         icon: "warning",
         confirmButtonText: "Đăng nhập",
       }).then(() => {
-        navigate("/login"); // Điều hướng đến trang đăng nhập
+        navigate("/login");
       });
-    } else {
-      setUser(loggedInUser); // Lưu thông tin người dùng vào state
     }
-  }, [navigate]);
+  }, [user, token, navigate]);
 
-  if (!users) return null;
+  if (!user) return null;
 
-  function generateOrderID() {
-    const now = new Date(); // Thời gian hiện tại
-    const year = now.getFullYear(); // Năm
-    const month = (now.getMonth() + 1).toString().padStart(2, "0"); // Tháng
-    const day = now.getDate().toString().padStart(2, "0"); // Ngày
-    const randomNumber = Math.floor(1000 + Math.random() * 9000); // Số ngẫu nhiên
-    return `OD${year}${month}${day}${randomNumber}`; // Ghép thành mã đơn hàng
-  }
+  const fetchCart = async (token) => {
+    const response = await fetch("http://localhost:3001/cart/get", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Authorization: `Bearer ${token}`,
+      },
+    });
+    const data = await response.json();
+    if (data.success) {
+      return data.cartData;
+    }
+    throw new Error(data.message);
+  };
 
-  const handleConfirm = () => {
-    // Kiểm tra tính hợp lệ của giỏ hàng, formData, delivery và payment
+  const handleConfirm = async () => {
     if (cart.length === 0) {
       Swal.fire({
         icon: "error",
@@ -154,46 +62,102 @@ const Checkout = () => {
     if (!formData || !selectedDelivery || !selectedPayment) {
       Swal.fire({
         icon: "error",
-        title: "Vui lòng điền đầy đủ thông tin.",
-        text: "Thông tin người nhận, phương thức vận chuyển và phương thức thanh toán đều cần được điền.",
+        title: "Vui lòng điền đầy đủ thông tin",
+        text: "Thông tin người nhận, phương thức vận chuyển và thanh toán là bắt buộc.",
       });
       return;
     }
 
-    const orderID = generateOrderID();
+    const deliveryCost =
+      selectedDelivery === "express"
+        ? 30000
+        : selectedDelivery === "fast"
+        ? 20000
+        : selectedDelivery === "standard"
+        ? 10000
+        : 0;
 
-    const order = {
-      orderID: orderID,
-      userId: user ? user.id : null, // Gắn userId từ tài khoản đang đăng nhập
-      items: cart,
-      deliveryMethod: selectedDelivery,
-      paymentMethod: selectedPayment, // Thêm phương thức thanh toán vào đơn hàng
-      totalAmount: cart.reduce(
-        (total, item) => total + item.price * item.quantity,
-        0
-      ),
-      date: new Date().toLocaleString(),
+    const subtotal = cart.reduce(
+      (total, item) => (item ? total + item.price * item.quantity : total),
+      0
+    );
+    const totalAmount = subtotal + deliveryCost;
+
+    const validCartItems = cart.filter((item) => item && item.id);
+    if (validCartItems.length === 0) {
+      Swal.fire({
+        icon: "error",
+        title: "Giỏ hàng không hợp lệ",
+        text: "Không có sản phẩm hợp lệ trong giỏ hàng.",
+      });
+      return;
+    }
+
+    const orderData = {
+      items: validCartItems.map((item) => ({
+        id: item.id,
+        size: item.size || null,
+        flavor: item.flavor || null,
+        type: item.type || null,
+        quantity: item.quantity,
+        name: item.productName,
+        price: item.price,
+        image: item.images[0],
+        brandName: item.brandName,
+        discountPercentage: item.discountPercentage || 0,
+      })),
+      address: {
+        name: formData.name,
+        phone: formData.phone,
+        city: formData.city,
+        district: formData.district,
+        ward: formData.ward,
+        street: formData.street,
+      },
+      amount: totalAmount,
+      deliveryMethod: selectedDelivery, // Thêm deliveryMethod
     };
 
-    let orders = JSON.parse(localStorage.getItem("orders")) || [];
-    orders.push(order); // Thêm đơn hàng vào danh sách
-    localStorage.setItem("orders", JSON.stringify(orders));
+    try {
+      const response = await fetch("http://localhost:3001/order/place", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${token}`,
+        },
+        body: JSON.stringify(orderData),
+      });
 
-    Swal.fire({
-      icon: "success",
-      title: `Hoàn tất đơn hàng! Mã đơn: ${orderID}`,
-      showConfirmButton: false,
-      timer: 2000,
-    }).then(() => {
-      dispatch({ type: "DELETE_ALL" }); // Xóa giỏ hàng sau khi thanh toán
-      navigate("/"); // Chuyển hướng về trang chủ sau khi đơn hàng hoàn tất
-      window.scrollTo(0, 0);
-    });
+      const result = await response.json();
+
+      if (!response.ok) {
+        throw new Error(result.message || "Lỗi khi đặt hàng!");
+      }
+
+      const updatedCart = await fetchCart(token);
+      setCart(updatedCart || []);
+
+      Swal.fire({
+        icon: "success",
+        title: result.message, // Hiển thị mã đơn hàng từ backend
+        showConfirmButton: false,
+        timer: 2000,
+      }).then(() => {
+        navigate("/");
+        window.scrollTo(0, 0);
+      });
+    } catch (error) {
+      console.error("Lỗi khi đặt hàng:", error.message);
+      Swal.fire({
+        icon: "error",
+        title: "Lỗi",
+        text: error.message,
+      });
+    }
   };
 
-  // Hàm xử lý dữ liệu biểu mẫu khi được gửi từ CheckoutForm
   const handleFormSubmit = (data) => {
-    console.log("Received form data:", data); // Log để kiểm tra dữ liệu
+    console.log("Received form data:", data);
     setFormData(data);
   };
 
@@ -201,7 +165,7 @@ const Checkout = () => {
     <div className="container">
       <div className="checkout-container">
         <div className="checkout-left">
-          <CheckoutForm onFormSubmit={handleFormSubmit} /> {/* Truyền hàm onFormSubmit vào CheckoutForm */}
+          <CheckoutForm onFormSubmit={handleFormSubmit} />
           <h2>Phương thức vận chuyển</h2>
           <DeliveryMethod
             selectedDelivery={selectedDelivery}
@@ -212,7 +176,6 @@ const Checkout = () => {
             selectedPayment={selectedPayment}
             setSelectedPayment={setSelectedPayment}
           />
-          {/* Nút Hoàn tất đơn hàng chỉ ở đây */}
           <button className="checkout-button" onClick={handleConfirm}>
             Hoàn tất đơn hàng
           </button>

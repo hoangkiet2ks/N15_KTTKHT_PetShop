@@ -1,16 +1,18 @@
+// frontend/src/components/HeaderTop.jsx
 import { useState, useEffect, useContext, useRef } from "react";
 import "../../css/header/HeaderTop.css";
 import AppContext from "../../Context/AppContext/AppContext";
 import { useCart } from "../../Context/PreviewCartContext/CartContext";
 import { useProducts } from "../../Context/PreviewCartContext/ProductProvider";
+import { useAuth } from "../../Context/AuthContext";
 import { Link, useNavigate } from "react-router-dom";
 import logo from "../../assets/img/logo_paddy_desktop_155x.avif";
 
 const HeaderTop = () => {
-  const { setIsCartOpen } = useContext(AppContext);
+  const { setIsCartOpen, formatCurrency } = useContext(AppContext);
   const { cart } = useCart();
   const { products } = useProducts();
-  const [user, setUser] = useState(null);
+  const { user, logOut } = useAuth();
   const [dropdownOpen, setDropdownOpen] = useState(false);
   const navigate = useNavigate();
 
@@ -19,19 +21,9 @@ const HeaderTop = () => {
   const [searchResults, setSearchResults] = useState([]);
   const [isLoading, setIsLoading] = useState(false);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
-  const { formatCurrency } = useContext(AppContext);
 
   // Ref để tham chiếu đến search-box
   const searchBoxRef = useRef(null);
-
-  useEffect(() => {
-    const users = JSON.parse(localStorage.getItem("users")) || [];
-    const loggedInUser = JSON.parse(localStorage.getItem("loggedInUser"));
-    if (loggedInUser) {
-      const userInfo = users.find((u) => u.email === loggedInUser.email);
-      setUser(userInfo);
-    }
-  }, []);
 
   const filterProducts = (keyword) => {
     if (!keyword) {
@@ -62,7 +54,6 @@ const HeaderTop = () => {
     return () => clearTimeout(delayDebounce);
   }, [searchTerm, products]);
 
-  // Đóng khung tìm kiếm khi click ra ngoài, nhưng giữ nguyên searchTerm
   useEffect(() => {
     const handleClickOutside = (event) => {
       if (
@@ -86,10 +77,9 @@ const HeaderTop = () => {
 
   const handleSearchSubmit = (e) => {
     if (e.key === "Enter") {
-      // Khi nhấn Enter, điều hướng đến FilterPage với từ khóa tìm kiếm
       navigate(`/filter?search=${encodeURIComponent(searchTerm)}`);
-      setSearchTerm(""); // Xóa từ khóa tìm kiếm sau khi đã điều hướng
-      setIsSearchOpen(false); // Đóng khung tìm kiếm
+      setSearchTerm("");
+      setIsSearchOpen(false);
     }
   };
 
@@ -98,11 +88,8 @@ const HeaderTop = () => {
   };
 
   const handleLogout = () => {
-    localStorage.removeItem("loggedInUser");
-    setUser(null);
+    logOut();
     setDropdownOpen(false);
-    navigate("/");
-    window.location.reload();
   };
 
   return (
@@ -122,7 +109,7 @@ const HeaderTop = () => {
               placeholder="Nhập sản phẩm cần tìm..."
               value={searchTerm}
               onChange={handleInputChange}
-              onKeyDown={handleSearchSubmit} // Gọi hàm khi nhấn phím
+              onKeyDown={handleSearchSubmit}
             />
             {isSearchOpen && searchTerm && (
               <div className="search-results">
@@ -134,7 +121,7 @@ const HeaderTop = () => {
                       <Link
                         to={`/product/${product.id}`}
                         key={product.id}
-                        onClick={() => setIsSearchOpen(false)} // Đóng khung tìm kiếm sau khi click
+                        onClick={() => setIsSearchOpen(false)}
                       >
                         <div className="product-item">
                           <img
@@ -156,7 +143,7 @@ const HeaderTop = () => {
                               <span className="discounted-price">
                                 {formatCurrency(
                                   product.price[0] *
-                                  (1 - product.discountPercentage / 100)
+                                    (1 - product.discountPercentage / 100)
                                 )}
                               </span>
                             </div>
@@ -168,13 +155,13 @@ const HeaderTop = () => {
                 ) : (
                   <p
                     style={{
-                      fontSize: "18px", // Kích thước chữ lớn hơn
-                      textAlign: "center", // Căn giữa dòng
-                      marginTop: "10px", // Thêm khoảng cách phía trên
-                      fontWeight: "bold", // Chữ đậm
+                      fontSize: "18px",
+                      textAlign: "center",
+                      marginTop: "10px",
+                      fontWeight: "bold",
                     }}
                   >
-                    "Không tìm thấy sản phẩm phù hợp với mô tả của bạn"
+                    Không tìm thấy sản phẩm phù hợp với mô tả của bạn
                   </p>
                 )}
               </div>
@@ -211,7 +198,7 @@ const HeaderTop = () => {
                 >
                   <i className="fa-regular fa-user"></i>
                   <br />
-                  {user.name}
+                  {user.name || user.email.split("@")[0]}
                   <i
                     className="fa-caret-down fa-solid"
                     style={{ marginLeft: "5px" }}
@@ -236,7 +223,7 @@ const HeaderTop = () => {
                       Lịch sử đặt hàng
                     </Link>
                     <Link
-                      to=""
+                      to="/login"
                       onClick={handleLogout}
                       className="dropdown-item logout"
                       style={{ color: "red" }}
@@ -247,7 +234,7 @@ const HeaderTop = () => {
                 )}
               </div>
             ) : (
-              <Link to={"/login"} className="icon-header-top-item">
+              <Link to="/login" className="icon-header-top-item">
                 <i className="fa-regular fa-user"></i>
                 <br />
                 Đăng nhập

@@ -37,7 +37,7 @@ const HeaderBottom = () => {
                 {showDogDropdown && (
                   <div className="dropdown-menu">
                     <div className="dropdown-section">
-                      <Link to="/products/thuc-an-cho-c">
+                      <Link to="/products/thuc-an-cho-cho">
                         <h4>Thức Ăn Cho Chó</h4>
                       </Link>
                       <Link

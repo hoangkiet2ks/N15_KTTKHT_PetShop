@@ -18,7 +18,8 @@ const ProductInformation = () => {
   const [product, setProduct] = useState(null);
   const [loading, setLoading] = useState(true);
 
-  const { dispatch } = useCart();
+  const { addToCart } = useCart();
+  const [quantity, setQuantity] = useState(1); 
 
   // ✅ Fetch product từ Context hoặc API
   useEffect(() => {
@@ -34,14 +35,12 @@ const ProductInformation = () => {
     }
   }, [id, products]);
 
-  // ✅ Tránh lỗi hooks bằng cách đặt hooks ngoài if
   const hasFlavors = product?.flavors?.length > 0;
   const hasTypes = product?.type?.length > 0;
 
   const [selectedFlavor, setSelectedFlavor] = useState(null);
   const [selectedSize, setSelectedSize] = useState("");
   const [selectedType, setSelectedType] = useState(null);
-  const [quantity, setQuantity] = useState(1);
 
   // Cập nhật state khi product thay đổi
   useEffect(() => {
@@ -80,42 +79,23 @@ const ProductInformation = () => {
     (product.price?.[validIndex] || 0) * (1 - product.discountPercentage / 100);
   const totalPrice = quantity * pricePerUnit;
 
-  // Hàm hiển thị thông báo
-  const notify = () => {
-    toast.success("Thêm vào giỏ hàng thành công!", {
-      position: "bottom-right",
-      autoClose: 5000,
-      hideProgressBar: false,
-      closeOnClick: false,
-      pauseOnHover: true,
-      draggable: true,
-      progress: undefined,
-      theme: "colored",
-      transition: Bounce,
-    });
-  };
-
   const handleAddToCart = () => {
     if (!selectedSize && availableSizes.length > 0) {
       console.log("Chưa chọn size, không thêm vào giỏ hàng!");
       return;
     }
-
-    dispatch({
-      type: "ADD_TO_CART",
-      payload: {
-        ...product,
-        type: selectedType,
-        flavor: selectedFlavor ? selectedFlavor.label : null,
-        size: selectedSize,
-        price: pricePerUnit,
-        quantity: quantity,
-      },
+  
+    addToCart({
+      ...product,
+      type: selectedType?.label || null,
+      flavor: selectedFlavor ? selectedFlavor.label : null,
+      size: selectedSize,
+      price: pricePerUnit,
+      quantity: quantity,
     });
-
-    // Gọi notify() sau khi thêm vào giỏ hàng
-    notify();
+  
   };
+  
 
   return (
     <Container>

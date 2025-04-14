@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import axios from "axios";
 import { Form } from "react-bootstrap";
-import "./ProductListPage.css";
+import "../../css/productListPage/ProductListPage.css";
 import { useLocation, useParams } from "react-router-dom";
 import { collectionData } from "../homePage/collection/Collection";
 import Product from "../homePage/products/Product";
