@@ -193,6 +193,7 @@ export default function ProductListPage() {
                   onChange={(e) =>
                     setPriceRange([Number(e.target.value), priceRange[1]])
                   }
+                  className="price-input" // Thêm class để tùy chỉnh
                 />
                 <span>-</span>
                 <Form.Control
@@ -203,6 +204,7 @@ export default function ProductListPage() {
                     setPriceRange([priceRange[0], Number(e.target.value)])
                   }
                   max={maxPrice}
+                  className="price-input" // Thêm class để tùy chỉnh
                 />
               </div>
             )}

@@ -1,3 +1,8 @@
+.text-center h2{
+  font-size: 26px;
+  font-weight: 600;
+}
+
 .form-check-label {
   border: none;
   background: none;
@@ -12,6 +17,24 @@
   flex-wrap: wrap;
   gap: 20px;
   margin-left: 0;
+}
+
+/* Tùy chỉnh ô input trong phần Khoảng Giá */
+.price-input {
+  width: 100px; /* Tăng chiều rộng để đủ chỗ cho các giá trị lớn */
+  padding-right: 10px; /* Tăng padding bên phải để nội dung không bị che */
+}
+
+/* Tắt mũi tên spinner mặc định cho input number */
+.price-input[type="number"]::-webkit-inner-spin-button,
+.price-input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none; /* Tắt spinner trên Chrome, Safari */
+  margin: 0;
+}
+
+.price-input[type="number"] {
+  -moz-appearance: textfield; /* Tắt spinner trên Firefox */
+  appearance: none; /* Tắt spinner trên các trình duyệt khác */
 }
 
 /* Nút mặc định */
@@ -47,8 +70,8 @@
   border-radius: 30px; /* Giữ nguyên hình dạng */
   border: none; /* Không thêm border */
   cursor: not-allowed;
-  border: 1px solid #111;
   margin: 0;
+  border: 1px solid #111;
 }
 
 /* Wrapper cho nội dung */
