@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import Product from "../components/homePage/products/Product";
+import Product from "./homePage/products/Product";
 import { useProducts } from "../Context/PreviewCartContext/ProductProvider";
 import { Form } from "react-bootstrap";
 import { useLocation } from "react-router-dom";

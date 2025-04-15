@@ -1,5 +1,5 @@
 import PropTypes from "prop-types";
-import "./OrderSummary.css";
+import "../../../css/checkout/OrderSummary.css";
 import { useCart } from "../../../Context/PreviewCartContext/CartContext";
 import { useContext } from "react";
 import AppContext from "../../../Context/AppContext/AppContext";

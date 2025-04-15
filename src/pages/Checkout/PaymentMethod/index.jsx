@@ -1,5 +1,5 @@
 import PropTypes from "prop-types";
-import "./PaymentMethod.css"
+import "../../../css/checkout/PaymentMethod.css"
 
 const paymentMethods = [
   {

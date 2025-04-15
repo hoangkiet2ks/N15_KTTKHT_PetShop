@@ -1,4 +1,4 @@
-import BrandItem from "../components/homePage/brands/BrandItem"
+import BrandItem from "./homePage/brands/BrandItem"
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper/modules";
 import "swiper/css";

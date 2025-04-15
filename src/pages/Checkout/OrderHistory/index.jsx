@@ -1,6 +1,6 @@
 import { useContext, useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import "./OrderHistory.css";
+import "../../../css/checkout/OrderHistory.css";
 import AppContext from "../../../Context/AppContext/AppContext";
 import { useAuth } from "../../../Context/AuthContext";
 import Swal from "sweetalert2/dist/sweetalert2.js";

@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { getCountryList } from "../../../services/countryService";
-import "./ChechoutForm.css";
+import "../../../css/checkout/ChechoutForm.css";
 
 const CheckoutForm = ({ onFormSubmit }) => {
   const [dataCountry, setDataCountry] = useState([]);

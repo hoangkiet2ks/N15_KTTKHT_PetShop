@@ -1,9 +1,9 @@
 import { useParams } from "react-router-dom";
 import { useProducts } from "../Context/PreviewCartContext/ProductProvider";
 import { Col, Container, Row } from "react-bootstrap";
-import ImageCarousel from "../components/productDetail/ImageCarousel";
-import ProductInformation from "../components/productDetail/ProductInformation";
-import ProductDescription from "../components/productDetail/ProductDescription";
+import ImageCarousel from "./productDetail/ImageCarousel";
+import ProductInformation from "./productDetail/ProductInformation";
+import ProductDescription from "./productDetail/ProductDescription";
 import RelatedProduct from "./RelatedProduct";
 import ScrollToTop from "../utils/ScrollToTop";
 

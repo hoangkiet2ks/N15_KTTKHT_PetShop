@@ -1,4 +1,4 @@
-import { useProducts } from "../../../Context/PreviewCartContext/ProductProvider";
+import { useProducts } from "../../../Context/PreviewCartContext/ProductProvider.jsx";
 import Product from "./Product.jsx";
 import "../../../css/homePage/products/ProductList.css";
 

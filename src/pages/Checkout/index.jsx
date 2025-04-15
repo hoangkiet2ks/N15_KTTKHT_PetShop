@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import DeliveryMethod from "./DeliveryMethod";
 import PaymentMethod from "./PaymentMethod";
 import OrderSummary from "./OrderSummary";
-import "./Checkout.css";
+import "../../css/checkout/Checkout.css";
 import CheckoutForm from "./CheckoutForm";
 import "bootstrap/dist/css/bootstrap.min.css";
 import Swal from "sweetalert2/dist/sweetalert2.js";
