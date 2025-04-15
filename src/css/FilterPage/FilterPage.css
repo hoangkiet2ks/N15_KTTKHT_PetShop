@@ -13,6 +13,12 @@
     /* Khoảng cách giữa tiêu đề và thanh phân cách */
 }
 
+.title-filter {
+    font-size: 26px;
+    color: #111;
+    font-weight: 600;
+}
+
 .divider {
     height: 2px;
     /* Chiều cao của thanh ngang */

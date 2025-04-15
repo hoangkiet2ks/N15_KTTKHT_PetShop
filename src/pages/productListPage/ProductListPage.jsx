@@ -88,7 +88,6 @@ export default function ProductListPage() {
     }
   }, [initialProductType]);
 
-  // Khi chọn số sản phẩm hiển thị, reset visibleCount
   useEffect(() => {
     setVisibleCount(itemsPerPage);
   }, [itemsPerPage]);
@@ -263,12 +262,13 @@ export default function ProductListPage() {
                 className="progress-bar bg-primary"
                 role="progressbar"
                 style={{
-                  width: `${filteredProducts.length > 0
+                  width: `${
+                    filteredProducts.length > 0
                       ? (Math.min(visibleCount, filteredProducts.length) /
-                        filteredProducts.length) *
-                      100
+                          filteredProducts.length) *
+                        100
                       : 0
-                    }%`,
+                  }%`,
                 }}
               ></div>
             </div>
@@ -279,7 +279,13 @@ export default function ProductListPage() {
                 onClick={handleLoadMore}
                 disabled={loading}
               >
-                {loading ? <div className="custom-spinner"></div> : "Xem Thêm"}
+                <div className="content">
+                  {loading ? (
+                    <div className="custom-spinner"></div>
+                  ) : (
+                    <span>Xem Thêm</span>
+                  )}
+                </div>
               </button>
             ) : (
               <button

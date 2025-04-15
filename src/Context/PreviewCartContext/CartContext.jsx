@@ -211,7 +211,6 @@ const CartContextProvider = ({ children }) => {
       }
       const cartData = await updateQuantityAPI(payload, token);
       setCart(cartData);
-      toast.success("Cập nhật số lượng thành công!");
     } catch (error) {
       console.error("Lỗi khi cập nhật số lượng:", error.message);
       if (error.message === "API xác thực token không tồn tại!") {

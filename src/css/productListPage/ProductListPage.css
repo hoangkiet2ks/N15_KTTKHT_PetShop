@@ -14,147 +14,50 @@
   margin-left: 0;
 }
 
-/* .product__item {
-  width: calc(25% - 15px); 
-  background: #fff;
-  border-radius: 8px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-  overflow: hidden;
-  transition: transform 0.3s ease-in-out;
-  position: relative;
-  padding-bottom: 15px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between; 
-} */
-
-/* .product__item:hover {
-  transform: translateY(-5px);
-}
-
-.product__image {
-  position: relative;
-  width: 100%;
-  height: 200px;
-  overflow: hidden;
-  border-bottom: 1px solid #eee;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.product__image img {
-  max-width: 100%;
-  max-height: 100%;
-  object-fit: contain; 
-  transition: transform 0.3s ease-in-out;
-} */
-
-/* .product__item:hover .product__image img {
-  transform: scale(1.05);
-}
-
-.product__button {
-  position: absolute;
-  bottom: 10px;
-  left: 50%;
-  transform: translateX(-50%);
-  background-color: #fff;
-  color: #333;
-  padding: 8px 14px;
-  font-size: 14px;
-  border-radius: 20px;
-  text-align: center;
-  font-weight: 600;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
-  opacity: 0;
-  transition: opacity 0.3s ease-in-out;
-}
-
-.product__item:hover .product__button {
-  opacity: 1;
-}
-
-.product__button:hover {
-  background-color: #f57224;
-  color: white;
-}
-
-.product__body {
-  padding: 10px;
-  text-align: center;
-} */
-
-/* .product__title {
-  font-size: 14px;
-  font-weight: 700;
-  color: #0056b3;
-  margin-bottom: 5px;
-} */
-
-/* .product__description {
-  font-size: 13px;
-  color: #333;
-  margin-bottom: 5px;
-  text-decoration: none;
-}
-
-.product__description:hover {
-  color: #f57224;
-}
-
-.price {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  font-size: 14px;
-  font-weight: 600;
-  margin-top: 5px;
-}
-
-.price__regular {
-  color: #999;
-}
-
-.price__regular s {
-  text-decoration: line-through;
-}
-
-.price__separator {
-  margin: 0 6px;
-  color: #ccc;
-}
-
-.price__sale {
-  color: red;
-  font-weight: 700;
-} */
-
 /* Nút mặc định */
 .load-more-btn {
   width: 200px;
+  height: 48px;
   background-color: #E37133;
   color: white;
   font-weight: bold;
   padding: 12px 32px;
   border-radius: 30px;
-  transition: all 0.3s ease;
+  border: none; /* Không có border ban đầu */
+  transition: background-color 0.3s ease;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
+  box-sizing: border-box;
 }
 
 /* Hover: đổi màu */
 .load-more-btn:hover {
-  background-color: none;
-  border: 1px solid #111;
+  background-color: #d3622b;
 }
 
 /* Khi loading */
 .load-more-btn.loading {
-  background-color: none;
+  width: 200px;
+  height: 48px;
+  background-color: #fff; /* Giữ nguyên màu nền */
+  color: white;
+  padding: 12px 32px; /* Giữ nguyên padding */
+  border-radius: 30px; /* Giữ nguyên hình dạng */
+  border: none; /* Không thêm border */
   cursor: not-allowed;
+  border: 1px solid #111;
+  margin: 0;
+}
+
+/* Wrapper cho nội dung */
+.load-more-btn .content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
 }
 
 /* Custom loader nhiều màu */
@@ -168,11 +71,24 @@
   border-left: 3px solid orange;
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
+  display: inline-block;
+}
+
+/* Đảm bảo spinner hiển thị rõ ràng trên nền cam */
+.load-more-btn.loading .custom-spinner {
+  border-top: 3px solid red;
+  border-right: 3px solid yellow;
+  border-bottom: 3px solid cyan;
+  border-left: 3px solid orange;
 }
 
 @keyframes spin {
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
 }
 
 .related-products-swiper .swiper-slide {
@@ -181,31 +97,28 @@
   justify-content: stretch;
   align-items: center;
   height: 360px;
-  min-width: 200px; /* Đảm bảo không bị co lại */
+  min-width: 200px;
 }
 
-/* Sửa đổi để container sản phẩm giữ chiều cao đều */
 .related-products-swiper .product__item {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   align-items: center;
-  height: 100%; 
-  min-height: 360px; /* Cần bằng với .swiper-slide để đồng bộ */
+  height: 100%;
+  min-height: 360px;
   width: 100%;
 }
 
-/* Kiểm soát chiều cao ảnh để đồng bộ */
 .related-products-swiper .image {
   width: 100%;
-  height: 200px; /* Đảm bảo ảnh có kích thước giống nhau */
+  height: 200px;
   display: flex;
   align-items: center;
   justify-content: center;
   overflow: hidden;
 }
 
-/* Giữ ảnh trong khung mà không bị méo */
 .related-products-swiper .image img {
   max-height: 100%;
   max-width: 100%;
@@ -213,7 +126,3 @@
   display: block;
   margin: 0 auto;
 }
-
-
-
-
