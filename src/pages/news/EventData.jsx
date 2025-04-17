@@ -106,21 +106,7 @@ const EventData = {
                         Tham gia ngay!
                     </a>
                 </div>
-                {/* Navigation Buttons */}
-                <div className="text-center mt-4">
-                    <button
-                        onClick={() => window.location.href = "/news/event11"}
-                        className="button mr-2"
-                    >
-                        ⬅ Sự kiện trước
-                    </button>
-                    <button
-                        onClick={() => window.location.href = "/news/event2"}
-                        className="button ml-2"
-                    >
-                        Sự kiện tiếp theo ➡
-                    </button>
-                </div>
+
             </div>
         )
     },
