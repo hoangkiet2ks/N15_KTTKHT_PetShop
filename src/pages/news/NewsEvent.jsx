@@ -15,6 +15,7 @@ const NewsEvent = () => {
 
   useEffect(() => {
     if (eventId === "6" || eventId === "8") {
+      // Hiệu ứng bóng bay
       const createBalloons = () => {
         const container = document.querySelector(".balloon-container");
         if (!container) return;
@@ -34,13 +35,42 @@ const NewsEvent = () => {
       const interval = setInterval(createBalloons, 1500);
       return () => clearInterval(interval);
     }
+
+    if (eventId === "2") {
+      // Hiệu ứng tuyết rơi
+      const createSnowflakes = () => {
+        const container = document.querySelector(".snowflake-container");
+        if (!container) return;
+
+        for (let i = 0; i < 20; i++) {
+          const snowflake = document.createElement("div");
+          snowflake.className = "snowflake";
+          snowflake.style.left = `${Math.random() * 100}%`;
+          snowflake.style.animationDuration = `${5 + Math.random() * 5}s`;
+          snowflake.style.animationDelay = `${Math.random() * 5}s`; // delay for staggered effect
+          container.appendChild(snowflake);
+          setTimeout(() => {
+            snowflake.remove();
+          }, 10000); // snowflakes disappear after 10 seconds
+        }
+      };
+
+      const snowInterval = setInterval(createSnowflakes, 1000);
+      return () => clearInterval(snowInterval);
+    }
   }, [eventId]);
 
   if (!data) return <div className="text-center p-4 text-lg text-red-500">❌ Sự kiện không tồn tại</div>;
 
   return (
     <div className={`background-container ${data.cssClass}`}>
-      {data.content}
+      {/* Container tuyết rơi ở đầu tiêu đề sự kiện */}
+      {eventId === "2" && <div className="snowflake-container"></div>}
+      
+      {/* Nội dung sự kiện */}
+      <div className="event-content">
+        {data.content}
+      </div>
 
       {/* Nút điều hướng sự kiện */}
       <div className="text-center mt-5 d-flex justify-content-center gap-3 flex-wrap">

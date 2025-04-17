@@ -3,7 +3,7 @@ import { useParams, useNavigate } from 'react-router-dom';
 import EventData from './EventData';
 
 const EventPage = () => {
-    const { eventId } = useParams();         // Lấy ID từ URL
+    const { eventId } = useParams();        
     const navigate = useNavigate();
     const id = parseInt(eventId);
 
